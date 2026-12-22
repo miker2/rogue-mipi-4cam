@@ -3101,13 +3101,120 @@
 			)
 		)
 	)
+		(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	)
 	(rectangle
 		(start 18 20)
 		(end 210 175)
 		(stroke (width 0.2) (type dash))
 		(fill (type none))
-		(uuid "e91e5d4b-ea29-5256-8dbd-ea38cd033c60")
+		(uuid "824426b8-9ba7-5896-bff2-bea989259bbd")
 	)
 	(text "I2C 8-CH SWITCH & 1.8V<->3.3V TRANSLATOR (TI TCA9548APWR, Addr 0x70)\nPowered from +1V8 (V_pass <= 1.8V clamps 3.3V camera buses safely for Jetson I2C3)"
 		(exclude_from_sim no)
@@ -3118,7 +3225,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "17af6254-aec7-5fa2-8f49-0266609de48c")
+		(uuid "fc8e298e-ea7b-5ccd-b9dc-3869fc921afd")
 	)
 	(symbol
 		(lib_id "Interface_Expansion:TCA9548APWR")
@@ -3154,30 +3261,30 @@
 			(at 96.52 96.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "e6ef22ed-e29b-5aaa-b7a3-271f55040e99"))
-		(pin "2" (uuid "baa03460-218c-5a51-9a0a-860caccab2c7"))
-		(pin "3" (uuid "de3dd71e-0d2b-5033-9935-86399fbc3e2a"))
-		(pin "4" (uuid "31b24578-53c0-5aea-b3e8-75b0cc1e2a2f"))
-		(pin "5" (uuid "9b982f3b-aa61-526f-9662-2dad354864c8"))
-		(pin "6" (uuid "d429a5a6-79c8-5f06-b473-ad2ca35de0b4"))
-		(pin "7" (uuid "ff7d1d74-f521-5580-82d6-0ca34352c1bb"))
-		(pin "8" (uuid "0fbaa0b6-ea24-5c58-b3fd-d7990c6ba0f2"))
-		(pin "9" (uuid "d55bc26e-72de-5135-b4ef-c084ddb8b650"))
-		(pin "10" (uuid "e2c031dc-baf6-5fc6-adb8-6203da1d13b4"))
-		(pin "11" (uuid "14787e30-3b6d-5d0f-980e-59ed9bc4654b"))
-		(pin "12" (uuid "6438e4f3-8e14-5658-9828-9b75319a4eb7"))
-		(pin "13" (uuid "7e9b0c75-2f85-5f3c-86f8-825a343952e0"))
-		(pin "14" (uuid "3e2b8091-dcae-57cb-9be8-a7a76948f4dc"))
-		(pin "15" (uuid "6eb076bb-d621-50b4-911c-0ea8624fca0c"))
-		(pin "16" (uuid "b9a7f367-16c9-5ebc-9d35-2591acccc18b"))
-		(pin "17" (uuid "d91f95c8-05c2-54cd-a4d2-6c77b2abb51c"))
-		(pin "18" (uuid "0205d395-885f-5035-b34d-8580a443afe6"))
-		(pin "19" (uuid "a4b0967e-dbde-5c05-b506-aeb64e1d25bc"))
-		(pin "20" (uuid "188d69a5-9e70-5736-bf92-f6513ca5ecaa"))
-		(pin "21" (uuid "cdcd15c3-bb2e-54a9-b3c9-fdb787bf696c"))
-		(pin "22" (uuid "c69ee672-c249-5865-80fb-07c3f5483e73"))
-		(pin "23" (uuid "0a4309c2-ba2b-5405-9f42-618e83bc405b"))
-		(pin "24" (uuid "aed423e1-25b5-5fd2-9b6d-4cd6e99367b8"))
+		(pin "1" (uuid "4c163b8e-0fd1-5658-897c-d776d85b5055"))
+		(pin "2" (uuid "73be25b6-ab7a-5cfb-bd9b-2a84b68d867b"))
+		(pin "3" (uuid "04b9e643-f6e2-5a49-83aa-a8e4c1e9ed63"))
+		(pin "4" (uuid "5f628541-8d8a-5e2f-b338-8056262857ba"))
+		(pin "5" (uuid "8344ff1a-a470-51e2-9ce9-d45d7e1cb5c2"))
+		(pin "6" (uuid "0689f27d-8670-5841-8884-55fbafe6c7d8"))
+		(pin "7" (uuid "ed619a22-9755-5fde-8115-74c05b76b23f"))
+		(pin "8" (uuid "2f1d2e74-e6f0-5d71-b5a2-a860939d074a"))
+		(pin "9" (uuid "ced2849d-bd29-5d3c-8739-b1256afb4cfa"))
+		(pin "10" (uuid "c9338fd5-df94-546d-a7c2-34b51570427c"))
+		(pin "11" (uuid "8e2f7396-df22-56d9-871b-e55a1786cf36"))
+		(pin "12" (uuid "a1e6f64f-f419-5e7a-a9df-bb60c5217430"))
+		(pin "13" (uuid "63dbef01-1e8a-5ec6-861b-a786a115f301"))
+		(pin "14" (uuid "71fb6010-ae4e-5651-b4fe-6cccbfdbe25d"))
+		(pin "15" (uuid "40edf4d6-37af-513b-b2c5-8a336cb93196"))
+		(pin "16" (uuid "d1a5a202-bfd0-5feb-ae62-8a95e5a4ef04"))
+		(pin "17" (uuid "b357800d-ccb9-54ff-8637-bcb11dba4d03"))
+		(pin "18" (uuid "10a296c1-17ba-51b6-a8ec-c3ccc703c7b5"))
+		(pin "19" (uuid "1a46b775-c097-5a65-b88b-915eb969d68d"))
+		(pin "20" (uuid "8f42505b-5be4-5a97-bbec-19197d612c6f"))
+		(pin "21" (uuid "c42a695e-65b2-5772-96f5-f26647908a9e"))
+		(pin "22" (uuid "7d5e8fba-ca3b-5d5e-abf8-b0c0b7a8f88c"))
+		(pin "23" (uuid "fc9b4a74-eb38-5c13-8e72-26e29bed79d6"))
+		(pin "24" (uuid "8681341b-e134-5de1-8288-f1d1db5eba99"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3213,7 +3320,7 @@
 			(at 96.52 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "fc8e298e-ea7b-5ccd-b9dc-3869fc921afd"))
+		(pin "1" (uuid "ec89116b-a7ff-5fc8-bdac-6196b17e6259"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3249,8 +3356,8 @@
 			(at 121.92 60.96 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "4c163b8e-0fd1-5658-897c-d776d85b5055"))
-		(pin "2" (uuid "73be25b6-ab7a-5cfb-bd9b-2a84b68d867b"))
+		(pin "1" (uuid "4a9f09a9-054a-5852-bd5f-4d6ae21f53dd"))
+		(pin "2" (uuid "af903b1c-590f-5587-89c7-ae0bb42a1be4"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3286,7 +3393,7 @@
 			(at 121.92 54.61 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "5f628541-8d8a-5e2f-b338-8056262857ba"))
+		(pin "1" (uuid "daad7b5f-a73a-571f-bb4f-2d1daf075192"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3322,7 +3429,7 @@
 			(at 121.92 67.31 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "0689f27d-8670-5841-8884-55fbafe6c7d8"))
+		(pin "1" (uuid "c3316dd4-d022-5318-a100-f497cd0d5ec2"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3358,7 +3465,7 @@
 			(at 96.52 127 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "2f1d2e74-e6f0-5d71-b5a2-a860939d074a"))
+		(pin "1" (uuid "4c6f6343-79d7-5d79-8bd9-3a3d74a6c984"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3394,7 +3501,7 @@
 			(at 76.2 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "c9338fd5-df94-546d-a7c2-34b51570427c"))
+		(pin "1" (uuid "22910782-5cc6-5ea5-a2b5-2848368a8061"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3430,8 +3537,8 @@
 			(at 68.58 83.82 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "a1e6f64f-f419-5e7a-a9df-bb60c5217430"))
-		(pin "2" (uuid "63dbef01-1e8a-5ec6-861b-a786a115f301"))
+		(pin "1" (uuid "208dd81c-f4b5-540c-b2c2-4e6df258c598"))
+		(pin "2" (uuid "7c7e99a7-2bdd-54a5-aa5c-978acc86b60e"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3467,7 +3574,7 @@
 			(at 68.58 77.47 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "40edf4d6-37af-513b-b2c5-8a336cb93196"))
+		(pin "1" (uuid "e06f538a-c284-5496-a982-135cbee19da7"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3484,7 +3591,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "d1a5a202-bfd0-5feb-ae62-8a95e5a4ef04")
+		(uuid "a9ee532c-abf4-59df-b957-35a46afb8a4a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 35.56 78.74 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3516,8 +3623,8 @@
 			(at 66.04 66.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "10a296c1-17ba-51b6-a8ec-c3ccc703c7b5"))
-		(pin "2" (uuid "1a46b775-c097-5a65-b88b-915eb969d68d"))
+		(pin "1" (uuid "cd5d996d-61da-59cc-9f0b-f843e8ca8524"))
+		(pin "2" (uuid "364b8dcf-a5c7-54f7-a89a-d4fdc67efc1a"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3553,7 +3660,7 @@
 			(at 66.04 59.69 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "c42a695e-65b2-5772-96f5-f26647908a9e"))
+		(pin "1" (uuid "c2bc6316-577c-5ac3-8685-d8e650156976"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3570,7 +3677,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "7d5e8fba-ca3b-5d5e-abf8-b0c0b7a8f88c")
+		(uuid "318f263f-3b9f-52e8-9669-a44ab3f9f84b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 35.56 81.28 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3602,8 +3709,8 @@
 			(at 48.26 68.58 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "8681341b-e134-5de1-8288-f1d1db5eba99"))
-		(pin "2" (uuid "42b79ecb-45c4-5465-b18d-6dd163d0207b"))
+		(pin "1" (uuid "e4ff1db6-c543-516c-b9b6-24e69d0840f8"))
+		(pin "2" (uuid "89328ad4-646d-5695-a2ae-89592f9d2f5c"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3639,7 +3746,7 @@
 			(at 48.26 62.23 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "6179ef92-c51c-5a1f-ab1d-fbb8a8b3c597"))
+		(pin "1" (uuid "ad628b5c-e175-5869-a234-50ffc11d5148"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3656,7 +3763,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "4a9f09a9-054a-5852-bd5f-4d6ae21f53dd")
+		(uuid "d9fc8840-538c-5048-8a62-46cfbc830161")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 177.8 78.74 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3669,7 +3776,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "af903b1c-590f-5587-89c7-ae0bb42a1be4")
+		(uuid "f3fec202-b076-5be1-a4ce-24dc38247577")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 177.8 81.28 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3682,7 +3789,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "1c9adaea-ffea-5f2f-9ca0-c96fc603189b")
+		(uuid "91198c1d-bf20-50ab-bcc8-78ff6387fe39")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 177.8 83.82 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3695,7 +3802,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "daad7b5f-a73a-571f-bb4f-2d1daf075192")
+		(uuid "410133b6-6d45-59bf-b037-1e8457f011bd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 177.8 86.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3708,7 +3815,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "9f3b85e3-9d4e-59d6-a6f1-09a64695587c")
+		(uuid "b6eafb08-4c2a-54ed-81f6-fed81b9f7a7f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 177.8 88.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3721,7 +3828,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "c3316dd4-d022-5318-a100-f497cd0d5ec2")
+		(uuid "1b154316-f117-5e2d-b4cb-a3d95fd38f54")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 177.8 91.44 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3734,7 +3841,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "976b1e45-8b89-5f87-844d-575efd74c2f5")
+		(uuid "a5bc8d78-c62e-5c4c-a3b2-e5382eec1dcd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 177.8 93.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3747,7 +3854,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "4c6f6343-79d7-5d79-8bd9-3a3d74a6c984")
+		(uuid "e2e47602-c20a-5930-8289-1c1dff6b9ccf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 177.8 96.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3760,7 +3867,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "8dc72ace-4636-5a35-b218-d913c0091280")
+		(uuid "06ec1429-5336-5630-99d4-1e4c5ca408b6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 177.8 109.22 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3773,7 +3880,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "22910782-5cc6-5ea5-a2b5-2848368a8061")
+		(uuid "99ae09b5-2c6a-5d33-bc42-d144a268667a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 177.8 111.76 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3781,34 +3888,34 @@
 	)
 	(no_connect
 		(at 106.68 99.06)
-		(uuid "33a6c608-b322-59f0-a4af-dabb45d1e7fd")
+		(uuid "140feb70-d34a-5723-b20f-b3fb508e44a5")
 	)
 	(no_connect
 		(at 106.68 101.6)
-		(uuid "208dd81c-f4b5-540c-b2c2-4e6df258c598")
+		(uuid "065ed34f-af57-538f-a91f-6b2258319cd4")
 	)
 	(no_connect
 		(at 106.68 104.14)
-		(uuid "7c7e99a7-2bdd-54a5-aa5c-978acc86b60e")
+		(uuid "8cb106e5-1123-56ac-9803-ce6ea1e9f353")
 	)
 	(no_connect
 		(at 106.68 106.68)
-		(uuid "5c819e69-8a60-56e3-a9c4-7e855ebf5c25")
+		(uuid "6dec7e6c-8053-526c-b2bf-3ffb67ce0a55")
 	)
 	(no_connect
 		(at 106.68 114.3)
-		(uuid "e06f538a-c284-5496-a982-135cbee19da7")
+		(uuid "fd1d78d6-40f9-54d0-9c91-7968850985f4")
 	)
 	(no_connect
 		(at 106.68 116.84)
-		(uuid "a9ee532c-abf4-59df-b957-35a46afb8a4a")
+		(uuid "968852a6-5814-5ad6-b0bb-4a0e63b4f2c1")
 	)
 	(rectangle
 		(start 18 182)
 		(end 210 236)
 		(stroke (width 0.2) (type dash))
 		(fill (type none))
-		(uuid "3c55cd5e-f888-5896-8642-e34abb2d2829")
+		(uuid "59e5202b-082c-5ba8-b4dd-cb8dc9634a10")
 	)
 	(text "3.3V I2C PULL-UP RESISTOR BANK (2.2k to +3V3)"
 		(exclude_from_sim no)
@@ -3819,7 +3926,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "cd5d996d-61da-59cc-9f0b-f843e8ca8524")
+		(uuid "50eedbd6-9b27-59c6-bc0a-857ed2d5fa7b")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -3847,8 +3954,8 @@
 			(at 27.94 200.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "acbf22f4-4467-5bc0-8bdc-af737b5b38a5"))
-		(pin "2" (uuid "c2bc6316-577c-5ac3-8685-d8e650156976"))
+		(pin "1" (uuid "9eb85ddf-a17a-5bba-b187-f1a79c9692e8"))
+		(pin "2" (uuid "2299b14d-de4f-5f4f-90d9-8c61e84d6d76"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3884,7 +3991,7 @@
 			(at 27.94 194.31 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "a5e409c2-85fc-5e74-965c-d5e19c309613"))
+		(pin "1" (uuid "668b9c11-960b-5d3c-b06d-b9eeed82f8aa"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3901,7 +4008,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "e4ff1db6-c543-516c-b9b6-24e69d0840f8")
+		(uuid "1b7393fb-29cc-54b5-87f2-78ecda3986db")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 27.94 209.55 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -3933,8 +4040,8 @@
 			(at 45.72 200.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "59731e52-9a05-5a1a-b760-99c3dcfab51a"))
-		(pin "2" (uuid "ad628b5c-e175-5869-a234-50ffc11d5148"))
+		(pin "1" (uuid "4344e2fd-b49e-5c97-8e68-2b3608a1e321"))
+		(pin "2" (uuid "0dbc06e8-012e-5156-ad16-6db9be34e2b6"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3970,7 +4077,7 @@
 			(at 45.72 194.31 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "f3fec202-b076-5be1-a4ce-24dc38247577"))
+		(pin "1" (uuid "16d8d5b4-2dde-509a-8314-92b6b1ce78ac"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -3987,7 +4094,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "91198c1d-bf20-50ab-bcc8-78ff6387fe39")
+		(uuid "729b3064-267b-502f-9152-630824dbc94f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 45.72 209.55 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -4019,8 +4126,8 @@
 			(at 63.5 200.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "b6eafb08-4c2a-54ed-81f6-fed81b9f7a7f"))
-		(pin "2" (uuid "1b154316-f117-5e2d-b4cb-a3d95fd38f54"))
+		(pin "1" (uuid "1528e54d-ab34-5bdc-9d86-ba193609fa98"))
+		(pin "2" (uuid "9b3f84ce-3773-5deb-b445-c73e4564486b"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4056,7 +4163,7 @@
 			(at 63.5 194.31 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "e2e47602-c20a-5930-8289-1c1dff6b9ccf"))
+		(pin "1" (uuid "4976c8af-ff58-599f-aad3-d42a89fff599"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4073,7 +4180,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "06ec1429-5336-5630-99d4-1e4c5ca408b6")
+		(uuid "0f8d018e-fefe-5dc0-a677-a2adb949e05d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 63.5 209.55 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -4105,8 +4212,8 @@
 			(at 81.28 200.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "140feb70-d34a-5723-b20f-b3fb508e44a5"))
-		(pin "2" (uuid "065ed34f-af57-538f-a91f-6b2258319cd4"))
+		(pin "1" (uuid "99bc61d0-3cbe-5c22-af0e-28d0a015e42a"))
+		(pin "2" (uuid "c376bf18-259c-5e11-a28f-2110ca32e358"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4142,7 +4249,7 @@
 			(at 81.28 194.31 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "6dec7e6c-8053-526c-b2bf-3ffb67ce0a55"))
+		(pin "1" (uuid "9b2b3e66-d299-5440-82b4-7944fcf0f9b2"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4159,7 +4266,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "fd1d78d6-40f9-54d0-9c91-7968850985f4")
+		(uuid "47b548b0-431b-56a9-a638-4259bcfee2e5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 81.28 209.55 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -4191,8 +4298,8 @@
 			(at 99.06 200.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "59e5202b-082c-5ba8-b4dd-cb8dc9634a10"))
-		(pin "2" (uuid "50eedbd6-9b27-59c6-bc0a-857ed2d5fa7b"))
+		(pin "1" (uuid "a8b3cfde-7f02-5d8a-a2a8-a34e378d078e"))
+		(pin "2" (uuid "b5919a45-960a-5cc8-a081-0c7b61f6394c"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4228,7 +4335,7 @@
 			(at 99.06 194.31 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "9eb85ddf-a17a-5bba-b187-f1a79c9692e8"))
+		(pin "1" (uuid "607fb5a5-0a61-57ec-b887-b428a53bc8dd"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4245,7 +4352,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "2299b14d-de4f-5f4f-90d9-8c61e84d6d76")
+		(uuid "cd79f863-bc67-5656-bfee-ed211a96c9ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 99.06 209.55 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -4277,8 +4384,8 @@
 			(at 116.84 200.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "668b9c11-960b-5d3c-b06d-b9eeed82f8aa"))
-		(pin "2" (uuid "1b7393fb-29cc-54b5-87f2-78ecda3986db"))
+		(pin "1" (uuid "4863a963-50e6-5d16-aae1-0cd48e13a585"))
+		(pin "2" (uuid "0cc13ec0-259b-555f-8c7d-c9fca410ea4c"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4314,7 +4421,7 @@
 			(at 116.84 194.31 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "4344e2fd-b49e-5c97-8e68-2b3608a1e321"))
+		(pin "1" (uuid "e053d094-bbb0-581e-8427-b5d147233ea7"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4331,7 +4438,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "0dbc06e8-012e-5156-ad16-6db9be34e2b6")
+		(uuid "0d508bce-966f-5b30-b795-52ba10bfebc7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 116.84 209.55 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -4363,8 +4470,8 @@
 			(at 134.62 200.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "16d8d5b4-2dde-509a-8314-92b6b1ce78ac"))
-		(pin "2" (uuid "729b3064-267b-502f-9152-630824dbc94f"))
+		(pin "1" (uuid "6dad1bc0-edca-5fb0-9bd7-aae32d15e6fe"))
+		(pin "2" (uuid "f0c1ba82-449d-5945-9812-9b7d9228a04d"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4400,7 +4507,7 @@
 			(at 134.62 194.31 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "1528e54d-ab34-5bdc-9d86-ba193609fa98"))
+		(pin "1" (uuid "72e2e422-bb9b-58b8-bb8c-d3e247567805"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4417,7 +4524,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "9b3f84ce-3773-5deb-b445-c73e4564486b")
+		(uuid "0fa4add5-bcb1-54a3-bcd5-e36d8595ed1f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 134.62 209.55 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -4449,8 +4556,8 @@
 			(at 152.4 200.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "4976c8af-ff58-599f-aad3-d42a89fff599"))
-		(pin "2" (uuid "0f8d018e-fefe-5dc0-a677-a2adb949e05d"))
+		(pin "1" (uuid "35212b74-bbd1-5cd2-9842-5d5addc57c96"))
+		(pin "2" (uuid "77da6270-ecad-5670-92b2-91c74b14a6a0"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4486,7 +4593,7 @@
 			(at 152.4 194.31 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "99bc61d0-3cbe-5c22-af0e-28d0a015e42a"))
+		(pin "1" (uuid "99507368-407c-5106-a02a-cc95155c66ab"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4503,7 +4610,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "c376bf18-259c-5e11-a28f-2110ca32e358")
+		(uuid "1bf61b37-8f41-5767-b685-61c852fb1588")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 152.4 209.55 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -4535,8 +4642,8 @@
 			(at 170.18 200.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "9b2b3e66-d299-5440-82b4-7944fcf0f9b2"))
-		(pin "2" (uuid "47b548b0-431b-56a9-a638-4259bcfee2e5"))
+		(pin "1" (uuid "fa127cb1-10ad-5832-9ff3-dc48a1ab3719"))
+		(pin "2" (uuid "4847835a-c8e6-503a-a8a4-d41e472d495b"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4572,7 +4679,7 @@
 			(at 170.18 194.31 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "a8b3cfde-7f02-5d8a-a2a8-a34e378d078e"))
+		(pin "1" (uuid "31c1a312-3934-5d91-a4fb-43f49a494f3b"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4589,7 +4696,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "b5919a45-960a-5cc8-a081-0c7b61f6394c")
+		(uuid "6934110a-1fe8-532f-a9dc-50ebc5d7db6e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 170.18 209.55 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -4621,8 +4728,8 @@
 			(at 187.96 200.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "607fb5a5-0a61-57ec-b887-b428a53bc8dd"))
-		(pin "2" (uuid "cd79f863-bc67-5656-bfee-ed211a96c9ff"))
+		(pin "1" (uuid "de032655-241f-568a-8f99-708aca9cc796"))
+		(pin "2" (uuid "794e5438-13ce-5c44-b096-28135c305b46"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4658,7 +4765,7 @@
 			(at 187.96 194.31 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "4863a963-50e6-5d16-aae1-0cd48e13a585"))
+		(pin "1" (uuid "a3e42d55-f04a-5562-a889-0e2eb9c13014"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4675,7 +4782,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "0cc13ec0-259b-555f-8c7d-c9fca410ea4c")
+		(uuid "1e55a568-a22a-5cd8-bb5b-e1806a4bfac6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 187.96 209.55 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -4686,7 +4793,7 @@
 		(end 400 148)
 		(stroke (width 0.2) (type dash))
 		(fill (type none))
-		(uuid "9711e209-1832-5bf3-b48f-92f3aaabd7f0")
+		(uuid "0c4ca55b-d19c-579f-b0dd-5aa32f245c60")
 	)
 	(text "CONTENTION-FREE SYNC BUFFER & COMBINER\nU2 isolates 1.8V FSYNC1 -> 3.3V; U4 (74LVC2G32) ORs FSYNC1, EXT_SYNC, and optional CAM0_FLASH"
 		(exclude_from_sim no)
@@ -4697,7 +4804,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "e053d094-bbb0-581e-8427-b5d147233ea7")
+		(uuid "05cdc4cb-1349-5580-8991-9a7dbafeec88")
 	)
 	(symbol
 		(lib_id "Logic_LevelTranslator:SN74LV1T34DBV")
@@ -4729,11 +4836,11 @@
 			(at 259.08 53.34 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "bd193f88-901b-5a2f-b9b0-a5211273aad1"))
-		(pin "2" (uuid "6dad1bc0-edca-5fb0-9bd7-aae32d15e6fe"))
-		(pin "3" (uuid "f0c1ba82-449d-5945-9812-9b7d9228a04d"))
-		(pin "4" (uuid "fd61e82f-ad64-517c-aa53-6c04deca1755"))
-		(pin "5" (uuid "72e2e422-bb9b-58b8-bb8c-d3e247567805"))
+		(pin "1" (uuid "32338b46-b959-5681-8e19-e63464224252"))
+		(pin "2" (uuid "001277d9-ed71-52d7-8605-f2e5040467c0"))
+		(pin "3" (uuid "511d7e00-3094-5bdc-9509-3b363769362c"))
+		(pin "4" (uuid "f258f027-5617-5a32-94a0-990d5357e04c"))
+		(pin "5" (uuid "20ff2f9c-fbda-54f7-b931-98e98ad82d63"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4769,7 +4876,7 @@
 			(at 259.08 43.18 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "66a42933-8b21-5bcd-9a98-9bebb7c4ffc4"))
+		(pin "1" (uuid "811e72b4-1842-50cf-b5d4-f53a790526d8"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4805,7 +4912,7 @@
 			(at 259.08 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "77da6270-ecad-5670-92b2-91c74b14a6a0"))
+		(pin "1" (uuid "c5296721-a090-5f49-8390-351e30ce5725"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4841,8 +4948,8 @@
 			(at 243.84 38.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "99507368-407c-5106-a02a-cc95155c66ab"))
-		(pin "2" (uuid "1bf61b37-8f41-5767-b685-61c852fb1588"))
+		(pin "1" (uuid "f0bb1064-cde8-527e-9a6d-03934ec6fa66"))
+		(pin "2" (uuid "60601553-3f25-57fe-8f37-4267ccb4b932"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4878,7 +4985,7 @@
 			(at 243.84 31.75 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "fa127cb1-10ad-5832-9ff3-dc48a1ab3719"))
+		(pin "1" (uuid "3855bf77-8967-5950-a932-49e20665cd7c"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4914,7 +5021,7 @@
 			(at 243.84 44.45 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "276d0961-6558-5af0-9a43-1a8267c0ce1a"))
+		(pin "1" (uuid "b0f20ff9-765b-594f-bf7c-b03de2de028c"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -4931,7 +5038,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "31c1a312-3934-5d91-a4fb-43f49a494f3b")
+		(uuid "b9af8ea2-d412-50fe-825a-9ecea6b0874f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 236.22 53.34 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -4963,8 +5070,8 @@
 			(at 243.84 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "95dc9fe7-1144-5395-be21-b1377c89daba"))
-		(pin "2" (uuid "de032655-241f-568a-8f99-708aca9cc796"))
+		(pin "1" (uuid "a40ca087-8c87-5aef-b59f-908f58d0c74c"))
+		(pin "2" (uuid "0b8edec0-5108-5f33-928c-df4c5653c3ac"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5000,7 +5107,7 @@
 			(at 243.84 69.85 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "064f841e-3ac2-5fb3-b601-0f0ad7bfe880"))
+		(pin "1" (uuid "3e25c898-e76d-50b9-b5c0-c614d7692145"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5040,9 +5147,9 @@
 			(at 304.8 55.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "1e55a568-a22a-5cd8-bb5b-e1806a4bfac6"))
-		(pin "2" (uuid "0c4ca55b-d19c-579f-b0dd-5aa32f245c60"))
-		(pin "7" (uuid "05cdc4cb-1349-5580-8991-9a7dbafeec88"))
+		(pin "1" (uuid "470e0fc5-94cf-55a1-adf3-fe0c9553f66f"))
+		(pin "2" (uuid "981f1bb8-6057-5983-a4fc-64cda8fc7d12"))
+		(pin "7" (uuid "a0d4027c-c43a-54d8-8fbb-0ddfe8299efa"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5078,9 +5185,9 @@
 			(at 355.6 66.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "3" (uuid "32338b46-b959-5681-8e19-e63464224252"))
-		(pin "5" (uuid "001277d9-ed71-52d7-8605-f2e5040467c0"))
-		(pin "6" (uuid "511d7e00-3094-5bdc-9509-3b363769362c"))
+		(pin "3" (uuid "7c964356-c324-5793-b9e6-58591507f666"))
+		(pin "5" (uuid "80aaa93c-1155-5824-ad0e-103bb04c88d5"))
+		(pin "6" (uuid "435c4180-9383-5061-8c1a-b7b38f26831a"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5116,8 +5223,8 @@
 			(at 365.76 106.68 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "4" (uuid "20ff2f9c-fbda-54f7-b931-98e98ad82d63"))
-		(pin "8" (uuid "76af2e38-1ceb-5365-b543-759643c10339"))
+		(pin "4" (uuid "5a1634ec-095d-5c0d-ac80-f70fd0a00bf3"))
+		(pin "8" (uuid "bec3433c-a738-592e-a1bb-23173a69cbf6"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5153,7 +5260,7 @@
 			(at 365.76 93.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "cce1850e-8923-5e2b-ae34-6f51c8e37972"))
+		(pin "1" (uuid "3d90b68b-2a96-5eee-9127-44f2553e765e"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5189,7 +5296,7 @@
 			(at 365.76 119.38 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "3a974acb-4958-5477-ae93-c72149c9cbb4"))
+		(pin "1" (uuid "45e9c84c-1bae-5e6a-a145-f1d40bc17334"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5225,8 +5332,8 @@
 			(at 386.08 106.68 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "60601553-3f25-57fe-8f37-4267ccb4b932"))
-		(pin "2" (uuid "7a148b6f-dc5b-5a93-aad9-c6b10be60328"))
+		(pin "1" (uuid "e29ceb0c-2a13-52ae-af79-e076c94d7166"))
+		(pin "2" (uuid "6cd22f3c-8851-5c47-8125-83a81fb7bea0"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5262,7 +5369,7 @@
 			(at 386.08 100.33 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "0ec9970b-88dd-5a2b-a39c-a4df3c0e64a7"))
+		(pin "1" (uuid "8fce2963-50b5-5e5a-a08d-c4d48f096373"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5298,7 +5405,7 @@
 			(at 386.08 113.03 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "b9af8ea2-d412-50fe-825a-9ecea6b0874f"))
+		(pin "1" (uuid "c0d096e2-e829-5d80-b90c-6b475c19e28d"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5334,8 +5441,8 @@
 			(at 266.7 78.74 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "a40ca087-8c87-5aef-b59f-908f58d0c74c"))
-		(pin "2" (uuid "0b8edec0-5108-5f33-928c-df4c5653c3ac"))
+		(pin "1" (uuid "b4f8be77-d618-53de-9bac-5042eea819d2"))
+		(pin "2" (uuid "c4fb18cb-7b0a-51e3-a281-7389613d9e6b"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5352,7 +5459,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "58d63e71-31af-5cda-9cf7-186118da0693")
+		(uuid "40e17f73-2c79-53c4-b70a-722a6376d8b6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 250.19 78.74 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5384,8 +5491,8 @@
 			(at 279.4 88.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "ac888ff4-1fc6-5a06-afea-cf4ec2060db8"))
-		(pin "2" (uuid "470e0fc5-94cf-55a1-adf3-fe0c9553f66f"))
+		(pin "1" (uuid "e144c6cf-0182-5504-90a0-636329725788"))
+		(pin "2" (uuid "a551694f-2970-5509-be90-b361cedcb799"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5421,7 +5528,7 @@
 			(at 279.4 95.25 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "a0d4027c-c43a-54d8-8fbb-0ddfe8299efa"))
+		(pin "1" (uuid "e8eb1a8b-865e-5d5c-a6b3-9d3749456795"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5457,8 +5564,8 @@
 			(at 317.5 88.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "7c964356-c324-5793-b9e6-58591507f666"))
-		(pin "2" (uuid "80aaa93c-1155-5824-ad0e-103bb04c88d5"))
+		(pin "1" (uuid "7011acd5-2523-52e6-9b67-ae8d6a811036"))
+		(pin "2" (uuid "887dbe03-b8b2-5a4d-a604-c204c44625ef"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5475,7 +5582,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "435c4180-9383-5061-8c1a-b7b38f26831a")
+		(uuid "c3f489d6-29cf-5cbd-bd99-e3664c95a021")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 300.99 88.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5507,8 +5614,8 @@
 			(at 327.66 99.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "5a1634ec-095d-5c0d-ac80-f70fd0a00bf3"))
-		(pin "2" (uuid "bec3433c-a738-592e-a1bb-23173a69cbf6"))
+		(pin "1" (uuid "4b64cbf8-6c41-5ef4-ab9d-bc0c5d62e714"))
+		(pin "2" (uuid "c81f0f78-2a38-5632-84f8-18de85c99f21"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5544,7 +5651,7 @@
 			(at 327.66 105.41 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "3d90b68b-2a96-5eee-9127-44f2553e765e"))
+		(pin "1" (uuid "6691ae1e-8d63-5fd7-bfab-f4e386e14a2b"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5561,7 +5668,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "49851728-b3cc-5563-a8ec-cb103d3e5f80")
+		(uuid "5a437183-c8a9-5aad-8c09-811530c6a44c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 381 66.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5576,7 +5683,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "45e9c84c-1bae-5e6a-a145-f1d40bc17334")
+		(uuid "6a5c1157-47d5-5564-849b-ebabf5344e13")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -5604,8 +5711,8 @@
 			(at 254 119.38 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "e29ceb0c-2a13-52ae-af79-e076c94d7166"))
-		(pin "2" (uuid "6cd22f3c-8851-5c47-8125-83a81fb7bea0"))
+		(pin "1" (uuid "39630846-0543-5c4a-a2a4-7f83edfecb0f"))
+		(pin "2" (uuid "fffc8ba3-9b8b-57cb-8656-812ae4bb534d"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5622,7 +5729,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "a0dd26c2-e9a9-56d2-bd23-8eaf47f851e2")
+		(uuid "ff5c90a1-07cc-5670-a7cf-59c71625fb5a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 240.03 119.38 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5654,8 +5761,8 @@
 			(at 312.42 119.38 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "d2d315a9-dce0-5575-9557-5db8bbece908"))
-		(pin "2" (uuid "c0d096e2-e829-5d80-b90c-6b475c19e28d"))
+		(pin "1" (uuid "1dac5ba4-1364-55b4-8686-20898a3143e8"))
+		(pin "2" (uuid "0e3dac49-8989-5925-836b-0381cc2f4335"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5672,7 +5779,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "e05cd88d-41e6-520e-9646-612b7ac0b16e")
+		(uuid "558d66a7-04dd-5456-bc4f-36fd4c69f152")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 271.78 116.84 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5685,7 +5792,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "b4f8be77-d618-53de-9bac-5042eea819d2")
+		(uuid "14dae4ac-d927-55df-92d7-b30bea4d4aff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 328.93 119.38 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5717,8 +5824,8 @@
 			(at 254 127 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "40e17f73-2c79-53c4-b70a-722a6376d8b6"))
-		(pin "2" (uuid "093cecab-8bfa-52fc-8b37-fc7daee80fd1"))
+		(pin "1" (uuid "1be5c213-0862-5c26-9439-9a05075c4dd2"))
+		(pin "2" (uuid "9e3c553d-f09f-5c09-a123-035338e7debe"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5735,7 +5842,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "e144c6cf-0182-5504-90a0-636329725788")
+		(uuid "3bafa3a1-00e0-5614-a386-7d134280ffdc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 240.03 127 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5767,8 +5874,8 @@
 			(at 312.42 127 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "0f1ef43e-554c-5c49-b685-fd3a76dbbdf6"))
-		(pin "2" (uuid "e8eb1a8b-865e-5d5c-a6b3-9d3749456795"))
+		(pin "1" (uuid "a257f8d9-a020-5d45-aa2d-e827362434ae"))
+		(pin "2" (uuid "195cd6d4-065f-5da7-a4af-cfb6e5c21d22"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5785,7 +5892,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "0563284a-38eb-5165-864b-999ece3a6d5c")
+		(uuid "51be0afa-131f-5b3c-a914-1078bd3a3f36")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 271.78 124.46 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5798,7 +5905,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "7011acd5-2523-52e6-9b67-ae8d6a811036")
+		(uuid "0ffffaff-f228-51d3-9056-681a9280684d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 328.93 127 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5830,8 +5937,8 @@
 			(at 254 134.62 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "c3f489d6-29cf-5cbd-bd99-e3664c95a021"))
-		(pin "2" (uuid "b3aaf1ae-4cea-5fb8-8649-83b6cda9d230"))
+		(pin "1" (uuid "145117e9-dbd7-522f-b4b8-04284b5a1608"))
+		(pin "2" (uuid "eedace5a-b003-59f3-a0f7-5d4c5dc16bb0"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5848,7 +5955,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "4b64cbf8-6c41-5ef4-ab9d-bc0c5d62e714")
+		(uuid "a261e839-7db7-5b15-bfdc-856f84cace3b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 240.03 134.62 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5880,8 +5987,8 @@
 			(at 312.42 134.62 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "72173510-0c18-5de6-b22f-af13318abf22"))
-		(pin "2" (uuid "6691ae1e-8d63-5fd7-bfab-f4e386e14a2b"))
+		(pin "1" (uuid "cf625f11-d059-5eb8-8ee2-dced55dd977e"))
+		(pin "2" (uuid "dcb29909-ae85-58df-8494-923d24858018"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5898,7 +6005,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "5a437183-c8a9-5aad-8c09-811530c6a44c")
+		(uuid "b7dff9e9-9df3-597d-8535-61b8b2edbfb6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 271.78 132.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5911,7 +6018,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "6a5c1157-47d5-5564-849b-ebabf5344e13")
+		(uuid "df83a2fc-4ade-5ddb-9fcc-caef1d45d57d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 328.93 134.62 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5943,8 +6050,8 @@
 			(at 254 142.24 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "39630846-0543-5c4a-a2a4-7f83edfecb0f"))
-		(pin "2" (uuid "fffc8ba3-9b8b-57cb-8656-812ae4bb534d"))
+		(pin "1" (uuid "f97e9bfc-92f6-5f9d-9088-31bb9b7137b0"))
+		(pin "2" (uuid "fc3e8999-7162-5d64-a42b-962c256b89d6"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -5961,7 +6068,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "ff5c90a1-07cc-5670-a7cf-59c71625fb5a")
+		(uuid "ba504c3c-3682-5286-b58a-72cc9e29e897")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 240.03 142.24 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -5993,8 +6100,8 @@
 			(at 312.42 142.24 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "1dac5ba4-1364-55b4-8686-20898a3143e8"))
-		(pin "2" (uuid "0e3dac49-8989-5925-836b-0381cc2f4335"))
+		(pin "1" (uuid "4fd603f4-34fb-53d2-af26-367c48e11fb9"))
+		(pin "2" (uuid "9a21fa7d-3e81-5c56-bfdf-dea8ca11c6e6"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -6011,7 +6118,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "558d66a7-04dd-5456-bc4f-36fd4c69f152")
+		(uuid "f6aec178-1fd8-5792-a9cc-e99862581795")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 271.78 139.7 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6024,7 +6131,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "14dae4ac-d927-55df-92d7-b30bea4d4aff")
+		(uuid "b1713758-3822-5417-b133-945ff5123e6b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 328.93 142.24 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6035,7 +6142,7 @@
 		(end 400 244)
 		(stroke (width 0.2) (type dash))
 		(fill (type none))
-		(uuid "c99c04a2-a040-5936-a742-b1d59e724c1b")
+		(uuid "94662b55-9535-5e5d-a1d0-2289568e8bb1")
 	)
 	(text "EXTERNAL SYNC HEADER (J6, JST SH 1x9) & QWIIC (J7, JST SH 1x4) + ESD"
 		(exclude_from_sim no)
@@ -6046,7 +6153,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "1be5c213-0862-5c26-9439-9a05075c4dd2")
+		(uuid "03977702-2e68-54bc-b346-54d96f82508e")
 	)
 	(symbol
 		(lib_id "Connector_Generic_MountingPin:Conn_01x09_MountingPin")
@@ -6078,16 +6185,16 @@
 			(at 274.32 185.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "3bafa3a1-00e0-5614-a386-7d134280ffdc"))
-		(pin "2" (uuid "28033a5e-5c5c-5ce4-9daa-b0352938eefd"))
-		(pin "3" (uuid "a257f8d9-a020-5d45-aa2d-e827362434ae"))
-		(pin "4" (uuid "195cd6d4-065f-5da7-a4af-cfb6e5c21d22"))
-		(pin "5" (uuid "51be0afa-131f-5b3c-a914-1078bd3a3f36"))
-		(pin "6" (uuid "0ffffaff-f228-51d3-9056-681a9280684d"))
-		(pin "7" (uuid "d4182f32-b233-519f-81c2-67788c475807"))
-		(pin "8" (uuid "145117e9-dbd7-522f-b4b8-04284b5a1608"))
-		(pin "9" (uuid "eedace5a-b003-59f3-a0f7-5d4c5dc16bb0"))
-		(pin "MP" (uuid "a261e839-7db7-5b15-bfdc-856f84cace3b"))
+		(pin "1" (uuid "c6c4bf90-5dec-5a0a-bb6f-cc112a2d840b"))
+		(pin "2" (uuid "1b14bcb9-7a69-5783-b392-95fc036fd344"))
+		(pin "3" (uuid "58a8d045-38b4-54a3-9bdc-fb641bfaec3f"))
+		(pin "4" (uuid "6307cce3-2fc8-5ea7-9721-328455a5a0e0"))
+		(pin "5" (uuid "007660bd-1026-5a2c-bd60-aac9a7bcd6f0"))
+		(pin "6" (uuid "f60770b5-baac-5741-bdde-359740aed40b"))
+		(pin "7" (uuid "4f8e3657-72f0-5307-82a2-07a041d022d4"))
+		(pin "8" (uuid "1a9eb15f-424e-5570-9545-d7a387396bad"))
+		(pin "9" (uuid "c33e1c8a-dee0-556d-b073-2acb4683c416"))
+		(pin "MP" (uuid "300e9443-90ca-5f06-aa04-81d81dfdf9a1"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -6123,7 +6230,7 @@
 			(at 264.16 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "cf625f11-d059-5eb8-8ee2-dced55dd977e"))
+		(pin "1" (uuid "a7a79578-ce5b-5e95-a0e1-19f89e4eff0f"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -6140,7 +6247,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "dcb29909-ae85-58df-8494-923d24858018")
+		(uuid "8ab0351e-c7cd-5757-b159-37aba84765ce")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 254 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6153,7 +6260,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "b7dff9e9-9df3-597d-8535-61b8b2edbfb6")
+		(uuid "42da1c74-06b9-5d7b-bfe5-cbd4b37f6de4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 254 180.34 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6166,7 +6273,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "df83a2fc-4ade-5ddb-9fcc-caef1d45d57d")
+		(uuid "2d04bfbe-7f95-53a8-b332-cd2bffce0168")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 254 182.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6179,7 +6286,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "e1046e1c-96ea-5717-8528-fdf774e72be7")
+		(uuid "39b3cb1d-0e80-5d8b-9fa7-1c52ef39db02")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 254 185.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6192,7 +6299,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "f97e9bfc-92f6-5f9d-9088-31bb9b7137b0")
+		(uuid "2d52d502-ea17-5400-869d-731e23c6b54c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 254 187.96 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6205,7 +6312,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "fc3e8999-7162-5d64-a42b-962c256b89d6")
+		(uuid "2725bf08-e239-5fca-a3bf-bffe2819d968")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 254 190.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6218,7 +6325,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "ba504c3c-3682-5286-b58a-72cc9e29e897")
+		(uuid "d9e8f46d-f93f-58c1-b4e4-d4b582dc08a9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 254 193.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6250,7 +6357,7 @@
 			(at 264.16 198.12 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "4fd603f4-34fb-53d2-af26-367c48e11fb9"))
+		(pin "1" (uuid "5955f97d-46c0-5783-97ce-b83f2b8aabc3"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -6286,7 +6393,7 @@
 			(at 274.32 203.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "f6aec178-1fd8-5792-a9cc-e99862581795"))
+		(pin "1" (uuid "44eab9af-f02d-5132-9e2e-c46d79cf2489"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -6326,11 +6433,11 @@
 			(at 274.32 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "94662b55-9535-5e5d-a1d0-2289568e8bb1"))
-		(pin "2" (uuid "03977702-2e68-54bc-b346-54d96f82508e"))
-		(pin "3" (uuid "27fd7d81-16c9-5cac-90bb-c49969729812"))
-		(pin "4" (uuid "c6c4bf90-5dec-5a0a-bb6f-cc112a2d840b"))
-		(pin "MP" (uuid "1b14bcb9-7a69-5783-b392-95fc036fd344"))
+		(pin "1" (uuid "780d1964-8f15-525a-932b-7ad73e533554"))
+		(pin "2" (uuid "c2efd2a8-247b-503f-8637-bcb855e40fe0"))
+		(pin "3" (uuid "4fb160ac-1f5c-558a-956f-63148c99a453"))
+		(pin "4" (uuid "465dfdb8-f9b1-5ca8-a422-9f5f7a79345b"))
+		(pin "MP" (uuid "8dcd4e96-9875-51dc-98b7-103195b17d4d"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -6366,7 +6473,7 @@
 			(at 264.16 220.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "6307cce3-2fc8-5ea7-9721-328455a5a0e0"))
+		(pin "1" (uuid "ee77478b-1fde-5625-b6fa-0e2f6c5fc422"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -6383,7 +6490,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "007660bd-1026-5a2c-bd60-aac9a7bcd6f0")
+		(uuid "2da744e5-c7d7-5d13-8b7a-967bc29aaa28")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 254 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6396,7 +6503,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "f60770b5-baac-5741-bdde-359740aed40b")
+		(uuid "dba12be0-eb45-514e-a27b-f747457b13ca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 254 228.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6409,7 +6516,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "4f8e3657-72f0-5307-82a2-07a041d022d4")
+		(uuid "d2b3be19-b51d-57c5-a744-cf4a322cd73c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 254 231.14 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6441,7 +6548,7 @@
 			(at 274.32 238.76 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "c33e1c8a-dee0-556d-b073-2acb4683c416"))
+		(pin "1" (uuid "22758b0b-f8e6-5a5f-a6cf-cbc60fd94874"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -6481,16 +6588,16 @@
 			(at 347.98 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "22b992db-c5ad-5c57-b286-b48f9c14e732"))
-		(pin "2" (uuid "a7a79578-ce5b-5e95-a0e1-19f89e4eff0f"))
-		(pin "3" (uuid "8ab0351e-c7cd-5757-b159-37aba84765ce"))
-		(pin "4" (uuid "42da1c74-06b9-5d7b-bfe5-cbd4b37f6de4"))
-		(pin "5" (uuid "2d04bfbe-7f95-53a8-b332-cd2bffce0168"))
-		(pin "6" (uuid "39b3cb1d-0e80-5d8b-9fa7-1c52ef39db02"))
-		(pin "7" (uuid "2d52d502-ea17-5400-869d-731e23c6b54c"))
-		(pin "8" (uuid "2725bf08-e239-5fca-a3bf-bffe2819d968"))
-		(pin "9" (uuid "d9e8f46d-f93f-58c1-b4e4-d4b582dc08a9"))
-		(pin "10" (uuid "aed51f0b-acba-5bcd-a36c-de7804225c55"))
+		(pin "1" (uuid "0713b495-d01a-5943-b7c5-9039d299f435"))
+		(pin "2" (uuid "b5e03413-f01e-58d0-b941-1edde5a9991c"))
+		(pin "3" (uuid "7b515ddb-b6c2-52b5-82be-36c36ee32f02"))
+		(pin "4" (uuid "3bea0ef1-4917-53cb-8459-f60b77d03d75"))
+		(pin "5" (uuid "bdb7a669-6cf3-5ccf-9fe6-e71fd6dcfbb3"))
+		(pin "6" (uuid "a31f1f25-397a-5477-9e01-f2bdf40a2aeb"))
+		(pin "7" (uuid "f909f475-f8e0-5eaf-ac21-901e0b65acdf"))
+		(pin "8" (uuid "990e719f-38fa-5a69-9448-dc7656c12d57"))
+		(pin "9" (uuid "db70c862-5763-5f24-8daf-d4f45478b2b8"))
+		(pin "10" (uuid "0ba09348-c364-55c8-a015-74c7bd2a8b0e"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -6526,7 +6633,7 @@
 			(at 347.98 193.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "82c21160-0eef-5f15-b93f-8d336061d0ca"))
+		(pin "1" (uuid "40cdeec3-5bc3-53ee-8352-058cc9e036bf"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -6543,7 +6650,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "44eab9af-f02d-5132-9e2e-c46d79cf2489")
+		(uuid "82b5c312-b294-50db-b079-2532bf11ad8f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 325.12 175.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6556,7 +6663,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "4eb5ffd6-6c8b-5b77-8d92-dfd0fd345a43")
+		(uuid "81212ca2-1fd3-5680-ad83-198c35d4f837")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 325.12 170.18 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6569,7 +6676,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "780d1964-8f15-525a-932b-7ad73e533554")
+		(uuid "ed91c478-fdff-5181-81e4-da2ff1b5247c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 325.12 180.34 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6582,7 +6689,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "c2efd2a8-247b-503f-8637-bcb855e40fe0")
+		(uuid "fa5412aa-2faa-50a7-87f8-9763f1483990")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 325.12 185.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6595,7 +6702,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "4fb160ac-1f5c-558a-956f-63148c99a453")
+		(uuid "2fe33a6e-82a9-5c95-87fd-f289d743a6aa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 370.84 175.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6608,7 +6715,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "465dfdb8-f9b1-5ca8-a422-9f5f7a79345b")
+		(uuid "7dc65505-ae75-5222-8e74-09bd61e99a73")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 370.84 170.18 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6621,7 +6728,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "8dcd4e96-9875-51dc-98b7-103195b17d4d")
+		(uuid "250ea068-0d72-5ee9-85f1-c2c311d0cfc6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 370.84 180.34 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6634,7 +6741,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "4b8778fa-1967-5d5d-aef0-19ff88147854")
+		(uuid "de2d6ef6-522b-5ff6-86bc-31b994e18530")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 370.84 185.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6670,16 +6777,16 @@
 			(at 347.98 220.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "2da744e5-c7d7-5d13-8b7a-967bc29aaa28"))
-		(pin "2" (uuid "dba12be0-eb45-514e-a27b-f747457b13ca"))
-		(pin "3" (uuid "d2b3be19-b51d-57c5-a744-cf4a322cd73c"))
-		(pin "4" (uuid "8c344ba1-7ddb-536e-89a5-d7a6e0d0f123"))
-		(pin "5" (uuid "22758b0b-f8e6-5a5f-a6cf-cbc60fd94874"))
-		(pin "6" (uuid "5ad3f557-57ab-52bb-bff6-73805440a3b3"))
-		(pin "7" (uuid "0713b495-d01a-5943-b7c5-9039d299f435"))
-		(pin "8" (uuid "b5e03413-f01e-58d0-b941-1edde5a9991c"))
-		(pin "9" (uuid "7b515ddb-b6c2-52b5-82be-36c36ee32f02"))
-		(pin "10" (uuid "3bea0ef1-4917-53cb-8459-f60b77d03d75"))
+		(pin "1" (uuid "c247425c-cedd-5ae6-a313-8a8a3cc7fc23"))
+		(pin "2" (uuid "a0572571-22a9-5c4a-a6a0-d24d8dceed86"))
+		(pin "3" (uuid "74810b6e-95d1-529c-b8cd-8022b8e0fe54"))
+		(pin "4" (uuid "9a861c65-e84a-5b25-8591-fadceab590ea"))
+		(pin "5" (uuid "20aa2fd7-4a46-57ba-a850-d9b29290cb57"))
+		(pin "6" (uuid "94f7ffc2-659a-5265-a114-ecba447d1984"))
+		(pin "7" (uuid "f646b53b-59d7-5fa9-9b2b-e7c11c20a045"))
+		(pin "8" (uuid "2b6a62dd-c5d7-57b5-9a0d-5acb0bf6ee95"))
+		(pin "9" (uuid "3e0baa7f-eaab-5a54-993d-63195a655c07"))
+		(pin "10" (uuid "48b36e12-9324-5347-a77c-f0bf44d7df2d"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -6715,7 +6822,7 @@
 			(at 347.98 236.22 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "a31f1f25-397a-5477-9e01-f2bdf40a2aeb"))
+		(pin "1" (uuid "2ba033fc-d123-5eec-a341-895952e28df6"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
@@ -6732,7 +6839,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "f909f475-f8e0-5eaf-ac21-901e0b65acdf")
+		(uuid "05d49728-282c-5d74-9c89-96399d5e0d4d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 325.12 218.44 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6745,7 +6852,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "990e719f-38fa-5a69-9448-dc7656c12d57")
+		(uuid "188bde0a-e029-5500-95f8-06a3fe132690")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 325.12 213.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6758,7 +6865,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "db70c862-5763-5f24-8daf-d4f45478b2b8")
+		(uuid "124f26de-1cbf-5755-821f-0c4622e92f64")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 325.12 223.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6771,7 +6878,7 @@
 			(font (size 1.15 1.15))
 			(justify right)
 		)
-		(uuid "0ba09348-c364-55c8-a015-74c7bd2a8b0e")
+		(uuid "2575e4bd-a71d-55c7-98e6-4c6391935d26")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 325.12 228.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6784,7 +6891,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "998a20a6-4ca5-5415-a7d8-23b996b0bd91")
+		(uuid "a49cce9a-976e-5829-8964-7fb9ea6f20ec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 370.84 218.44 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6797,7 +6904,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "40cdeec3-5bc3-53ee-8352-058cc9e036bf")
+		(uuid "ef031126-4b41-5fa3-b186-e8db040bec3d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 370.84 213.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6810,7 +6917,7 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "82b5c312-b294-50db-b079-2532bf11ad8f")
+		(uuid "ef7c3e9f-a6c9-5e82-badc-748150a00b70")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 370.84 223.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
@@ -6823,767 +6930,1001 @@
 			(font (size 1.15 1.15))
 			(justify left)
 		)
-		(uuid "81212ca2-1fd3-5680-ad83-198c35d4f837")
+		(uuid "45307ac0-b9e9-502e-af5e-1601cfcf507e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 370.84 228.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(rectangle
+		(start 18 240)
+		(end 210 274)
+		(stroke (width 0.2) (type dash))
+		(fill (type none))
+		(uuid "4219f14a-912b-58c5-8c60-6676a383fdf9")
+	)
+	(text "UPSTREAM I2C3 & SYNC TIMING DEBUG TEST POINTS (1.0mm SMD Pads)"
+		(exclude_from_sim no)
+		(at 22 243 0)
+		(effects
+			(font
+				(size 1.3 1.3) (bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "c2d57764-ce27-58fa-b64e-b1af65a12375")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 30.48 261.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "1fd13836-c83e-5245-a5c4-42f190305511")
+		(property "Reference" "TP16"
+			(at 30.48 256.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "I2C3_SCL"
+			(at 30.48 265.42 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 30.48 261.62 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 30.48 261.62 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "d11b1ef2-72b8-5c14-b61c-73d4b9d75c31"))
+		(instances
+			(project "rogue-mipi-4cam"
+				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
+					(reference "TP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "I2C3_SCL"
+		(shape bidirectional)
+		(at 40.64 261.62 0)
+		(effects
+			(font (size 1.15 1.15))
+			(justify left)
+		)
+		(uuid "06028ae7-f422-50f1-8fd6-2c1628e11e7f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.64 261.62 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 76.2 261.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "41709e5f-61e4-525b-abf3-a88e359cdc7d")
+		(property "Reference" "TP17"
+			(at 76.2 256.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "I2C3_SDA"
+			(at 76.2 265.42 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 76.2 261.62 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 76.2 261.62 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "9734206f-b2c1-5fd6-9690-c932b86f18f8"))
+		(instances
+			(project "rogue-mipi-4cam"
+				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "I2C3_SDA"
+		(shape bidirectional)
+		(at 86.36 261.62 0)
+		(effects
+			(font (size 1.15 1.15))
+			(justify left)
+		)
+		(uuid "d8542f8e-e07a-5c80-aa9d-ce1c55e14747")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.36 261.62 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 121.92 261.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "4f38f47d-4769-5be1-ae75-f103a5cc6684")
+		(property "Reference" "TP18"
+			(at 121.92 256.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "FSYNC1_1V8"
+			(at 121.92 265.42 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 121.92 261.62 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 121.92 261.62 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "35feaf3e-617e-5e78-869b-5264bfca8571"))
+		(instances
+			(project "rogue-mipi-4cam"
+				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
+					(reference "TP18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "FSYNC1"
+		(shape bidirectional)
+		(at 132.08 261.62 0)
+		(effects
+			(font (size 1.15 1.15))
+			(justify left)
+		)
+		(uuid "c3bba076-ce8b-5b96-86ac-abdceb203e6b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 261.62 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 167.64 261.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "6a1d45e6-adbd-5de1-a315-1070db4c8eb8")
+		(property "Reference" "TP19"
+			(at 167.64 256.62 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SYNC_3V3"
+			(at 167.64 265.42 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 167.64 261.62 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 167.64 261.62 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "2ebc7e41-b427-559f-bea7-2ca82107ee81"))
+		(instances
+			(project "rogue-mipi-4cam"
+				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd/14b1a732-0041-5f75-801c-e2d57e497894"
+					(reference "TP19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "CAM_SYNC_3V3"
+		(shape bidirectional)
+		(at 177.8 261.62 0)
+		(effects
+			(font (size 1.15 1.15))
+			(justify left)
+		)
+		(uuid "621cba16-99cf-572b-85a3-c6b81577a617")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.8 261.62 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
 	(wire
 		(pts (xy 96.52 63.5) (xy 96.52 73.66))
 		(stroke (width 0) (type default))
-		(uuid "ed91c478-fdff-5181-81e4-da2ff1b5247c")
+		(uuid "280e871e-9c42-5ddd-b6e9-01b37c745096")
 	)
 	(wire
 		(pts (xy 121.92 54.61) (xy 121.92 57.15))
 		(stroke (width 0) (type default))
-		(uuid "fa5412aa-2faa-50a7-87f8-9763f1483990")
+		(uuid "ac1dc6b0-5576-5014-8d8d-59b171a6be39")
 	)
 	(wire
 		(pts (xy 121.92 64.77) (xy 121.92 67.31))
 		(stroke (width 0) (type default))
-		(uuid "2fe33a6e-82a9-5c95-87fd-f289d743a6aa")
+		(uuid "be50f64d-a18b-5a73-98fe-0790360b4d6f")
 	)
 	(wire
 		(pts (xy 96.52 121.92) (xy 96.52 127))
 		(stroke (width 0) (type default))
-		(uuid "7dc65505-ae75-5222-8e74-09bd61e99a73")
+		(uuid "61e2018a-10d6-5230-a6f4-98575d8ae2b0")
 	)
 	(wire
 		(pts (xy 76.2 104.14) (xy 86.36 104.14))
 		(stroke (width 0) (type default))
-		(uuid "250ea068-0d72-5ee9-85f1-c2c311d0cfc6")
+		(uuid "74ea82bc-c382-5a24-84d1-10aa61dc50b9")
 	)
 	(wire
 		(pts (xy 76.2 106.68) (xy 86.36 106.68))
 		(stroke (width 0) (type default))
-		(uuid "de2d6ef6-522b-5ff6-86bc-31b994e18530")
+		(uuid "9f5ebf89-f3b7-54cb-b853-d18a03622034")
 	)
 	(wire
 		(pts (xy 76.2 109.22) (xy 86.36 109.22))
 		(stroke (width 0) (type default))
-		(uuid "9a6b75c2-a9d9-5f0d-a8d6-f16797960881")
+		(uuid "4a271823-df3d-5cef-abae-4be323d194c7")
 	)
 	(wire
 		(pts (xy 76.2 104.14) (xy 76.2 106.68))
 		(stroke (width 0) (type default))
-		(uuid "c247425c-cedd-5ae6-a313-8a8a3cc7fc23")
+		(uuid "65ff4ffd-1676-58e0-9e93-d862fdf71945")
 	)
 	(wire
 		(pts (xy 76.2 106.68) (xy 76.2 109.22))
 		(stroke (width 0) (type default))
-		(uuid "a0572571-22a9-5c4a-a6a0-d24d8dceed86")
+		(uuid "2a38c496-8d25-55e5-ac53-1c082d0f491e")
 	)
 	(wire
 		(pts (xy 76.2 109.22) (xy 76.2 114.3))
 		(stroke (width 0) (type default))
-		(uuid "74810b6e-95d1-529c-b8cd-8022b8e0fe54")
+		(uuid "a4d2845e-3c10-5adf-8c3d-602aa477a38f")
 	)
 	(wire
 		(pts (xy 68.58 91.44) (xy 86.36 91.44))
 		(stroke (width 0) (type default))
-		(uuid "9a861c65-e84a-5b25-8591-fadceab590ea")
+		(uuid "8fd206bb-aa2b-5f6b-924c-f68fd62dbef3")
 	)
 	(wire
 		(pts (xy 68.58 87.63) (xy 68.58 91.44))
 		(stroke (width 0) (type default))
-		(uuid "20aa2fd7-4a46-57ba-a850-d9b29290cb57")
+		(uuid "591c238f-3fb4-5d4c-8182-643805c6099c")
 	)
 	(wire
 		(pts (xy 68.58 77.47) (xy 68.58 80.01))
 		(stroke (width 0) (type default))
-		(uuid "94f7ffc2-659a-5265-a114-ecba447d1984")
+		(uuid "7f5f4537-c88f-56a4-8b7c-d00a4030b870")
 	)
 	(wire
 		(pts (xy 35.56 78.74) (xy 66.04 78.74))
 		(stroke (width 0) (type default))
-		(uuid "f646b53b-59d7-5fa9-9b2b-e7c11c20a045")
+		(uuid "1314e7b6-195b-5201-94ea-639f226173dc")
 	)
 	(wire
 		(pts (xy 66.04 78.74) (xy 86.36 78.74))
 		(stroke (width 0) (type default))
-		(uuid "2b6a62dd-c5d7-57b5-9a0d-5acb0bf6ee95")
+		(uuid "1d4000f6-dd3e-58cb-b35c-36f00a629d33")
 	)
 	(wire
 		(pts (xy 66.04 69.85) (xy 66.04 78.74))
 		(stroke (width 0) (type default))
-		(uuid "3e0baa7f-eaab-5a54-993d-63195a655c07")
+		(uuid "2883c01b-b9f8-5543-a0fe-5323a0345c02")
 	)
 	(wire
 		(pts (xy 66.04 59.69) (xy 66.04 62.23))
 		(stroke (width 0) (type default))
-		(uuid "48b36e12-9324-5347-a77c-f0bf44d7df2d")
+		(uuid "f35c199a-1b3b-57b3-a886-54e5b7f40404")
 	)
 	(wire
 		(pts (xy 35.56 81.28) (xy 48.26 81.28))
 		(stroke (width 0) (type default))
-		(uuid "9417d1cc-cc45-5616-8cde-5790f9906ada")
+		(uuid "996ce31c-d31d-5c26-a337-9d6de2907844")
 	)
 	(wire
 		(pts (xy 48.26 81.28) (xy 86.36 81.28))
 		(stroke (width 0) (type default))
-		(uuid "2ba033fc-d123-5eec-a341-895952e28df6")
+		(uuid "038add56-26d1-5f82-8d0e-045ccc9f5c53")
 	)
 	(wire
 		(pts (xy 48.26 72.39) (xy 48.26 81.28))
 		(stroke (width 0) (type default))
-		(uuid "05d49728-282c-5d74-9c89-96399d5e0d4d")
+		(uuid "24d08f5e-2583-52d2-8a27-c4d49350ccc2")
 	)
 	(wire
 		(pts (xy 48.26 62.23) (xy 48.26 64.77))
 		(stroke (width 0) (type default))
-		(uuid "188bde0a-e029-5500-95f8-06a3fe132690")
+		(uuid "8b508b9d-c069-5dd4-af95-4e1542cd34da")
 	)
 	(wire
 		(pts (xy 106.68 78.74) (xy 177.8 78.74))
 		(stroke (width 0) (type default))
-		(uuid "124f26de-1cbf-5755-821f-0c4622e92f64")
+		(uuid "1cdb355a-e0bb-5a81-9646-1360dd1fb55d")
 	)
 	(wire
 		(pts (xy 106.68 81.28) (xy 177.8 81.28))
 		(stroke (width 0) (type default))
-		(uuid "2575e4bd-a71d-55c7-98e6-4c6391935d26")
+		(uuid "6b34af9c-5258-5e06-a5a2-b67bde46ef8a")
 	)
 	(wire
 		(pts (xy 106.68 83.82) (xy 177.8 83.82))
 		(stroke (width 0) (type default))
-		(uuid "a49cce9a-976e-5829-8964-7fb9ea6f20ec")
+		(uuid "2544ea79-02eb-57eb-9e79-3ef1702235aa")
 	)
 	(wire
 		(pts (xy 106.68 86.36) (xy 177.8 86.36))
 		(stroke (width 0) (type default))
-		(uuid "ef031126-4b41-5fa3-b186-e8db040bec3d")
+		(uuid "6a3b66b4-cf82-5373-980a-ed0691b77b15")
 	)
 	(wire
 		(pts (xy 106.68 88.9) (xy 177.8 88.9))
 		(stroke (width 0) (type default))
-		(uuid "ef7c3e9f-a6c9-5e82-badc-748150a00b70")
+		(uuid "56168b32-2c5b-513f-a3e0-372e1318b184")
 	)
 	(wire
 		(pts (xy 106.68 91.44) (xy 177.8 91.44))
 		(stroke (width 0) (type default))
-		(uuid "45307ac0-b9e9-502e-af5e-1601cfcf507e")
+		(uuid "52df1259-96af-5c67-ada1-47dc1a1f060a")
 	)
 	(wire
 		(pts (xy 106.68 93.98) (xy 177.8 93.98))
 		(stroke (width 0) (type default))
-		(uuid "4219f14a-912b-58c5-8c60-6676a383fdf9")
+		(uuid "b3a1e5ee-d6c4-53e5-a2c8-3d8d70fa900c")
 	)
 	(wire
 		(pts (xy 106.68 96.52) (xy 177.8 96.52))
 		(stroke (width 0) (type default))
-		(uuid "c2d57764-ce27-58fa-b64e-b1af65a12375")
+		(uuid "da7f8681-4947-51e2-9b8e-7e4414ba5825")
 	)
 	(wire
 		(pts (xy 106.68 109.22) (xy 177.8 109.22))
 		(stroke (width 0) (type default))
-		(uuid "8181d378-b07b-5da3-853b-dfc990401edd")
+		(uuid "8e7ba4c6-1c19-56e4-a71d-517e86e5ec73")
 	)
 	(wire
 		(pts (xy 106.68 111.76) (xy 177.8 111.76))
 		(stroke (width 0) (type default))
-		(uuid "d11b1ef2-72b8-5c14-b61c-73d4b9d75c31")
+		(uuid "98a8da2b-58f6-57b9-b637-2ca8f35db741")
 	)
 	(wire
 		(pts (xy 27.94 194.31) (xy 27.94 196.85))
 		(stroke (width 0) (type default))
-		(uuid "06028ae7-f422-50f1-8fd6-2c1628e11e7f")
+		(uuid "4468d0c5-f9d9-551c-8fe3-b264edfb68b3")
 	)
 	(wire
 		(pts (xy 27.94 204.47) (xy 27.94 209.55))
 		(stroke (width 0) (type default))
-		(uuid "d8efdda8-0797-5eac-89df-b80b9ea1eb69")
+		(uuid "bbd81243-2b2e-5034-a593-fc702ced4d54")
 	)
 	(wire
 		(pts (xy 45.72 194.31) (xy 45.72 196.85))
 		(stroke (width 0) (type default))
-		(uuid "9734206f-b2c1-5fd6-9690-c932b86f18f8")
+		(uuid "a65ae227-5a1f-506d-9ef4-b9d7023e1440")
 	)
 	(wire
 		(pts (xy 45.72 204.47) (xy 45.72 209.55))
 		(stroke (width 0) (type default))
-		(uuid "d8542f8e-e07a-5c80-aa9d-ce1c55e14747")
+		(uuid "eeb8c76d-0fb3-5b6d-b406-f5c1b6567c94")
 	)
 	(wire
 		(pts (xy 63.5 194.31) (xy 63.5 196.85))
 		(stroke (width 0) (type default))
-		(uuid "6bc90698-cf12-5fa7-bb81-9c420ea137f0")
+		(uuid "37c04f94-93cc-59d1-aba6-4109413b40ec")
 	)
 	(wire
 		(pts (xy 63.5 204.47) (xy 63.5 209.55))
 		(stroke (width 0) (type default))
-		(uuid "35feaf3e-617e-5e78-869b-5264bfca8571")
+		(uuid "41169909-f7e6-54c9-afa7-4dd59f9c9396")
 	)
 	(wire
 		(pts (xy 81.28 194.31) (xy 81.28 196.85))
 		(stroke (width 0) (type default))
-		(uuid "c3bba076-ce8b-5b96-86ac-abdceb203e6b")
+		(uuid "113aebd0-2f74-5d0f-8fa4-377fa5e1c940")
 	)
 	(wire
 		(pts (xy 81.28 204.47) (xy 81.28 209.55))
 		(stroke (width 0) (type default))
-		(uuid "b6af6031-df7e-533e-bf2e-d1e18bec0636")
+		(uuid "96ec2753-a695-5a4f-a7dc-bce5da615e51")
 	)
 	(wire
 		(pts (xy 99.06 194.31) (xy 99.06 196.85))
 		(stroke (width 0) (type default))
-		(uuid "2ebc7e41-b427-559f-bea7-2ca82107ee81")
+		(uuid "2e78a5f4-7874-5d4a-9b80-3840aafd26ee")
 	)
 	(wire
 		(pts (xy 99.06 204.47) (xy 99.06 209.55))
 		(stroke (width 0) (type default))
-		(uuid "621cba16-99cf-572b-85a3-c6b81577a617")
+		(uuid "616f5411-59d0-5fd5-bd5e-cf7e66e8497b")
 	)
 	(wire
 		(pts (xy 116.84 194.31) (xy 116.84 196.85))
 		(stroke (width 0) (type default))
-		(uuid "280e871e-9c42-5ddd-b6e9-01b37c745096")
+		(uuid "65c56200-3d55-5aa6-ad46-cf09f273ea83")
 	)
 	(wire
 		(pts (xy 116.84 204.47) (xy 116.84 209.55))
 		(stroke (width 0) (type default))
-		(uuid "ac1dc6b0-5576-5014-8d8d-59b171a6be39")
+		(uuid "8ae1cc7e-fa39-564c-88b9-aa2ab12e3561")
 	)
 	(wire
 		(pts (xy 134.62 194.31) (xy 134.62 196.85))
 		(stroke (width 0) (type default))
-		(uuid "be50f64d-a18b-5a73-98fe-0790360b4d6f")
+		(uuid "5d0c9e90-ed0a-52ae-93c8-8ae4601ebc5f")
 	)
 	(wire
 		(pts (xy 134.62 204.47) (xy 134.62 209.55))
 		(stroke (width 0) (type default))
-		(uuid "61e2018a-10d6-5230-a6f4-98575d8ae2b0")
+		(uuid "f7e88ff7-5588-5d05-856d-17ae6ef42ff4")
 	)
 	(wire
 		(pts (xy 152.4 194.31) (xy 152.4 196.85))
 		(stroke (width 0) (type default))
-		(uuid "74ea82bc-c382-5a24-84d1-10aa61dc50b9")
+		(uuid "412ee92b-96fd-5368-bf9f-7e47bfc76bd7")
 	)
 	(wire
 		(pts (xy 152.4 204.47) (xy 152.4 209.55))
 		(stroke (width 0) (type default))
-		(uuid "9f5ebf89-f3b7-54cb-b853-d18a03622034")
+		(uuid "a1a9850a-6867-5f59-aef5-f8f758384a74")
 	)
 	(wire
 		(pts (xy 170.18 194.31) (xy 170.18 196.85))
 		(stroke (width 0) (type default))
-		(uuid "4a271823-df3d-5cef-abae-4be323d194c7")
+		(uuid "0d1ae31a-52b4-566e-8f93-c61e6683cfa4")
 	)
 	(wire
 		(pts (xy 170.18 204.47) (xy 170.18 209.55))
 		(stroke (width 0) (type default))
-		(uuid "65ff4ffd-1676-58e0-9e93-d862fdf71945")
+		(uuid "688bd7ab-8953-58fc-a2d5-2d88675c562b")
 	)
 	(wire
 		(pts (xy 187.96 194.31) (xy 187.96 196.85))
 		(stroke (width 0) (type default))
-		(uuid "2a38c496-8d25-55e5-ac53-1c082d0f491e")
+		(uuid "50419e31-65ec-55e0-a428-e3511d3f7d43")
 	)
 	(wire
 		(pts (xy 187.96 204.47) (xy 187.96 209.55))
 		(stroke (width 0) (type default))
-		(uuid "a4d2845e-3c10-5adf-8c3d-602aa477a38f")
+		(uuid "94e27e1f-67d4-500b-9c2a-a683aa302f4b")
 	)
 	(wire
 		(pts (xy 259.08 43.18) (xy 259.08 45.72))
 		(stroke (width 0) (type default))
-		(uuid "8fd206bb-aa2b-5f6b-924c-f68fd62dbef3")
+		(uuid "c461fdbd-ec7d-5acb-9f26-b8dd810f36cc")
 	)
 	(wire
 		(pts (xy 259.08 60.96) (xy 259.08 63.5))
 		(stroke (width 0) (type default))
-		(uuid "591c238f-3fb4-5d4c-8182-643805c6099c")
+		(uuid "2b51d36f-fea1-5752-b655-55b5ad720231")
 	)
 	(wire
 		(pts (xy 243.84 31.75) (xy 243.84 34.29))
 		(stroke (width 0) (type default))
-		(uuid "7f5f4537-c88f-56a4-8b7c-d00a4030b870")
+		(uuid "0c20e9e2-4bdd-546b-8b0b-32f453ce49c3")
 	)
 	(wire
 		(pts (xy 243.84 41.91) (xy 243.84 44.45))
 		(stroke (width 0) (type default))
-		(uuid "1314e7b6-195b-5201-94ea-639f226173dc")
+		(uuid "da9dd7d6-f171-5c8e-b122-9eeda99431b1")
 	)
 	(wire
 		(pts (xy 236.22 53.34) (xy 243.84 53.34))
 		(stroke (width 0) (type default))
-		(uuid "1d4000f6-dd3e-58cb-b35c-36f00a629d33")
+		(uuid "0843c654-5a8b-5fcf-8b54-0e673795d2f7")
 	)
 	(wire
 		(pts (xy 243.84 53.34) (xy 251.46 53.34))
 		(stroke (width 0) (type default))
-		(uuid "2883c01b-b9f8-5543-a0fe-5323a0345c02")
+		(uuid "5bcfdf53-f870-59f3-9ab2-e1095ee3591f")
 	)
 	(wire
 		(pts (xy 243.84 53.34) (xy 243.84 59.69))
 		(stroke (width 0) (type default))
-		(uuid "f35c199a-1b3b-57b3-a886-54e5b7f40404")
+		(uuid "ef6b24b4-21b6-5a52-9303-bab5a25d2859")
 	)
 	(wire
 		(pts (xy 243.84 67.31) (xy 243.84 69.85))
 		(stroke (width 0) (type default))
-		(uuid "996ce31c-d31d-5c26-a337-9d6de2907844")
+		(uuid "5ce60009-020f-5b2b-863e-75055366837d")
 	)
 	(wire
 		(pts (xy 365.76 93.98) (xy 365.76 96.52))
 		(stroke (width 0) (type default))
-		(uuid "038add56-26d1-5f82-8d0e-045ccc9f5c53")
+		(uuid "bda07b8b-ba10-5667-b3e4-6c5e29988c38")
 	)
 	(wire
 		(pts (xy 365.76 116.84) (xy 365.76 119.38))
 		(stroke (width 0) (type default))
-		(uuid "24d08f5e-2583-52d2-8a27-c4d49350ccc2")
+		(uuid "8a23ac80-1c6d-5bff-b45d-93de700604e4")
 	)
 	(wire
 		(pts (xy 386.08 100.33) (xy 386.08 102.87))
 		(stroke (width 0) (type default))
-		(uuid "8b508b9d-c069-5dd4-af95-4e1542cd34da")
+		(uuid "a0a9dbad-59e9-577c-8ad4-e5d7391d7b46")
 	)
 	(wire
 		(pts (xy 386.08 110.49) (xy 386.08 113.03))
 		(stroke (width 0) (type default))
-		(uuid "1cdb355a-e0bb-5a81-9646-1360dd1fb55d")
+		(uuid "92f16a6b-a13a-53a5-a213-692cb2e9bf9b")
 	)
 	(wire
 		(pts (xy 266.7 53.34) (xy 289.56 53.34))
 		(stroke (width 0) (type default))
-		(uuid "6b34af9c-5258-5e06-a5a2-b67bde46ef8a")
+		(uuid "711c917b-f732-5e68-a8f8-0297929f21be")
 	)
 	(wire
 		(pts (xy 250.19 78.74) (xy 262.89 78.74))
 		(stroke (width 0) (type default))
-		(uuid "2544ea79-02eb-57eb-9e79-3ef1702235aa")
+		(uuid "54c222f9-4511-51fc-b06b-90c2bc69a364")
 	)
 	(wire
 		(pts (xy 270.51 78.74) (xy 279.4 78.74))
 		(stroke (width 0) (type default))
-		(uuid "6a3b66b4-cf82-5373-980a-ed0691b77b15")
+		(uuid "c0ac75d7-3879-5712-a8e8-36dd4d423e8f")
 	)
 	(wire
 		(pts (xy 279.4 78.74) (xy 281.94 78.74))
 		(stroke (width 0) (type default))
-		(uuid "56168b32-2c5b-513f-a3e0-372e1318b184")
+		(uuid "0255117c-a203-5e53-9b5a-6df9340240b1")
 	)
 	(wire
 		(pts (xy 281.94 58.42) (xy 281.94 78.74))
 		(stroke (width 0) (type default))
-		(uuid "52df1259-96af-5c67-ada1-47dc1a1f060a")
+		(uuid "9ee1f538-d3bc-52e9-b796-9862e05204c6")
 	)
 	(wire
 		(pts (xy 281.94 58.42) (xy 289.56 58.42))
 		(stroke (width 0) (type default))
-		(uuid "b3a1e5ee-d6c4-53e5-a2c8-3d8d70fa900c")
+		(uuid "8efb44e8-726c-5876-bbfd-066cd453906c")
 	)
 	(wire
 		(pts (xy 279.4 78.74) (xy 279.4 85.09))
 		(stroke (width 0) (type default))
-		(uuid "da7f8681-4947-51e2-9b8e-7e4414ba5825")
+		(uuid "63205165-2829-53f4-93f8-4402e0320b3d")
 	)
 	(wire
 		(pts (xy 279.4 92.71) (xy 279.4 95.25))
 		(stroke (width 0) (type default))
-		(uuid "8e7ba4c6-1c19-56e4-a71d-517e86e5ec73")
+		(uuid "0ce53873-05ac-5085-b1c0-f13ff05f5b5e")
 	)
 	(wire
 		(pts (xy 317.5 55.88) (xy 335.28 55.88))
 		(stroke (width 0) (type default))
-		(uuid "98a8da2b-58f6-57b9-b637-2ca8f35db741")
+		(uuid "4edd60b3-41db-5e6e-9ab1-162effa10329")
 	)
 	(wire
 		(pts (xy 335.28 55.88) (xy 335.28 63.5))
 		(stroke (width 0) (type default))
-		(uuid "4468d0c5-f9d9-551c-8fe3-b264edfb68b3")
+		(uuid "f8ffbeb6-769e-524f-94b5-90ca2b26a5c5")
 	)
 	(wire
 		(pts (xy 335.28 63.5) (xy 340.36 63.5))
 		(stroke (width 0) (type default))
-		(uuid "bbd81243-2b2e-5034-a593-fc702ced4d54")
+		(uuid "4987322a-a5ca-5280-914f-da9c0b51924c")
 	)
 	(wire
 		(pts (xy 300.99 88.9) (xy 313.69 88.9))
 		(stroke (width 0) (type default))
-		(uuid "a65ae227-5a1f-506d-9ef4-b9d7023e1440")
+		(uuid "2f9b6073-e419-5a6f-ba40-2dfc1b2dfdd3")
 	)
 	(wire
 		(pts (xy 321.31 88.9) (xy 327.66 88.9))
 		(stroke (width 0) (type default))
-		(uuid "eeb8c76d-0fb3-5b6d-b406-f5c1b6567c94")
+		(uuid "b74fdea6-1181-58b7-8454-952d50c9b211")
 	)
 	(wire
 		(pts (xy 327.66 88.9) (xy 335.28 88.9))
 		(stroke (width 0) (type default))
-		(uuid "37c04f94-93cc-59d1-aba6-4109413b40ec")
+		(uuid "a73215ec-5e01-56b0-acf0-4da8b6bf0056")
 	)
 	(wire
 		(pts (xy 335.28 68.58) (xy 335.28 88.9))
 		(stroke (width 0) (type default))
-		(uuid "41169909-f7e6-54c9-afa7-4dd59f9c9396")
+		(uuid "c56cea39-067a-57be-8939-86981efc9ec5")
 	)
 	(wire
 		(pts (xy 335.28 68.58) (xy 340.36 68.58))
 		(stroke (width 0) (type default))
-		(uuid "113aebd0-2f74-5d0f-8fa4-377fa5e1c940")
+		(uuid "5865bf46-27fc-52ae-bccb-8245429011eb")
 	)
 	(wire
 		(pts (xy 327.66 88.9) (xy 327.66 95.25))
 		(stroke (width 0) (type default))
-		(uuid "96ec2753-a695-5a4f-a7dc-bce5da615e51")
+		(uuid "e8cc413d-849f-5e27-9efd-e18520bde361")
 	)
 	(wire
 		(pts (xy 327.66 102.87) (xy 327.66 105.41))
 		(stroke (width 0) (type default))
-		(uuid "2e78a5f4-7874-5d4a-9b80-3840aafd26ee")
+		(uuid "3317bbe2-f186-5093-b809-3ebcd1cfffca")
 	)
 	(wire
 		(pts (xy 368.3 66.04) (xy 381 66.04))
 		(stroke (width 0) (type default))
-		(uuid "616f5411-59d0-5fd5-bd5e-cf7e66e8497b")
+		(uuid "ee23ecf2-bef1-5472-b599-af3aefee8997")
 	)
 	(wire
 		(pts (xy 240.03 119.38) (xy 250.19 119.38))
 		(stroke (width 0) (type default))
-		(uuid "65c56200-3d55-5aa6-ad46-cf09f273ea83")
+		(uuid "9829d2f7-7207-5aac-af63-2dc1f70c589a")
 	)
 	(wire
 		(pts (xy 257.81 119.38) (xy 271.78 119.38))
 		(stroke (width 0) (type default))
-		(uuid "8ae1cc7e-fa39-564c-88b9-aa2ab12e3561")
+		(uuid "d9d5b55f-a33c-5c19-ab87-64c7a0b47b55")
 	)
 	(wire
 		(pts (xy 271.78 119.38) (xy 308.61 119.38))
 		(stroke (width 0) (type default))
-		(uuid "5d0c9e90-ed0a-52ae-93c8-8ae4601ebc5f")
+		(uuid "3f5198b4-7312-5e4f-a068-eafa399ee948")
 	)
 	(wire
 		(pts (xy 271.78 116.84) (xy 271.78 119.38))
 		(stroke (width 0) (type default))
-		(uuid "f7e88ff7-5588-5d05-856d-17ae6ef42ff4")
+		(uuid "cda97482-4b60-59b7-883f-bbfeee647980")
 	)
 	(wire
 		(pts (xy 316.23 119.38) (xy 328.93 119.38))
 		(stroke (width 0) (type default))
-		(uuid "412ee92b-96fd-5368-bf9f-7e47bfc76bd7")
+		(uuid "ca9afc04-bf7c-53eb-9a27-6b8f02fc060c")
 	)
 	(wire
 		(pts (xy 240.03 127) (xy 250.19 127))
 		(stroke (width 0) (type default))
-		(uuid "a1a9850a-6867-5f59-aef5-f8f758384a74")
+		(uuid "d6416342-bc06-5f04-9d13-0024db26793b")
 	)
 	(wire
 		(pts (xy 257.81 127) (xy 271.78 127))
 		(stroke (width 0) (type default))
-		(uuid "0d1ae31a-52b4-566e-8f93-c61e6683cfa4")
+		(uuid "2eaf19c0-56d5-575d-9767-6c2bc87770d2")
 	)
 	(wire
 		(pts (xy 271.78 127) (xy 308.61 127))
 		(stroke (width 0) (type default))
-		(uuid "688bd7ab-8953-58fc-a2d5-2d88675c562b")
+		(uuid "e1cb4fdc-b652-5918-af26-b8a5fa968a27")
 	)
 	(wire
 		(pts (xy 271.78 124.46) (xy 271.78 127))
 		(stroke (width 0) (type default))
-		(uuid "50419e31-65ec-55e0-a428-e3511d3f7d43")
+		(uuid "d8b0d64b-1fc7-5978-ba8c-09a311e97bb0")
 	)
 	(wire
 		(pts (xy 316.23 127) (xy 328.93 127))
 		(stroke (width 0) (type default))
-		(uuid "94e27e1f-67d4-500b-9c2a-a683aa302f4b")
+		(uuid "670312a7-6d9e-5ce7-8af6-8e82a642ff01")
 	)
 	(wire
 		(pts (xy 240.03 134.62) (xy 250.19 134.62))
 		(stroke (width 0) (type default))
-		(uuid "c461fdbd-ec7d-5acb-9f26-b8dd810f36cc")
+		(uuid "88a1b28c-8fe2-51c6-832a-afa361c1ad2f")
 	)
 	(wire
 		(pts (xy 257.81 134.62) (xy 271.78 134.62))
 		(stroke (width 0) (type default))
-		(uuid "2b51d36f-fea1-5752-b655-55b5ad720231")
+		(uuid "81a2534a-a6fe-5050-9fa6-fbdb5fb4fc7e")
 	)
 	(wire
 		(pts (xy 271.78 134.62) (xy 308.61 134.62))
 		(stroke (width 0) (type default))
-		(uuid "0c20e9e2-4bdd-546b-8b0b-32f453ce49c3")
+		(uuid "82032af0-3330-52b5-b34d-23a46527a10b")
 	)
 	(wire
 		(pts (xy 271.78 132.08) (xy 271.78 134.62))
 		(stroke (width 0) (type default))
-		(uuid "da9dd7d6-f171-5c8e-b122-9eeda99431b1")
+		(uuid "947ae688-14ce-5923-b4e6-1613a16ab760")
 	)
 	(wire
 		(pts (xy 316.23 134.62) (xy 328.93 134.62))
 		(stroke (width 0) (type default))
-		(uuid "0843c654-5a8b-5fcf-8b54-0e673795d2f7")
+		(uuid "a2eaca43-b152-5bc3-8a7e-23e55fe59964")
 	)
 	(wire
 		(pts (xy 240.03 142.24) (xy 250.19 142.24))
 		(stroke (width 0) (type default))
-		(uuid "5bcfdf53-f870-59f3-9ab2-e1095ee3591f")
+		(uuid "36bbff02-4164-50ee-88f6-685a509f4610")
 	)
 	(wire
 		(pts (xy 257.81 142.24) (xy 271.78 142.24))
 		(stroke (width 0) (type default))
-		(uuid "ef6b24b4-21b6-5a52-9303-bab5a25d2859")
+		(uuid "d04e94e9-69c3-5a1b-8a67-666783ac6b83")
 	)
 	(wire
 		(pts (xy 271.78 142.24) (xy 308.61 142.24))
 		(stroke (width 0) (type default))
-		(uuid "5ce60009-020f-5b2b-863e-75055366837d")
+		(uuid "d098f3dc-9204-5542-af28-9de6e06333e0")
 	)
 	(wire
 		(pts (xy 271.78 139.7) (xy 271.78 142.24))
 		(stroke (width 0) (type default))
-		(uuid "bda07b8b-ba10-5667-b3e4-6c5e29988c38")
+		(uuid "b8a08c7d-558f-5ce7-bed1-90579ea2a0e1")
 	)
 	(wire
 		(pts (xy 316.23 142.24) (xy 328.93 142.24))
 		(stroke (width 0) (type default))
-		(uuid "8a23ac80-1c6d-5bff-b45d-93de700604e4")
+		(uuid "6a766fb9-ad4b-555a-b6bd-76e5e6c35bad")
 	)
 	(wire
 		(pts (xy 264.16 175.26) (xy 269.24 175.26))
 		(stroke (width 0) (type default))
-		(uuid "a0a9dbad-59e9-577c-8ad4-e5d7391d7b46")
+		(uuid "f7d3209e-7a68-58a0-b479-0c3328727ac6")
 	)
 	(wire
 		(pts (xy 264.16 172.72) (xy 264.16 175.26))
 		(stroke (width 0) (type default))
-		(uuid "92f16a6b-a13a-53a5-a213-692cb2e9bf9b")
+		(uuid "ea8efcea-e7b5-56fe-9729-6b0eb7989616")
 	)
 	(wire
 		(pts (xy 254 177.8) (xy 269.24 177.8))
 		(stroke (width 0) (type default))
-		(uuid "711c917b-f732-5e68-a8f8-0297929f21be")
+		(uuid "2c8d3649-8bb0-5b4f-8cfe-8fe95d8aa87b")
 	)
 	(wire
 		(pts (xy 254 180.34) (xy 269.24 180.34))
 		(stroke (width 0) (type default))
-		(uuid "54c222f9-4511-51fc-b06b-90c2bc69a364")
+		(uuid "49274edb-27f1-5f60-b956-317df73ea324")
 	)
 	(wire
 		(pts (xy 254 182.88) (xy 269.24 182.88))
 		(stroke (width 0) (type default))
-		(uuid "c0ac75d7-3879-5712-a8e8-36dd4d423e8f")
+		(uuid "e0205e01-1be2-58cf-9756-97bbc355d9b1")
 	)
 	(wire
 		(pts (xy 254 185.42) (xy 269.24 185.42))
 		(stroke (width 0) (type default))
-		(uuid "0255117c-a203-5e53-9b5a-6df9340240b1")
+		(uuid "f8228901-a081-5f59-9ba2-71698d986be1")
 	)
 	(wire
 		(pts (xy 254 187.96) (xy 269.24 187.96))
 		(stroke (width 0) (type default))
-		(uuid "9ee1f538-d3bc-52e9-b796-9862e05204c6")
+		(uuid "7379d1d3-b788-5812-97d5-79a641d53762")
 	)
 	(wire
 		(pts (xy 254 190.5) (xy 269.24 190.5))
 		(stroke (width 0) (type default))
-		(uuid "8efb44e8-726c-5876-bbfd-066cd453906c")
+		(uuid "8e3d52dd-9e86-53ad-a283-978a7d143094")
 	)
 	(wire
 		(pts (xy 254 193.04) (xy 269.24 193.04))
 		(stroke (width 0) (type default))
-		(uuid "63205165-2829-53f4-93f8-4402e0320b3d")
+		(uuid "70e4f912-7381-56fa-88cb-fbce3c1180a5")
 	)
 	(wire
 		(pts (xy 264.16 195.58) (xy 269.24 195.58))
 		(stroke (width 0) (type default))
-		(uuid "0ce53873-05ac-5085-b1c0-f13ff05f5b5e")
+		(uuid "16630f8e-5a71-546b-8e7c-97f707fe0296")
 	)
 	(wire
 		(pts (xy 264.16 195.58) (xy 264.16 198.12))
 		(stroke (width 0) (type default))
-		(uuid "4edd60b3-41db-5e6e-9ab1-162effa10329")
+		(uuid "b94548b7-e4a0-5100-8b91-1786b61ceffd")
 	)
 	(wire
 		(pts (xy 274.32 200.66) (xy 274.32 203.2))
 		(stroke (width 0) (type default))
-		(uuid "f8ffbeb6-769e-524f-94b5-90ca2b26a5c5")
+		(uuid "337d9c93-6e59-554c-939c-5fb77195b652")
 	)
 	(wire
 		(pts (xy 264.16 223.52) (xy 269.24 223.52))
 		(stroke (width 0) (type default))
-		(uuid "4987322a-a5ca-5280-914f-da9c0b51924c")
+		(uuid "4d963926-1db3-52e5-a069-40d226b1730f")
 	)
 	(wire
 		(pts (xy 264.16 220.98) (xy 264.16 223.52))
 		(stroke (width 0) (type default))
-		(uuid "2f9b6073-e419-5a6f-ba40-2dfc1b2dfdd3")
+		(uuid "3efb09ea-95c0-5ddb-8cb0-d37892d1c5d8")
 	)
 	(wire
 		(pts (xy 254 226.06) (xy 269.24 226.06))
 		(stroke (width 0) (type default))
-		(uuid "b74fdea6-1181-58b7-8454-952d50c9b211")
+		(uuid "48eb3adc-875b-58a8-b4ff-17d2e056e215")
 	)
 	(wire
 		(pts (xy 254 228.6) (xy 269.24 228.6))
 		(stroke (width 0) (type default))
-		(uuid "a73215ec-5e01-56b0-acf0-4da8b6bf0056")
+		(uuid "755c66c0-ccce-5333-ab8a-5fb8d9486dda")
 	)
 	(wire
 		(pts (xy 254 231.14) (xy 269.24 231.14))
 		(stroke (width 0) (type default))
-		(uuid "c56cea39-067a-57be-8939-86981efc9ec5")
+		(uuid "95ab2242-7095-5f10-b938-6cd2ede235e2")
 	)
 	(wire
 		(pts (xy 274.32 236.22) (xy 274.32 238.76))
 		(stroke (width 0) (type default))
-		(uuid "5865bf46-27fc-52ae-bccb-8245429011eb")
+		(uuid "60a3c5ab-69c0-5c0e-9e6e-a642341d60d2")
 	)
 	(wire
 		(pts (xy 347.98 190.5) (xy 347.98 193.04))
 		(stroke (width 0) (type default))
-		(uuid "e8cc413d-849f-5e27-9efd-e18520bde361")
+		(uuid "1250ba09-14ba-5d60-a5b6-3f7052913af5")
 	)
 	(wire
 		(pts (xy 325.12 175.26) (xy 335.28 175.26))
 		(stroke (width 0) (type default))
-		(uuid "3317bbe2-f186-5093-b809-3ebcd1cfffca")
+		(uuid "57a46c3b-c643-5e89-a768-bdd2bed12962")
 	)
 	(wire
 		(pts (xy 325.12 170.18) (xy 335.28 170.18))
 		(stroke (width 0) (type default))
-		(uuid "ee23ecf2-bef1-5472-b599-af3aefee8997")
+		(uuid "a14d06f3-6fef-5891-9f78-e24d6c8a0b70")
 	)
 	(wire
 		(pts (xy 325.12 180.34) (xy 335.28 180.34))
 		(stroke (width 0) (type default))
-		(uuid "9829d2f7-7207-5aac-af63-2dc1f70c589a")
+		(uuid "817a93bc-86f1-50f3-b9e4-6dc80afdb06a")
 	)
 	(wire
 		(pts (xy 325.12 185.42) (xy 335.28 185.42))
 		(stroke (width 0) (type default))
-		(uuid "d9d5b55f-a33c-5c19-ab87-64c7a0b47b55")
+		(uuid "a8e57f1d-fd74-56bb-bb26-3c92dc5fe9bb")
 	)
 	(wire
 		(pts (xy 360.68 175.26) (xy 370.84 175.26))
 		(stroke (width 0) (type default))
-		(uuid "3f5198b4-7312-5e4f-a068-eafa399ee948")
+		(uuid "3db86a0e-9002-5750-8d3a-5e27cba9b15c")
 	)
 	(wire
 		(pts (xy 360.68 170.18) (xy 370.84 170.18))
 		(stroke (width 0) (type default))
-		(uuid "cda97482-4b60-59b7-883f-bbfeee647980")
+		(uuid "a2a58786-7a66-5372-bb89-7209d76bd58b")
 	)
 	(wire
 		(pts (xy 360.68 180.34) (xy 370.84 180.34))
 		(stroke (width 0) (type default))
-		(uuid "ca9afc04-bf7c-53eb-9a27-6b8f02fc060c")
+		(uuid "ee8d3d3d-f7e3-5577-aabe-e8fd44db4488")
 	)
 	(wire
 		(pts (xy 360.68 185.42) (xy 370.84 185.42))
 		(stroke (width 0) (type default))
-		(uuid "d6416342-bc06-5f04-9d13-0024db26793b")
+		(uuid "8582c255-c6ce-543f-8255-198dcd348735")
 	)
 	(wire
 		(pts (xy 347.98 233.68) (xy 347.98 236.22))
 		(stroke (width 0) (type default))
-		(uuid "2eaf19c0-56d5-575d-9767-6c2bc87770d2")
+		(uuid "28146fd9-175f-533c-8401-9e741eec30d5")
 	)
 	(wire
 		(pts (xy 325.12 218.44) (xy 335.28 218.44))
 		(stroke (width 0) (type default))
-		(uuid "e1cb4fdc-b652-5918-af26-b8a5fa968a27")
+		(uuid "69a65fb7-e548-5957-b1a3-d10de3e6192b")
 	)
 	(wire
 		(pts (xy 325.12 213.36) (xy 335.28 213.36))
 		(stroke (width 0) (type default))
-		(uuid "d8b0d64b-1fc7-5978-ba8c-09a311e97bb0")
+		(uuid "ca2b0222-6d3b-50e3-893b-59c594d04118")
 	)
 	(wire
 		(pts (xy 325.12 223.52) (xy 335.28 223.52))
 		(stroke (width 0) (type default))
-		(uuid "670312a7-6d9e-5ce7-8af6-8e82a642ff01")
+		(uuid "48bc8b1c-3159-5815-9a04-c914f9db5082")
 	)
 	(wire
 		(pts (xy 325.12 228.6) (xy 335.28 228.6))
 		(stroke (width 0) (type default))
-		(uuid "88a1b28c-8fe2-51c6-832a-afa361c1ad2f")
+		(uuid "dad076db-0a0f-54ba-a41b-da77951c5f39")
 	)
 	(wire
 		(pts (xy 360.68 218.44) (xy 370.84 218.44))
 		(stroke (width 0) (type default))
-		(uuid "81a2534a-a6fe-5050-9fa6-fbdb5fb4fc7e")
+		(uuid "a4ec4bba-006e-5ecf-83d1-5c07918ed787")
 	)
 	(wire
 		(pts (xy 360.68 213.36) (xy 370.84 213.36))
 		(stroke (width 0) (type default))
-		(uuid "82032af0-3330-52b5-b34d-23a46527a10b")
+		(uuid "268a08bf-bc59-501c-8f73-99e4275a12d2")
 	)
 	(wire
 		(pts (xy 360.68 223.52) (xy 370.84 223.52))
 		(stroke (width 0) (type default))
-		(uuid "947ae688-14ce-5923-b4e6-1613a16ab760")
+		(uuid "e028f72e-81a3-5240-8df2-ffdf85316cd4")
 	)
 	(wire
 		(pts (xy 360.68 228.6) (xy 370.84 228.6))
 		(stroke (width 0) (type default))
-		(uuid "a2eaca43-b152-5bc3-8a7e-23e55fe59964")
+		(uuid "b4a278a9-acbf-5e66-8fc5-2758db2e4804")
+	)
+	(wire
+		(pts (xy 30.48 261.62) (xy 40.64 261.62))
+		(stroke (width 0) (type default))
+		(uuid "629e3a59-0126-5dad-b2e3-3c6a832fdaa8")
+	)
+	(wire
+		(pts (xy 76.2 261.62) (xy 86.36 261.62))
+		(stroke (width 0) (type default))
+		(uuid "34c78fa1-ae7a-5e19-ae54-d79a4e851ac9")
+	)
+	(wire
+		(pts (xy 121.92 261.62) (xy 132.08 261.62))
+		(stroke (width 0) (type default))
+		(uuid "3ac0536d-f7e0-5e03-a23a-25fbd68c4d34")
+	)
+	(wire
+		(pts (xy 167.64 261.62) (xy 177.8 261.62))
+		(stroke (width 0) (type default))
+		(uuid "b2688e89-c60c-5931-818e-f6960e598754")
 	)
 	(junction
 		(at 48.26 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "36bbff02-4164-50ee-88f6-685a509f4610")
+		(uuid "d2fe7fa9-e14d-5fd8-a5df-80b83c2de36d")
 	)
 	(junction
 		(at 66.04 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d04e94e9-69c3-5a1b-8a67-666783ac6b83")
+		(uuid "9ae7f0d3-f0be-5f55-bd19-2e39ed27556e")
 	)
 	(junction
 		(at 76.2 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d098f3dc-9204-5542-af28-9de6e06333e0")
+		(uuid "f881f656-47d3-5064-bf4c-f9efd54653b6")
 	)
 	(junction
 		(at 76.2 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b8a08c7d-558f-5ce7-bed1-90579ea2a0e1")
+		(uuid "383b538d-cff7-5f68-8acb-eca2a2c6b424")
 	)
 	(junction
 		(at 243.84 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6a766fb9-ad4b-555a-b6bd-76e5e6c35bad")
+		(uuid "cbe387f4-faa2-5ea5-bde3-b52899739b57")
 	)
 	(junction
 		(at 271.78 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f7d3209e-7a68-58a0-b479-0c3328727ac6")
+		(uuid "20dc9763-15de-5930-892e-573cd94dafc6")
 	)
 	(junction
 		(at 271.78 127)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ea8efcea-e7b5-56fe-9729-6b0eb7989616")
+		(uuid "2a33a43d-e4a7-5043-ad89-2c65b13a5837")
 	)
 	(junction
 		(at 271.78 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2c8d3649-8bb0-5b4f-8cfe-8fe95d8aa87b")
+		(uuid "216ec225-fa4b-5d27-b8fd-148700def464")
 	)
 	(junction
 		(at 271.78 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "49274edb-27f1-5f60-b956-317df73ea324")
+		(uuid "d0b3cebb-fa9b-557a-8a4f-636ad81e2540")
 	)
 	(junction
 		(at 279.4 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e0205e01-1be2-58cf-9756-97bbc355d9b1")
+		(uuid "792c5ba0-4d43-5862-a163-a8f4c79cf28f")
 	)
 	(junction
 		(at 327.66 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f8228901-a081-5f59-9ba2-71698d986be1")
+		(uuid "60056947-4b75-5034-83a7-42ee16ba2ef1")
 	)
 
 )
