@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="740" viewBox="0 0 1240 740" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="620.0" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#0f172a">rogue-mipi-4cam: FPC Exit Options on Connect Tech Rogue AGX202 (True Scale)</text>
+  <text x="620.0" y="50" text-anchor="middle" font-size="12.5" fill="#64748b">Adapter PCB: 75.00 × 40.20 mm | Sockets: 4× Hirose FH12-22S-0.5SH(55) (16.4 × 5.6 mm) | Cables: EK004418 (11.5 mm wide)</text>
+
+  <text x="325.0" y="90" text-anchor="middle" font-size="18" font-weight="bold" fill="#0f172a">OPTION A: 2 North + 1 West + 1 East (Recommended)</text>
+<text x="325.0" y="110" text-anchor="middle" font-size="12.5" fill="#475569">Matches Connect Tech JCB005 geometry — zero screw/notch conflicts</text>
+<rect x="95.0" y="185.0" width="460.0" height="390.0" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="325.0" y="562.5" text-anchor="middle" font-size="11" fill="#475569" font-style="italic">Connect Tech Rogue AGX202 Carrier (92 mm wide; continues south to RJ45/HDMI/Power at 107 mm)</text>
+<rect x="150.0" y="177.5" width="37.5" height="30.0" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<text x="168.8" y="196.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">UART</text>
+<rect x="205.0" y="177.5" width="45.0" height="37.5" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<text x="227.5" y="199.8" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">USB-C</text>
+<rect x="262.5" y="177.5" width="45.0" height="37.5" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<text x="285.0" y="199.8" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">USB-C</text>
+<rect x="375.0" y="177.5" width="45.0" height="37.5" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<text x="397.5" y="199.8" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">USB-C</text>
+<rect x="442.5" y="177.5" width="45.0" height="37.5" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<text x="465.0" y="199.8" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">USB-C</text>
+<rect x="90.0" y="235.0" width="37.5" height="65.0" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<text x="108.8" y="271.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">MISC</text>
+<rect x="90.0" y="315.0" width="37.5" height="55.0" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<text x="108.8" y="346.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">CAN</text>
+<rect x="505.0" y="237.5" width="55.0" height="72.5" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<text x="532.5" y="277.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">uSD</text>
+<rect x="525.0" y="210.0" width="32.5" height="25.0" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<text x="541.2" y="226.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">FAN</text>
+<circle cx="127.5" cy="217.5" r="14.0" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<circle cx="127.5" cy="217.5" r="8.0" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+<circle cx="522.5" cy="217.5" r="14.0" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<circle cx="522.5" cy="217.5" r="8.0" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+<rect x="270.0" y="417.5" width="195.0" height="125.0" fill="#1e293b" fill-opacity="0.88" stroke="#dc2626" stroke-width="2"/>
+<line x1="285.0" y1="417.5" x2="285.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="305.0" y1="417.5" x2="305.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="325.0" y1="417.5" x2="325.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="345.0" y1="417.5" x2="345.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="365.0" y1="417.5" x2="365.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="385.0" y1="417.5" x2="385.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="405.0" y1="417.5" x2="405.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="425.0" y1="417.5" x2="425.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="445.0" y1="417.5" x2="445.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<text x="367.5" y="472.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#fca5a5">10G PHY HEATSINK</text>
+<text x="367.5" y="492.5" text-anchor="middle" font-size="9.5" fill="#fecaca">HARD KEEPOUT (~25 mm tall)</text>
+<polygon points="137.5,215.0 187.5,215.0 195.0,207.5 455.0,207.5 462.5,215.0 512.5,215.0 512.5,408.5 137.5,408.5" fill="#dcfce7" fill-opacity="0.93" stroke="#15803d" stroke-width="2.2"/>
+<text x="167.5" y="423.5" text-anchor="start" font-size="9.5" font-weight="bold" fill="#166534">Adapter: 75.0 × 40.2 mm</text>
+<rect x="227.5" y="349.3" width="195.0" height="37.5" fill="#fef3c7" fill-opacity="0.7" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4,3"/>
+<rect x="237.5" y="355.5" width="41.0" height="25.0" fill="#2563eb" fill-opacity="0.18" stroke="#2563eb" stroke-width="1"/>
+<text x="258.0" y="371.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#2563eb">CSI0+1</text>
+<rect x="280.0" y="355.5" width="41.0" height="25.0" fill="#7c3aed" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1"/>
+<text x="300.5" y="371.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#7c3aed">CSI2+3</text>
+<rect x="329.0" y="355.5" width="41.0" height="25.0" fill="#0891b2" fill-opacity="0.18" stroke="#0891b2" stroke-width="1"/>
+<text x="349.5" y="371.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#0891b2">CSI4+5</text>
+<rect x="371.5" y="355.5" width="41.0" height="25.0" fill="#ea580c" fill-opacity="0.18" stroke="#ea580c" stroke-width="1"/>
+<text x="392.0" y="371.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#ea580c">CSI6+7</text>
+<text x="325.0" y="399.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#92400e">J1: QTH-060 (B.Cu, Pin 1 = Bottom-Left)</text>
+<circle cx="228.8" cy="378.2" r="3.0" fill="#b45309"/>
+<circle cx="421.2" cy="378.2" r="3.0" fill="#b45309"/>
+<circle cx="157.5" cy="388.4" r="15.0" fill="#fde68a" fill-opacity="0.65" stroke="#d97706" stroke-width="1" stroke-dasharray="2,2"/>
+<circle cx="157.5" cy="388.4" r="7.0" fill="#ffffff" stroke="#78350f" stroke-width="1.5"/>
+<text x="157.5" y="371.9" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#78350f">MH1</text>
+<circle cx="492.5" cy="388.4" r="15.0" fill="#fde68a" fill-opacity="0.65" stroke="#d97706" stroke-width="1" stroke-dasharray="2,2"/>
+<circle cx="492.5" cy="388.4" r="7.0" fill="#ffffff" stroke="#78350f" stroke-width="1.5"/>
+<text x="492.5" y="371.9" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#78350f">MH2</text>
+<circle cx="325.0" cy="227.3" r="15.0" fill="#fde68a" fill-opacity="0.65" stroke="#d97706" stroke-width="1" stroke-dasharray="2,2"/>
+<circle cx="325.0" cy="227.3" r="7.0" fill="#ffffff" stroke="#78350f" stroke-width="1.5"/>
+<text x="325.0" y="210.8" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#78350f">MH3</text>
+<rect x="69.5" y="261.2" width="70.0" height="57.5" fill="#2563eb" fill-opacity="0.22" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="104.5" y="293.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#2563eb">◀ FPC</text>
+<rect x="139.5" y="249.0" width="28.0" height="82.0" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="153.5" y="293.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a" transform="rotate(-90 153.5 290.0)">J2 (CSI0+1)</text>
+<rect x="221.2" y="139.5" width="57.5" height="70.0" fill="#7c3aed" fill-opacity="0.22" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="250.0" y="164.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#7c3aed">▲ FPC OUT</text>
+<rect x="209.0" y="209.5" width="82.0" height="28.0" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<text x="250.0" y="224.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">J3 (CSI2+3)</text>
+<rect x="371.2" y="139.5" width="57.5" height="70.0" fill="#0891b2" fill-opacity="0.22" stroke="#0891b2" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="400.0" y="164.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0891b2">▲ FPC OUT</text>
+<rect x="359.0" y="209.5" width="82.0" height="28.0" fill="#ffffff" stroke="#0891b2" stroke-width="2"/>
+<text x="400.0" y="224.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a">J4 (CSI4+5)</text>
+<rect x="510.5" y="261.2" width="70.0" height="57.5" fill="#ea580c" fill-opacity="0.22" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="545.5" y="293.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#ea580c">FPC ▶</text>
+<rect x="482.5" y="249.0" width="28.0" height="82.0" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+<text x="496.5" y="293.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a" transform="rotate(90 496.5 290.0)">J5 (CSI6+7)</text>
+<line x1="257.5" y1="350.0" x2="172.5" y2="297.5" stroke="#2563eb" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr)"/>
+<line x1="300.0" y1="350.0" x2="252.5" y2="242.5" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr)"/>
+<line x1="350.0" y1="350.0" x2="397.5" y2="242.5" stroke="#0891b2" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr)"/>
+<line x1="392.5" y1="350.0" x2="477.5" y2="297.5" stroke="#ea580c" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr)"/>
+<rect x="298.8" y="291.2" width="52.5" height="27.5" rx="2" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.3"/>
+<text x="325.0" y="308.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a">U1 TCA9548A</text>
+<rect x="193.8" y="308.8" width="47.5" height="27.5" rx="2" fill="#ffedd5" stroke="#c2410c" stroke-width="1.3"/>
+<text x="217.5" y="325.5" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a">U3 Buck</text>
+<rect x="410.0" y="310.0" width="45.0" height="25.0" rx="2" fill="#fef9c3" stroke="#a16207" stroke-width="1.3"/>
+<text x="432.5" y="325.5" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a">U2/U4 Sync</text>
+<rect x="483.5" y="333.0" width="26.0" height="39.0" rx="2" fill="#fce7f3" stroke="#be185d" stroke-width="1.3"/>
+<text x="496.5" y="355.5" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a">J7</text>
+<rect x="293.0" y="253.0" width="64.0" height="24.0" rx="2" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.3"/>
+<text x="325.0" y="268.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a">J6 Sync (1x9)</text>
+<rect x="75.0" y="595.0" width="500.0" height="82" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="85.0" y="613.0" font-size="10.5" font-weight="bold" fill="#15803d">✓ All 4 sockets fit with &gt;5 mm clearance to every M2.5 screw &amp; notch</text>
+<text x="85.0" y="631.0" font-size="10.5" font-weight="bold" fill="#15803d">✓ Zero MIPI brick crossings: CSI0/1→W, CSI2/3→NW, CSI4/5→NE, CSI6/7→E</text>
+<text x="85.0" y="649.0" font-size="10.5" font-weight="bold" fill="#15803d">✓ Matches Connect Tech JCB005's proven exit geometry on Rogue</text>
+<text x="85.0" y="667.0" font-size="10.5" font-weight="bold" fill="#b45309">⚠ North FPCs exit ABOVE USB-C plugs (~7.5 mm on -01, ~10.5 mm on -02)</text>
+  <text x="905.0" y="90" text-anchor="middle" font-size="18" font-weight="bold" fill="#0f172a">OPTION B: 2 West + 2 East (Open North Edge)</text>
+<text x="905.0" y="110" text-anchor="middle" font-size="12.5" fill="#475569">Keeps USB-C edge clear, but side edge is 31.2 mm vs 32.8 mm needed</text>
+<rect x="675.0" y="185.0" width="460.0" height="390.0" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="905.0" y="562.5" text-anchor="middle" font-size="11" fill="#475569" font-style="italic">Connect Tech Rogue AGX202 Carrier (92 mm wide; continues south to RJ45/HDMI/Power at 107 mm)</text>
+<rect x="730.0" y="177.5" width="37.5" height="30.0" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<text x="748.8" y="196.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">UART</text>
+<rect x="785.0" y="177.5" width="45.0" height="37.5" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<text x="807.5" y="199.8" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">USB-C</text>
+<rect x="842.5" y="177.5" width="45.0" height="37.5" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<text x="865.0" y="199.8" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">USB-C</text>
+<rect x="955.0" y="177.5" width="45.0" height="37.5" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<text x="977.5" y="199.8" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">USB-C</text>
+<rect x="1022.5" y="177.5" width="45.0" height="37.5" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+<text x="1045.0" y="199.8" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">USB-C</text>
+<rect x="670.0" y="235.0" width="37.5" height="65.0" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<text x="688.8" y="271.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">MISC</text>
+<rect x="670.0" y="315.0" width="37.5" height="55.0" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<text x="688.8" y="346.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">CAN</text>
+<rect x="1085.0" y="237.5" width="55.0" height="72.5" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<text x="1112.5" y="277.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">uSD</text>
+<rect x="1105.0" y="210.0" width="32.5" height="25.0" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<text x="1121.2" y="226.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#1e293b">FAN</text>
+<circle cx="707.5" cy="217.5" r="14.0" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<circle cx="707.5" cy="217.5" r="8.0" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+<circle cx="1102.5" cy="217.5" r="14.0" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<circle cx="1102.5" cy="217.5" r="8.0" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+<rect x="850.0" y="417.5" width="195.0" height="125.0" fill="#1e293b" fill-opacity="0.88" stroke="#dc2626" stroke-width="2"/>
+<line x1="865.0" y1="417.5" x2="865.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="885.0" y1="417.5" x2="885.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="905.0" y1="417.5" x2="905.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="925.0" y1="417.5" x2="925.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="945.0" y1="417.5" x2="945.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="965.0" y1="417.5" x2="965.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="985.0" y1="417.5" x2="985.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="1005.0" y1="417.5" x2="1005.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<line x1="1025.0" y1="417.5" x2="1025.0" y2="542.5" stroke="#475569" stroke-width="1"/>
+<text x="947.5" y="472.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#fca5a5">10G PHY HEATSINK</text>
+<text x="947.5" y="492.5" text-anchor="middle" font-size="9.5" fill="#fecaca">HARD KEEPOUT (~25 mm tall)</text>
+<polygon points="717.5,215.0 767.5,215.0 775.0,207.5 1035.0,207.5 1042.5,215.0 1092.5,215.0 1092.5,408.5 717.5,408.5" fill="#dcfce7" fill-opacity="0.93" stroke="#15803d" stroke-width="2.2"/>
+<text x="747.5" y="423.5" text-anchor="start" font-size="9.5" font-weight="bold" fill="#166534">Adapter: 75.0 × 40.2 mm</text>
+<rect x="807.5" y="349.3" width="195.0" height="37.5" fill="#fef3c7" fill-opacity="0.7" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4,3"/>
+<rect x="817.5" y="355.5" width="41.0" height="25.0" fill="#2563eb" fill-opacity="0.18" stroke="#2563eb" stroke-width="1"/>
+<text x="838.0" y="371.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#2563eb">CSI0+1</text>
+<rect x="860.0" y="355.5" width="41.0" height="25.0" fill="#7c3aed" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1"/>
+<text x="880.5" y="371.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#7c3aed">CSI2+3</text>
+<rect x="909.0" y="355.5" width="41.0" height="25.0" fill="#0891b2" fill-opacity="0.18" stroke="#0891b2" stroke-width="1"/>
+<text x="929.5" y="371.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#0891b2">CSI4+5</text>
+<rect x="951.5" y="355.5" width="41.0" height="25.0" fill="#ea580c" fill-opacity="0.18" stroke="#ea580c" stroke-width="1"/>
+<text x="972.0" y="371.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#ea580c">CSI6+7</text>
+<text x="905.0" y="399.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#92400e">J1: QTH-060 (B.Cu, Pin 1 = Bottom-Left)</text>
+<circle cx="808.8" cy="378.2" r="3.0" fill="#b45309"/>
+<circle cx="1001.2" cy="378.2" r="3.0" fill="#b45309"/>
+<circle cx="737.5" cy="388.4" r="15.0" fill="#fde68a" fill-opacity="0.65" stroke="#d97706" stroke-width="1" stroke-dasharray="2,2"/>
+<circle cx="737.5" cy="388.4" r="7.0" fill="#ffffff" stroke="#78350f" stroke-width="1.5"/>
+<text x="737.5" y="371.9" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#78350f">MH1</text>
+<circle cx="1072.5" cy="388.4" r="15.0" fill="#fde68a" fill-opacity="0.65" stroke="#d97706" stroke-width="1" stroke-dasharray="2,2"/>
+<circle cx="1072.5" cy="388.4" r="7.0" fill="#ffffff" stroke="#78350f" stroke-width="1.5"/>
+<text x="1072.5" y="371.9" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#78350f">MH2</text>
+<circle cx="905.0" cy="227.3" r="15.0" fill="#fde68a" fill-opacity="0.65" stroke="#d97706" stroke-width="1" stroke-dasharray="2,2"/>
+<circle cx="905.0" cy="227.3" r="7.0" fill="#ffffff" stroke="#78350f" stroke-width="1.5"/>
+<text x="905.0" y="210.8" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#78350f">MH3</text>
+<rect x="649.5" y="231.2" width="70.0" height="57.5" fill="#2563eb" fill-opacity="0.22" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="684.5" y="263.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#2563eb">◀ FPC</text>
+<rect x="719.5" y="219.0" width="28.0" height="82.0" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="733.5" y="263.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a" transform="rotate(-90 733.5 260.0)">J2 (CSI0+1)</text>
+<rect x="686.0" y="326.2" width="70.0" height="57.5" fill="#7c3aed" fill-opacity="0.22" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="721.0" y="358.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#7c3aed">◀ FPC</text>
+<rect x="756.0" y="314.0" width="28.0" height="82.0" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="770.0" y="358.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a" transform="rotate(-90 770.0 355.0)">J3 (CSI2+3)</text>
+<rect x="1090.5" y="231.2" width="70.0" height="57.5" fill="#ea580c" fill-opacity="0.22" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="1125.5" y="263.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#ea580c">FPC ▶</text>
+<rect x="1062.5" y="219.0" width="28.0" height="82.0" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+<text x="1076.5" y="263.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a" transform="rotate(90 1076.5 260.0)">J5 (CSI6+7)</text>
+<rect x="1054.0" y="326.2" width="70.0" height="57.5" fill="#0891b2" fill-opacity="0.22" stroke="#0891b2" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="1089.0" y="358.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0891b2">FPC ▶</text>
+<rect x="1026.0" y="314.0" width="28.0" height="82.0" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="1040.0" y="358.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a" transform="rotate(90 1040.0 355.0)">J4 (CSI4+5)</text>
+<circle cx="737.5" cy="388.4" r="22.5" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="3,2"/>
+<circle cx="1072.5" cy="388.4" r="22.5" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="3,2"/>
+<text x="737.5" y="437.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#dc2626">FPC crosses MH1!</text>
+<text x="1072.5" y="437.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#dc2626">FPC crosses MH2!</text>
+<line x1="837.5" y1="350.0" x2="752.5" y2="267.5" stroke="#2563eb" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr)"/>
+<line x1="880.0" y1="350.0" x2="787.5" y2="355.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr)"/>
+<line x1="930.0" y1="350.0" x2="1022.5" y2="355.0" stroke="#0891b2" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr)"/>
+<line x1="972.5" y1="350.0" x2="1057.5" y2="267.5" stroke="#ea580c" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr)"/>
+<rect x="800.5" y="214.5" width="64.0" height="26.0" rx="2" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.3"/>
+<text x="832.5" y="230.5" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a">J6 Sync (1x9)</text>
+<rect x="958.0" y="214.5" width="39.0" height="26.0" rx="2" fill="#fce7f3" stroke="#be185d" stroke-width="1.3"/>
+<text x="977.5" y="230.5" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a">J7 QWIIC</text>
+<rect x="880.0" y="272.5" width="50.0" height="30.0" rx="2" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.3"/>
+<text x="905.0" y="290.5" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a">U1 TCA9548A</text>
+<rect x="805.0" y="272.5" width="45.0" height="30.0" rx="2" fill="#ffedd5" stroke="#c2410c" stroke-width="1.3"/>
+<text x="827.5" y="290.5" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a">U3 Buck</text>
+<rect x="962.5" y="275.0" width="40.0" height="25.0" rx="2" fill="#fef9c3" stroke="#a16207" stroke-width="1.3"/>
+<text x="982.5" y="290.5" text-anchor="middle" font-size="8" font-weight="bold" fill="#0f172a">U2/U4 Sync</text>
+<rect x="655.0" y="595.0" width="500.0" height="82" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="665.0" y="613.0" font-size="10.5" font-weight="bold" fill="#15803d">✓ North (USB-C) edge 100% unobstructed; easy access to J6 Sync &amp; J7 QWIIC</text>
+<text x="665.0" y="631.0" font-size="10.5" font-weight="bold" fill="#dc2626">✗ GEOMETRIC TIGHT FIT: 2 × 16.4 mm = 32.8 mm &gt; 31.2 mm side edge!</text>
+<text x="665.0" y="649.0" font-size="10.5" font-weight="bold" fill="#dc2626">✗ Lower sockets (J3, J4) must move inboard; ribbons exit OVER MH1/MH2 screws</text>
+<text x="665.0" y="667.0" font-size="10.5" font-weight="bold" fill="#b45309">⚠ Tight routing between J1 alignment pegs (X=18.3/56.7) and inboard J3/J4</text>
+</svg>
