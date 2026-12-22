@@ -5893,11 +5893,11 @@
 			(at 378.38 64.2 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "SM08B-SRSS-TB (EXT IMU)"
+		(property "Value" "BM08B-SRSS-TB (EXT IMU)"
 			(at 378.38 66.7 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Connector_JST:JST_SH_SM08B-SRSS-TB_1x08-1MP_P1.00mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_SH_BM08B-SRSS-TB_1x08-1MP_P1.00mm_Vertical"
 			(at 373.38 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5905,7 +5905,7 @@
 			(at 373.38 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "SM08B-SRSS-TB"
+		(property "MPN" "BM08B-SRSS-TB"
 			(at 373.38 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)

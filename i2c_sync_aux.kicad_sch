@@ -6062,11 +6062,11 @@
 			(at 286.82 168.92 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "SM09B-SRSS-TB"
+		(property "Value" "BM09B-SRSS-TB"
 			(at 286.82 171.42 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Connector_JST:JST_SH_SM09B-SRSS-TB_1x09-1MP_P1.00mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_SH_BM09B-SRSS-TB_1x09-1MP_P1.00mm_Vertical"
 			(at 274.32 185.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6074,7 +6074,7 @@
 			(at 274.32 185.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "SM09B-SRSS-TB"
+		(property "MPN" "BM09B-SRSS-TB"
 			(at 274.32 185.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
