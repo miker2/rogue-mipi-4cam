@@ -14,14 +14,16 @@ The Connect Tech Rogue `AGX202` is **`92.00 mm × 107.00 mm`**. On its top side 
 - **Immediately south of `P1`** (toward the 10GbE RJ45 & 12V power edge) is the **tall black 10G PHY heatsink (`CTIA-01285`, ~22–25 mm tall)** — hard keepout! The adapter board **must extend NORTH of `P1`** (toward the USB-C edge), matching Connect Tech's `JCB005` form factor.
 - At **`75.00 mm` width** centered on `P1`, the board sits cleanly **between** the Rogue's left-edge (`MISC I/O`, `CAN`) and right-edge (`uSD`, `12V FAN`) connectors (~8.5 mm margin per side).
 
-### Board Outline (`75.00 mm × 40.20 mm`, `1.6 mm` thick)
-Using **KiCad Top-View Coordinates** (`origin (0, 0)` at Top-Left corner near the Rogue's USB-C edge; `+X` = Right, `+Y` = Down toward the 10G PHY heatsink):
+### Board Outline — Selected **Shape 2: Chamfered Trapezoid** (`1.6 mm` 4-layer)
+Using **KiCad Top-View Coordinates** (`origin (0, 0)` at Top-Left reference corner near the Rogue's USB-C edge; `+X` = Right, `+Y` = Down toward the 10G PHY heatsink):
 
-- **Main rectangle**: `X = [0.000, 75.000] mm`, `Y = [0.000, 40.200] mm`
-- **Top corner reliefs** (matching `JCB005` to clear Rogue corner M3 standoffs / USB-C shells):
-  - Top-Left notch: `X = [0.000, 10.000]`, `Y = [0.000, 1.500]` (with `R = 1.50 mm` fillet into `X = 11.500, Y = 0.000`)
-  - Top-Right notch: `X = [65.000, 75.000]`, `Y = [0.000, 1.500]` (with `R = 1.50 mm` fillet into `X = 63.500, Y = 0.000`)
-- **Bottom-side keepout rule**: Keep **`B.Cu` completely free of tall components** (only `J1` Samtec `QTH-060` mounts on `B.Cu`). Place all 4× Hirose FPC sockets (`J2`–`J5`), `J6` (sync), `J7` (QWIIC), buck regulator, ICs, and passives on **`F.Cu` (top side)**.
+- **Bounding envelope**: `X = [0.000, 75.000] mm`, `Y = [0.000, 40.200] mm` (trimmed from `29.8 cm²` rectangle down to `~24.2 cm²` so Rogue's `P11` `12V FAN`, `P13` `uSD`, USB3+OTG, and MISC/CAN connectors stay uncovered).
+- **Chamfered Trapezoid vertices** (with `1.5 mm` corner fillets):
+  - Top North edge: `(13.5, 0.0)` → `(61.5, 0.0)` (`48.0 mm` wide, hosting `MH3`, `J3`, `J4`, `U10` IMU, and `J8` External IMU)
+  - East chamfer: `(61.5, 0.0)` → `(61.5, 6.0)` → `(75.0, 31.0)` → `(75.0, 40.2)` (angled at `~28.4°` off vertical; or tuned to `30.0°` clean routing angle while staying clear of `P11` & `P13`)
+  - Bottom edge: `(75.0, 40.2)` → `(0.0, 40.2)` (parallel to 10G PHY heatsink, spanning `MH1` & `MH2` ears)
+  - West chamfer: `(0.0, 40.2)` → `(0.0, 31.0)` → `(13.5, 6.0)` → `(13.5, 0.0)`
+- **Bottom-side keepout rule**: Keep **`B.Cu` completely free of all components except `J1` (Samtec `QTH-060`)**. Place all 4× Hirose FPC sockets (`J2`–`J5`), `J6` (sync), `J7` (QWIIC), `J8` (Ext IMU), `J9` (DNP spare header), `U10` (`ICM-42688-P`), buck regulator, ICs, and passives on **`F.Cu` (top side)**.
 
 ---
 

@@ -15,22 +15,19 @@ Forked from [antmicro/jetson-agx-csi-adapter](https://github.com/antmicro/jetson
   - Note: Rogue `P1` pins **55, 56, 57, 58** carry **`+12V` (up to 2A)** (differs from NVIDIA DevKit `J509`); pins **108, 110, 118, 120** all carry **`3.3V`** (`CTIM-00086`, pp. 21–22).
 - **Power Architecture (3.3V, ≥ 1.0 A budget)**:
   - Each `VC MIPI IMX568` draws up to **`180 mA @ 3.3V`** active (`45 mA` standby) with **`3.3V ± 5%` (`3.135V` min) required at the camera input** (`VC_MIPI_Camera_Module_Manual.html`, §1.2).
-  - 4 cameras = **`720 mA` max** + board ICs/LEDs + QWIIC (`J4`) → design for **≥ 1.0 A** with minimal voltage drop (prefer low-`R_on` current-limited load switches such as `TPS22918` / `AP22811` over high-resistance 0603 PPTC polyfuses).
-  - **Recommended option**: Generate clean local `3.3V` (e.g., 2A synchronous buck) directly from Rogue `P1` **`+12V` (pins 55–58, rated 2A = 24W)** to avoid overloading the Rogue's carrier `3.3V` rail and to hold `3.3V` tightly regulated near the FPC sockets.
+  - 4 cameras = **`720 mA` max** + board ICs/LEDs + QWIIC (`J7`) + External IMU (`J8`) → local **`TPS563201DDCR`** 3A synchronous buck (`+12V` pins 55–58 → `3.318V`, selectable via `R5`/`R6` 0805 jumpers) feeding **5× `AP2171WG-7`** (`95 mΩ`, 1.5A current-limited load switches, `U5`–`U9`) for minimal voltage drop and fault isolation.
 - **I²C Mux & Level Translation**:
-  - **Recommended simplification**: Replace Antmicro's `U2` (`NTS0102`) + `U1` (`PCA9547`) with a single **`TCA9548A`** at address **`0x70`** powered at **`1.8V`** (`J1` pin 102) on `I2C3` (`J1` pins 75/77 = `i2c@3180000`).
-  - `TCA9548A` natively performs 1.8V↔3.3V pass-FET translation (`V_CC` range `1.65V–5.5V`), powers up with all channels disabled, removes `NTS0102` pull-up sensitivity, and matches `vc_mipi_nvidia`'s `Forecr_DSADDON_OrinAGX` (`tca9548@70`) verbatim.
-- **External Sync (`J6`, JST SH 1×9) — Redesign Required (Do NOT Copy Antmicro's `Q1`/`R23`/`R42` As-Is)**:
-  - Keep `J6` + ESD protection (`D6`, `D7`) and 3 sync modes (Jetson `FSYNC1` on `J1` pin 85, external 3.3V trigger input on `J6` pin 2, and camera-to-camera master/slave).
-  - **Fix 1**: Isolate 1.8V Jetson `FSYNC1` (`J1` pin 85) from 3.3V `EXT_CAM_SYNC` (`J6` pin 2) — never populate both `R23` and `R42` onto the same gate node!
-  - **Fix 2**: Replace `Q1` (`BSS138AKA`, marginal `V_GS(th,max)=1.5V` at 1.8V drive and inverting) with a proper 1.8V→3.3V non-inverting buffer (e.g., `SN74LV1T34` / `SN74AXC1T45`) or dedicated mux/OR-gate.
-  - **Fix 3**: IMX568 separates **`trigger_to_sensor` (host pin 6)** and **`flash_from_sensor` (host pin 5)** — route `VSYNC_CAMx_3V3` to host pin 6 (`TRG`) and expose at least `CAM0` (or all 4) host pin 5 (`FLASH`) via optional 0 Ω jumper / `J6` for master/slave sync.
-- **Keep QWIIC (`J4`, JST SH 1×4)**: 3.3V `AUX_I2C` (`GND`, `3V3_AUX_F`, `AUX_I2C_SDA`, `AUX_I2C_SCL`) on mux Ch 6.
-- **Remove from Antmicro Baseline**:
-  - **5V boost (`U3` `MAX1708EEE+`) & support**: `U3`, `L1`, `D8`, `C9`, `C10`, `C11`, `C12`, `R22`, `R34`, `R35`, `R40`, `TP23`.
-  - **5V camera rails & LEDs**: `F2`, `F4`, `C2`, `C4`, `R4`, `R6`, `D2`, `D4`.
-  - **Liquid lens (`J5`)**: `J5`, `F6`.
-- **ESD Protection**: Add ultra-low-capacitance (`< 0.5 pF`) TVS arrays across MIPI pairs and `I2C`/`TRG` on all 4 camera ports (Antmicro only protected `CAM3_I2C`, `AUX_I2C`, and `VSYNC`).
+  - Single **`TCA9548APWR`** (`U1`) at address **`0x70`** powered at **`1.8V`** (`J1` pin 102) on `I2C3` (`J1` pins 75/77 = `i2c@3180000`). Native 1.8V↔3.3V pass-FET translation, boots with all channels disconnected, and matches `vc_mipi_nvidia`'s `tca9548@70` DTS verbatim.
+- **External Sync (`J6`, JST SH 1×9) — Contention-Free Redesign**:
+  - **`U2` (`SN74LV1T34DBVR`)** translates 1.8V `FSYNC1` (`J1` pin 85) → 3.3V cleanly without overvoltage hazard; **`U4` (`SN74LVC2G32DCTR`)** OR-combines `FSYNC1_3V3`, external 3.3V trigger (`J6` pin 2), and optional master-camera `CAM0_FLASH` onto `CAM_SYNC_3V3` feeding all 4 camera `TRG` pins (host pin 6) and `J8` external IMU `FSYNC`. All 4 `FLASH` pins (host pin 5) are exposed via test points (`TP6`–`TP9`) and `J6`.
+- **Dual-IMU VIO Subsystem (Sheet 5: `imu_aux.kicad_sch`)**:
+  - **Onboard Primary IMU (`U10`, TDK `ICM-42688-P`)**: Placed at North-Center beside `MH3` (closest to the stereo camera pair, stiffest mounting, farthest from `U3` buck). Native 1.8V SPI on `CAM_SPI` (`J1` pins 111–114), `INT1` on `CAM_INT1` (`J1` pin 117), hardware `FSYNC` tied to `FSYNC1` (`J1` pin 85), filtered `+1V8_IMU` via `FB1`.
+  - **External Stereo-Center IMU Header (`J8`, JST SH 1×8 `SM08B-SRSS-TB`)**: Supports a remote 3.3V SPI IMU mounted directly at the stereo midpoint. **`U11` (`SN74AVC4T245PWR`)** translates `SCK`/`MOSI` (1.8V→3.3V) and `MISO` (3.3V→1.8V) with **`2~OE` gated by `CAM_INT3` (`IMU2_CS#`)** so `J8` automatically tri-states `MISO` when deselected (zero bus contention with `U10`). **`U12` (`SN74LV1T34DBVR`)** buffers `IMU2_CS#`, **`U13` (`SN74LVC1T45DBVR`)** translates `IMU2_INT`, and `J8` pin 7 carries `CAM_SYNC_3V3` for synchronized stereo+IMU timestamping.
+- **Spare-Pin Expansion Header (`J9`, `2×12` 1.27 mm Vertical SMD, DNP)**:
+  - Unpopulated by default (`DNP`), exposing all remaining unused `P1` 1.8V signals (`I2C2`, `I2C5`, `FRSYNC2–4`, `CAM0/1_RST#`, `CAM0/1_PWDN`, `CAM_MCLK2–4`, `CAM_INT4`, `+2.8V`, `+1.8V`, `+3.3V`, `GND`). SMD footprint avoids punching through-hole vias through the `In1.Cu` GND reference plane.
+- **Keep QWIIC (`J7`, JST SH 1×4)**: 3.3V `AUX_I2C` (`GND`, `+3V3_AUX`, `AUX_SDA`, `AUX_SCL`) on mux Ch 6.
+- **ESD Protection**: 20× **`TPD4E05U06DQAR`** (`USON-10`, flow-through, 0.42 pF, 5 Gbps rated, single consolidated MPN) covering all 40 MIPI CSI-2 lines, all 4 camera `I2C`/`TRG`/`FLASH` buses, `J6` sync, `J7` QWIIC, and `J8` external IMU SPI.
+- **Board Outline**: **Shape 2 — Chamfered Trapezoid** (`48 mm` North edge tapering to `75 mm` M2.5 base, `40.2 mm` height, ~24 cm²), uncovering Rogue `P11` (`12V FAN`), `P13` (`uSD`), USB3+OTG, and MISC/CAN while leaving `B.Cu` completely clear except `J1`.
 
 ## Corrected 4-Lane CSI Brick Allocation (Jetson AGX Orin / Rogue `P1`)
 Jetson AGX Orin requires every 4-lane camera to remain within a **single physical CSI brick** (`CSI0+1`, `CSI2+3`, `CSI4+5`, `CSI6+7` — cross-brick pairing like `CSI4+6` is impossible in hardware):

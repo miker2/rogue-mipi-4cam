@@ -92,8 +92,12 @@ Verified directly from [docs/VC_MIPI_Camera_Module_Manual.html](docs/VC_MIPI_Cam
 
 ---
 
-## 6. Remaining Open Verification Items
+## 6. Remaining Open Verification Items (Before Ordering PCBs/Parts)
 
-- [ ] Physically beep out one `EK004418 V1.1` cable (pin 1 ↔ pin 22 & contact side) with a multimeter to confirm 100% alignment with the chosen bottom-contact 22-pin FPC socket footprint before layout.
-- [ ] Download `AGX202_3DMODELS.zip` (or measure the Rogue `AGX202` + aluminum bracket directly) to lock down board outline, `M2.5` standoff hole positions, FPC exit directions, and `QTH-060-01` vs `-02`/`-03` stack height.
-- [ ] Confirm Connect Tech Rogue `AGX202` BSP device tree I²C bus numbering (`I2C3` = `i2c@3180000`) and `FSYNC1` (`P1` pin 85) GPIO mapping when ready to test software.
+- [ ] **Calipers on Rogue Rev D M2.5 standoffs**: Confirm `5.0 mm` (`QTH-060-01-L-D-A`) vs `8.0 mm` (`QTH-060-02-L-D-A`) — identical PCB footprint.
+- [ ] **Multimeter check on `EK004418 V1.1` cable**: Beep out Pin 1 ↔ Pin 22 and contact side against `FH12-22S-0.5SH(55)` bottom-contact orientation.
+- [ ] **Fan voltage check**: Confirm cooling fan label (`12V` vs `5V`) before connecting via PicoBlade extension to Rogue `P11` (`12V FAN`).
+- [ ] **Connect Tech Rogue BSP software checks (bring-up)**:
+  - Verify `I2C3` (`i2c@3180000`) and `FSYNC1` (`P1` pin 85) GPIO mapping.
+  - Enable `CAM_SPI` (`P1` pins 111–114) pinmux in Jetson pinmux / device tree overlay for `ICM-42688-P` (`U10`) + external IMU (`J8`, CS on `CAM_INT3`, INT on `CAM_INT2`).
+  - Add 4-lane `#if VC_MIPI_LANES == 4` DTS overlay block (`serial_a/c/e/g`) in `vc_mipi_nvidia`.

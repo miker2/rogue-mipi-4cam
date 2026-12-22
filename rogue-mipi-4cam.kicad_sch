@@ -5,7 +5,7 @@
 	(uuid "8a935213-6aeb-5927-8b54-bd8e6205f3dd")
 	(paper "A4")
 	(title_block
-		(title "Rogue AGX202 4x 4-Lane MIPI CSI-2 Adapter - Top")
+		(title "Rogue AGX202 4x 4-Lane MIPI + Dual-IMU Adapter - Top")
 		(date "2026-12-21")
 		(rev "0.1")
 		(company "rogue-mipi-4cam (Apache-2.0, derived from Antmicro)")
@@ -222,30 +222,30 @@
 		(embedded_fonts no)
 	)
 	)
-	(text "ROGUE AGX202 4x 4-LANE MIPI CSI-2 ADAPTER (rogue-mipi-4cam)\nTarget Carrier: Connect Tech Rogue AGX202 (P1: Samtec QSH-060-01-L-D)\nTarget Cameras: 4x Vision Components VC MIPI IMX568 (EK004418 22-pin 3.3V)\nBoard Outline: 75.00 x 40.20 mm, 4-Layer 100-Ohm Controlled Impedance"
+	(text "ROGUE AGX202 4x 4-LANE MIPI CSI-2 + DUAL-IMU VIO ADAPTER (rogue-mipi-4cam)\nTarget Carrier: Connect Tech Rogue AGX202 (P1: Samtec QSH-060-01-L-D)\nCameras: 4x VC MIPI IMX568 | IMUs: Onboard ICM-42688-P + Ext 3.3V SPI (J8)\nBoard Outline: Shape 2 Chamfered Trapezoid (4-Layer 100-Ohm Controlled Impedance)"
 		(exclude_from_sim no)
-		(at 20 18 0)
+		(at 20 16 0)
 		(effects
 			(font
-				(size 1.8 1.8) (bold yes)
+				(size 1.7 1.7) (bold yes)
 			)
 			(justify left top)
 		)
-		(uuid "7ee3fc80-a385-549c-bc86-0d43358635c6")
+		(uuid "9c3cfdab-2c80-58c3-b6ae-bdf28d283482")
 	)
 	(sheet
-		(at 25 48)
-		(size 95 36)
+		(at 22 44)
+		(size 78 34)
 		(fields_autoplaced yes)
 		(stroke (width 0.1524) (type solid))
 		(fill (color 248 250 255 1.0))
 		(uuid "68a16e1e-0dc2-54b6-868b-95c9dfe41ad6")
 		(property "Sheetname" "1. Carrier Interface (J1 QTH-060)"
-			(at 25 46.5 0)
+			(at 22 42.5 0)
 			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
 		)
 		(property "Sheetfile" "carrier_interface.kicad_sch"
-			(at 25 85.5 0)
+			(at 22 79.5 0)
 			(effects (font (size 1.27 1.27)) (justify left top))
 		)
 		(instances
@@ -257,18 +257,18 @@
 		)
 	)
 	(sheet
-		(at 145 48)
-		(size 115 36)
+		(at 112 44)
+		(size 78 34)
 		(fields_autoplaced yes)
 		(stroke (width 0.1524) (type solid))
 		(fill (color 248 250 255 1.0))
 		(uuid "eb31817f-893e-525d-a767-8d7514cb823e")
-		(property "Sheetname" "2. Power Supply (12V->3.32V Buck + 5x Load Switches)"
-			(at 145 46.5 0)
+		(property "Sheetname" "2. Power Supply (Buck + 5x Load Switches)"
+			(at 112 42.5 0)
 			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 145 85.5 0)
+			(at 112 79.5 0)
 			(effects (font (size 1.27 1.27)) (justify left top))
 		)
 		(instances
@@ -280,18 +280,18 @@
 		)
 	)
 	(sheet
-		(at 25 102)
-		(size 95 36)
+		(at 202 44)
+		(size 78 34)
 		(fields_autoplaced yes)
 		(stroke (width 0.1524) (type solid))
 		(fill (color 248 250 255 1.0))
 		(uuid "14b1a732-0041-5f75-801c-e2d57e497894")
 		(property "Sheetname" "3. I2C Switch (TCA9548A), Sync & QWIIC"
-			(at 25 100.5 0)
+			(at 202 42.5 0)
 			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
 		)
 		(property "Sheetfile" "i2c_sync_aux.kicad_sch"
-			(at 25 139.5 0)
+			(at 202 79.5 0)
 			(effects (font (size 1.27 1.27)) (justify left top))
 		)
 		(instances
@@ -303,18 +303,18 @@
 		)
 	)
 	(sheet
-		(at 145 102)
-		(size 115 36)
+		(at 22 94)
+		(size 120 34)
 		(fields_autoplaced yes)
 		(stroke (width 0.1524) (type solid))
 		(fill (color 248 250 255 1.0))
 		(uuid "216e4565-35f1-5cf4-badb-1d01e6dd05d4")
-		(property "Sheetname" "4. Camera Ports (4x 22-Pin FPC + Full ESD)"
-			(at 145 100.5 0)
+		(property "Sheetname" "4. Camera Ports (4x 22-Pin FPC + ESD)"
+			(at 22 92.5 0)
 			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
 		)
 		(property "Sheetfile" "cameras.kicad_sch"
-			(at 145 139.5 0)
+			(at 22 129.5 0)
 			(effects (font (size 1.27 1.27)) (justify left top))
 		)
 		(instances
@@ -325,12 +325,35 @@
 			)
 		)
 	)
+	(sheet
+		(at 156 94)
+		(size 124 34)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 248 250 255 1.0))
+		(uuid "79fe6468-8e0e-5fd8-b042-198fdaf63680")
+		(property "Sheetname" "5. Dual-IMU (ICM-42688-P + Ext SPI J8) & Aux J9"
+			(at 156 92.5 0)
+			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "imu_aux.kicad_sch"
+			(at 156 129.5 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances
+			(project "rogue-mipi-4cam"
+				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd"
+					(page "6")
+				)
+			)
+		)
+	)
 	(rectangle
 		(start 25 152)
 		(end 145 182)
 		(stroke (width 0.2) (type dash))
 		(fill (type none))
-		(uuid "9c3cfdab-2c80-58c3-b6ae-bdf28d283482")
+		(uuid "41885c69-7ca9-5276-bb8a-364f1a1ceebb")
 	)
 	(text "M2.5 Mounting Holes (5mm Rogue Standoffs - GND)"
 		(exclude_from_sim no)
@@ -341,7 +364,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "41885c69-7ca9-5276-bb8a-364f1a1ceebb")
+		(uuid "2ed46278-f7a9-506b-b36d-163e0e9c7288")
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
@@ -369,7 +392,7 @@
 			(at 45.72 170.18 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "456ef522-abb4-5452-978a-caef28c28aa5"))
+		(pin "1" (uuid "727ac40c-a1a5-578f-b835-b640864f2978"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd"
@@ -405,7 +428,7 @@
 			(at 45.72 175.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "d6380edb-7585-5699-84c0-075704ebc1e3"))
+		(pin "1" (uuid "7de9fae8-de38-5446-a412-633f78a2db31"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd"
@@ -441,7 +464,7 @@
 			(at 86.36 170.18 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "b40c6f3e-e9cc-50bf-9caf-be8327eff32e"))
+		(pin "1" (uuid "d42680d9-f92b-5375-95b6-8fb0a5d2c2f9"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd"
@@ -477,7 +500,7 @@
 			(at 86.36 175.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "68123904-e4eb-551a-b6ef-04979baf13cf"))
+		(pin "1" (uuid "a7967ea7-4695-57a1-9e3d-0b835f655f67"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd"
@@ -513,7 +536,7 @@
 			(at 127 170.18 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "21dc4310-863e-5435-947a-8c2f49fc10ba"))
+		(pin "1" (uuid "46ecbc65-8290-5ed6-a702-a7b525f51692"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd"
@@ -549,7 +572,7 @@
 			(at 127 175.26 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(pin "1" (uuid "7334f6bc-a875-576a-b08b-0824a0801bed"))
+		(pin "1" (uuid "6a4c763a-7073-56cd-b7cc-82a0400fc611"))
 		(instances
 			(project "rogue-mipi-4cam"
 				(path "/8a935213-6aeb-5927-8b54-bd8e6205f3dd"
@@ -568,22 +591,22 @@
 			)
 			(justify left top)
 		)
-		(uuid "6a4c763a-7073-56cd-b7cc-82a0400fc611")
+		(uuid "b689ef91-0c5b-599b-a031-e1c69f4ea8d8")
 	)
 	(wire
 		(pts (xy 45.72 172.72) (xy 45.72 175.26))
 		(stroke (width 0) (type default))
-		(uuid "b689ef91-0c5b-599b-a031-e1c69f4ea8d8")
+		(uuid "6cb74e21-8b75-5cd0-91aa-a57949d99444")
 	)
 	(wire
 		(pts (xy 86.36 172.72) (xy 86.36 175.26))
 		(stroke (width 0) (type default))
-		(uuid "6cb74e21-8b75-5cd0-91aa-a57949d99444")
+		(uuid "0da71bc1-b5e0-51fa-869d-289a62117caa")
 	)
 	(wire
 		(pts (xy 127 172.72) (xy 127 175.26))
 		(stroke (width 0) (type default))
-		(uuid "0da71bc1-b5e0-51fa-869d-289a62117caa")
+		(uuid "96cf0d7f-b630-5ac0-8d1a-00017b5de0e4")
 	)
 	(sheet_instances
 		(path "/"
