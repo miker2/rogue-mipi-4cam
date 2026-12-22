@@ -1,3 +1,4 @@
 (sym_lib_table
-  (lib (name "antmicro-jetson-agx-csi-adapter")(type "KiCad")(uri "${KIPRJMOD}/lib/antmicro-jetson-agx-csi-adapter.kicad_sym")(options "")(descr ""))
+  (version 7)
+  (lib (name "rogue-mipi-4cam")(type "KiCad")(uri "${KIPRJMOD}/lib/rogue-mipi-4cam.kicad_sym")(options "")(descr "Local project symbols"))
 )

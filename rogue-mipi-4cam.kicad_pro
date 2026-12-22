@@ -567,7 +567,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "jetson-agx-csi-adapter.kicad_pro",
+    "filename": "rogue-mipi-4cam.kicad_pro",
     "version": 3
   },
   "net_settings": {

@@ -1,3 +1,4 @@
 (fp_lib_table
-  (lib (name "antmicro-jetson-agx-csi-adapter-footprints")(type "KiCad")(uri "${KIPRJMOD}/lib/antmicro-jetson-agx-csi-adapter-footprints")(options "")(descr ""))
+  (version 7)
+  (lib (name "rogue-mipi-4cam")(type "KiCad")(uri "${KIPRJMOD}/lib/rogue-mipi-4cam.pretty")(options "")(descr "Local project footprints"))
 )
