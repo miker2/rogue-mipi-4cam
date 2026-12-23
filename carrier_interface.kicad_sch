@@ -2845,6 +2845,14 @@
 			(at 195.58 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Samtec"
+			(at 195.58 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "QTH-060-01-L-D-A"
+			(at 195.58 50.8 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "3e3d31f0-2dba-5924-aa00-475935c4e7be"))
 		(pin "2" (uuid "c8db6501-02d7-58fd-b469-3e584e0bf658"))
 		(pin "3" (uuid "571d3228-15e8-586f-9747-1096ee998c78"))

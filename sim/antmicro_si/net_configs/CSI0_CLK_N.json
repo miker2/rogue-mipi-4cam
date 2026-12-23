@@ -1,0 +1,17 @@
+{
+  "designated_nets": [
+    "CSI0_CLK_N"
+  ],
+  "board_offset": {
+    "top": 1,
+    "bottom": 1,
+    "left": 1,
+    "right": 1
+  },
+  "included_pads": [],
+  "excluded_pads": [],
+  "hidden_pads": {
+    "designated_net": true,
+    "other_nets": true
+  }
+}

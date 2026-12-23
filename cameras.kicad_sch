@@ -1768,6 +1768,18 @@
 			(at 76.2 81.28 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Hirose"
+			(at 76.2 81.28 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "FH12-22S-0.5SH(55)"
+			(at 76.2 81.28 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C514998"
+			(at 76.2 81.28 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "71f2dca7-c875-5910-8bde-005e146cb373"))
 		(pin "2" (uuid "9c1a36d8-5a2d-5ef6-9c9c-1f74a2db8366"))
 		(pin "3" (uuid "dffb1a7b-3710-5521-8716-3aac82c4c742"))
@@ -2036,7 +2048,7 @@
 		(at 101.6 38.1 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -2107,6 +2119,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "MPN" "TPD4E05U06DQAR"
+			(at 119.38 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Texas Instruments"
+			(at 119.38 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 119.38 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
 			(at 119.38 58.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2299,6 +2323,18 @@
 			(at 177.8 58.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Texas Instruments"
+			(at 177.8 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 177.8 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
+			(at 177.8 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "4aeb76c5-3900-5b59-b44d-7fae8cd4d258"))
 		(pin "2" (uuid "a9d85eaa-855b-57d0-b08f-bb15c348136a"))
 		(pin "3" (uuid "9638713c-3daf-51d5-aee1-bfb2198bd09c"))
@@ -2488,6 +2524,18 @@
 			(at 119.38 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Texas Instruments"
+			(at 119.38 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 119.38 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
+			(at 119.38 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "31624bc8-d2c9-5a89-a3a8-dec83fc44a85"))
 		(pin "2" (uuid "9e8b4f37-c341-5bda-8884-de5f592f30f3"))
 		(pin "3" (uuid "67f4b45b-79c9-5554-aa1e-94f766425799"))
@@ -2638,6 +2686,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "MPN" "TPD4E05U06DQAR"
+			(at 177.8 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Texas Instruments"
+			(at 177.8 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 177.8 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
 			(at 177.8 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2845,6 +2905,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "MPN" "FH12-22S-0.5SH(55)"
+			(at 274.32 81.28 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Hirose"
+			(at 274.32 81.28 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "FH12-22S-0.5SH(55)"
+			(at 274.32 81.28 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C514998"
 			(at 274.32 81.28 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3116,7 +3188,7 @@
 		(at 299.72 38.1 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -3187,6 +3259,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "MPN" "TPD4E05U06DQAR"
+			(at 317.5 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Texas Instruments"
+			(at 317.5 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 317.5 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
 			(at 317.5 58.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3379,6 +3463,18 @@
 			(at 375.92 58.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Texas Instruments"
+			(at 375.92 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 375.92 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
+			(at 375.92 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "c58ce8d9-22dc-5c75-955c-a12e1c45f77e"))
 		(pin "2" (uuid "97238614-a26b-5f17-bc62-6523f77654d2"))
 		(pin "3" (uuid "c637b0e7-df27-557f-b6fd-aa9942f32adc"))
@@ -3568,6 +3664,18 @@
 			(at 317.5 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Texas Instruments"
+			(at 317.5 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 317.5 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
+			(at 317.5 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "8538c806-bc37-50c8-a1f9-0bae8ada2dd8"))
 		(pin "2" (uuid "a2fd67b3-3601-594b-a08f-7e4ebe02017f"))
 		(pin "3" (uuid "1d9436ca-a20b-5d68-a04c-f45f6b0cf3ee"))
@@ -3718,6 +3826,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "MPN" "TPD4E05U06DQAR"
+			(at 375.92 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Texas Instruments"
+			(at 375.92 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 375.92 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
 			(at 375.92 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3925,6 +4045,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "MPN" "FH12-22S-0.5SH(55)"
+			(at 76.2 195.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Hirose"
+			(at 76.2 195.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "FH12-22S-0.5SH(55)"
+			(at 76.2 195.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C514998"
 			(at 76.2 195.58 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4196,7 +4328,7 @@
 		(at 101.6 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -4267,6 +4399,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "MPN" "TPD4E05U06DQAR"
+			(at 119.38 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Texas Instruments"
+			(at 119.38 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 119.38 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
 			(at 119.38 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4459,6 +4603,18 @@
 			(at 177.8 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Texas Instruments"
+			(at 177.8 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 177.8 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
+			(at 177.8 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "4264f57d-18e3-5146-96c2-a7893c9a0727"))
 		(pin "2" (uuid "c2eda5af-86f5-5b31-b973-709deaf30bb2"))
 		(pin "3" (uuid "64918c66-0772-53b0-9334-a9c717b03f62"))
@@ -4648,6 +4804,18 @@
 			(at 119.38 215.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Texas Instruments"
+			(at 119.38 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 119.38 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
+			(at 119.38 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "ab9d0494-7c43-532d-945c-21d2a3b8f2f0"))
 		(pin "2" (uuid "15c5bdc5-1d8c-5f8c-98a4-0c916e9d2e46"))
 		(pin "3" (uuid "c0259d9f-25b9-57ed-a82b-1276fc39be75"))
@@ -4798,6 +4966,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "MPN" "TPD4E05U06DQAR"
+			(at 177.8 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Texas Instruments"
+			(at 177.8 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 177.8 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
 			(at 177.8 215.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5005,6 +5185,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "MPN" "FH12-22S-0.5SH(55)"
+			(at 274.32 195.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Hirose"
+			(at 274.32 195.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "FH12-22S-0.5SH(55)"
+			(at 274.32 195.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C514998"
 			(at 274.32 195.58 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5276,7 +5468,7 @@
 		(at 299.72 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -5347,6 +5539,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "MPN" "TPD4E05U06DQAR"
+			(at 317.5 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Texas Instruments"
+			(at 317.5 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 317.5 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
 			(at 317.5 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5539,6 +5743,18 @@
 			(at 375.92 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Texas Instruments"
+			(at 375.92 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 375.92 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
+			(at 375.92 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "9096a07b-0b39-53bf-b1d9-43213123d774"))
 		(pin "2" (uuid "e8ff8254-c107-5b60-9ef1-ea048d3ff3fe"))
 		(pin "3" (uuid "feedf75f-708a-5e2a-baa6-9eb255bd353e"))
@@ -5728,6 +5944,18 @@
 			(at 317.5 215.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Texas Instruments"
+			(at 317.5 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 317.5 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
+			(at 317.5 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "06a6ddca-1d40-5206-b917-863a6f98703f"))
 		(pin "2" (uuid "54ca835c-693a-57f4-a88a-b613a50afe23"))
 		(pin "3" (uuid "33549fd3-2cf3-586c-9496-7ded0cd5907e"))
@@ -5878,6 +6106,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "MPN" "TPD4E05U06DQAR"
+			(at 375.92 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Texas Instruments"
+			(at 375.92 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPD4E05U06DQAR"
+			(at 375.92 215.9 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C134793"
 			(at 375.92 215.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)

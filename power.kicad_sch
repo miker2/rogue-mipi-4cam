@@ -1718,6 +1718,18 @@
 			(at 119.38 66.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Texas Instruments"
+			(at 119.38 66.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "TPS563201DDCR"
+			(at 119.38 66.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C116592"
+			(at 119.38 66.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "e96255c2-21ae-5c1d-8e94-623281feb517"))
 		(pin "2" (uuid "6c620665-11c0-5090-8616-827066be47ec"))
 		(pin "3" (uuid "e13de169-8087-5425-8164-bb500b4f57f2"))
@@ -1795,6 +1807,18 @@
 			(at 45.72 73.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Murata Electronics"
+			(at 45.72 73.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "GRM21BR61E106KA73L"
+			(at 45.72 73.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C15850"
+			(at 45.72 73.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "46c6b0b0-b288-55d7-8ca8-a869578b5934"))
 		(pin "2" (uuid "abe53f61-58e6-5ddd-904a-87610e896d95"))
 		(instances
@@ -1865,6 +1889,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 60.96 73.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Murata Electronics"
+			(at 60.96 73.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "GRM21BR61E106KA73L"
+			(at 60.96 73.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C15850"
 			(at 60.96 73.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1941,6 +1977,18 @@
 			(at 76.2 73.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Murata Electronics"
+			(at 76.2 73.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "GRM155R71E104KE14D"
+			(at 76.2 73.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C1525"
+			(at 76.2 73.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "3d91e87d-ccc5-5a22-8c38-1e13f90bf4da"))
 		(pin "2" (uuid "ab015ec3-51f3-538f-be66-664b46630a2d"))
 		(instances
@@ -2014,6 +2062,18 @@
 			(at 96.52 109.22 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "YAGEO"
+			(at 96.52 109.22 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-07100KL"
+			(at 96.52 109.22 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C25741"
+			(at 96.52 109.22 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "51fd4dc5-46a4-54e4-8685-bb393536ba51"))
 		(pin "2" (uuid "8637af79-cd01-53ae-9aa6-bfaba0a11bd2"))
 		(instances
@@ -2084,6 +2144,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 73.66 99.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "YAGEO"
+			(at 73.66 99.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402JR-070RL"
+			(at 73.66 99.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C17168"
 			(at 73.66 99.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2177,6 +2249,18 @@
 			(at 154.94 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Sunlord"
+			(at 154.94 63.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "SWPA4020S2R2NT"
+			(at 154.94 63.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C351335"
+			(at 154.94 63.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "e6cd6924-8423-571f-bd0b-316d0fd9f895"))
 		(pin "2" (uuid "7e0608fc-8674-505a-8d96-ffdf66d5d615"))
 		(instances
@@ -2211,6 +2295,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 142.24 66.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Murata Electronics"
+			(at 142.24 66.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "GRM155R71E104KE14D"
+			(at 142.24 66.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C1525"
 			(at 142.24 66.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2256,6 +2352,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 175.26 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Murata Electronics"
+			(at 175.26 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "GRM21BR61A226ME44L"
+			(at 175.26 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C45783"
 			(at 175.26 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2332,6 +2440,18 @@
 			(at 190.5 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Murata Electronics"
+			(at 190.5 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "GRM21BR61A226ME44L"
+			(at 190.5 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C45783"
+			(at 190.5 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "99f4ad4a-d2cb-5635-a0c4-5ffcda01f772"))
 		(pin "2" (uuid "21c7389b-d14b-5fae-839f-8c0ae9d2fe84"))
 		(instances
@@ -2402,6 +2522,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 205.74 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Murata Electronics"
+			(at 205.74 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "GRM155R71E104KE14D"
+			(at 205.74 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C1525"
 			(at 205.74 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2478,6 +2610,18 @@
 			(at 157.48 86.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "YAGEO"
+			(at 157.48 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-0733K2L"
+			(at 157.48 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C25777"
+			(at 157.48 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "82ba6fff-ef47-5e06-8602-81451feb6d69"))
 		(pin "2" (uuid "620574d6-cec4-521d-8d42-4effaaf0fc4d"))
 		(instances
@@ -2512,6 +2656,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 157.48 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "YAGEO"
+			(at 157.48 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-0710KL"
+			(at 157.48 101.6 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C25744"
 			(at 157.48 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2585,6 +2741,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 223.52 63.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "YAGEO"
+			(at 223.52 63.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0805JR-070RL"
+			(at 223.52 63.5 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C17477"
 			(at 223.52 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2697,6 +2865,18 @@
 			(at 223.52 93.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "YAGEO"
+			(at 223.52 93.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0805JR-070RL"
+			(at 223.52 93.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C17477"
+			(at 223.52 93.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "e154d6aa-a1cb-50f1-bea4-ff68bdf056a2"))
 		(pin "2" (uuid "52deb725-2b90-50ba-84cb-b1f1aaa9a9d4"))
 		(instances
@@ -2762,6 +2942,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 304.8 43.18 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "YAGEO"
+			(at 304.8 43.18 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-071KL"
+			(at 304.8 43.18 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C11702"
 			(at 304.8 43.18 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2838,6 +3030,18 @@
 			(at 304.8 58.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Lite-On"
+			(at 304.8 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "LTST-C190GKT"
+			(at 304.8 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C72043"
+			(at 304.8 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "05768829-36a1-5d68-865e-367bdfb01dab"))
 		(pin "2" (uuid "b25b3c6b-fbc0-5336-84cf-d3bee8eff5fe"))
 		(instances
@@ -2908,7 +3112,7 @@
 		(at 284.48 111.76 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -2980,7 +3184,7 @@
 		(at 309.88 111.76 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -3052,7 +3256,7 @@
 		(at 335.28 111.76 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -3124,7 +3328,7 @@
 		(at 360.68 111.76 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -3196,7 +3400,7 @@
 		(at 386.08 111.76 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -3322,6 +3526,18 @@
 			(at 73.66 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Diodes Incorporated"
+			(at 73.66 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "AP2171WG-7"
+			(at 73.66 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C176524"
+			(at 73.66 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "300db2d0-278d-585a-87d9-2f6f9cc07f05"))
 		(pin "2" (uuid "bb7160d6-7a82-5c68-8333-9b9b0b6e3968"))
 		(pin "3" (uuid "3a001a5d-317d-51f6-9cd9-5f8b0a3b518e"))
@@ -3398,6 +3614,18 @@
 			(at 43.18 182.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Samsung Electro-Mechanics"
+			(at 43.18 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "CL05A105KA5NQNC"
+			(at 43.18 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C52923"
+			(at 43.18 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "b5f0684a-f83f-5890-82b5-8c22c8d413e7"))
 		(pin "2" (uuid "c98a2ffc-0b49-565f-9d0a-cf4b069a1d1d"))
 		(instances
@@ -3468,6 +3696,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 55.88 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "YAGEO"
+			(at 55.88 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-0710KL"
+			(at 55.88 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C25744"
 			(at 55.88 185.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3559,7 +3799,7 @@
 		(at 93.98 175.26 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -3626,6 +3866,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 99.06 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Murata Electronics"
+			(at 99.06 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "GRM188R61A106ME69D"
+			(at 99.06 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C19702"
 			(at 99.06 182.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3702,6 +3954,18 @@
 			(at 114.3 180.34 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "YAGEO"
+			(at 114.3 180.34 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-071KL"
+			(at 114.3 180.34 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C11702"
+			(at 114.3 180.34 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "30baf1a7-40cb-5751-be7f-a0edb2783147"))
 		(pin "2" (uuid "66fd81f8-159e-593e-b9cb-1f93ace95455"))
 		(instances
@@ -3736,6 +4000,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 114.3 193.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Lite-On"
+			(at 114.3 193.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "LTST-C190GKT"
+			(at 114.3 193.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C72043"
 			(at 114.3 193.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3834,6 +4110,18 @@
 			(at 198.12 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Diodes Incorporated"
+			(at 198.12 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "AP2171WG-7"
+			(at 198.12 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C176524"
+			(at 198.12 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "3064ad40-bb56-58f0-8caf-165a82e63e4b"))
 		(pin "2" (uuid "135e6d46-39ec-5e22-97be-d3403550d2fa"))
 		(pin "3" (uuid "cca85e96-f0cd-5fe6-b6c8-66f38df4e97a"))
@@ -3910,6 +4198,18 @@
 			(at 167.64 182.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Samsung Electro-Mechanics"
+			(at 167.64 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "CL05A105KA5NQNC"
+			(at 167.64 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C52923"
+			(at 167.64 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "c5fb2787-15b4-5f46-9116-608675e973b0"))
 		(pin "2" (uuid "4c62f379-2cac-5fec-8964-4f692c3599ab"))
 		(instances
@@ -3980,6 +4280,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 180.34 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "YAGEO"
+			(at 180.34 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-0710KL"
+			(at 180.34 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C25744"
 			(at 180.34 185.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4071,7 +4383,7 @@
 		(at 218.44 175.26 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -4138,6 +4450,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 223.52 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Murata Electronics"
+			(at 223.52 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "GRM188R61A106ME69D"
+			(at 223.52 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C19702"
 			(at 223.52 182.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4214,6 +4538,18 @@
 			(at 238.76 180.34 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "YAGEO"
+			(at 238.76 180.34 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-071KL"
+			(at 238.76 180.34 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C11702"
+			(at 238.76 180.34 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "71e0f61b-191d-598f-968d-6d303d04ec31"))
 		(pin "2" (uuid "8e5e4e90-b9a3-5ba1-bf32-452aeda52fe7"))
 		(instances
@@ -4248,6 +4584,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 238.76 193.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Lite-On"
+			(at 238.76 193.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "LTST-C190GKT"
+			(at 238.76 193.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C72043"
 			(at 238.76 193.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4346,6 +4694,18 @@
 			(at 322.58 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Diodes Incorporated"
+			(at 322.58 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "AP2171WG-7"
+			(at 322.58 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C176524"
+			(at 322.58 172.72 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "f69c548e-bb99-554b-9ef2-6cabd8bb3681"))
 		(pin "2" (uuid "08fceb7f-2907-547f-ad37-030fd4a3cd0a"))
 		(pin "3" (uuid "6ea3245b-4bc4-50d4-ba20-df0b101d487e"))
@@ -4422,6 +4782,18 @@
 			(at 292.1 182.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Samsung Electro-Mechanics"
+			(at 292.1 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "CL05A105KA5NQNC"
+			(at 292.1 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C52923"
+			(at 292.1 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "dd2840b7-349d-598c-807c-8a4079fdcbba"))
 		(pin "2" (uuid "b4f54169-8640-5086-8cc8-e8f1e1037aff"))
 		(instances
@@ -4492,6 +4864,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 304.8 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "YAGEO"
+			(at 304.8 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-0710KL"
+			(at 304.8 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C25744"
 			(at 304.8 185.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4583,7 +4967,7 @@
 		(at 342.9 175.26 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -4650,6 +5034,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 347.98 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Murata Electronics"
+			(at 347.98 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "GRM188R61A106ME69D"
+			(at 347.98 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C19702"
 			(at 347.98 182.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4726,6 +5122,18 @@
 			(at 363.22 180.34 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "YAGEO"
+			(at 363.22 180.34 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-071KL"
+			(at 363.22 180.34 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C11702"
+			(at 363.22 180.34 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "9febf1d6-8fe0-579b-b11f-98767b151d9a"))
 		(pin "2" (uuid "23954d86-0d23-52e3-9103-9a8d864ac1a2"))
 		(instances
@@ -4760,6 +5168,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 363.22 193.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Lite-On"
+			(at 363.22 193.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "LTST-C190GKT"
+			(at 363.22 193.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C72043"
 			(at 363.22 193.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4858,6 +5278,18 @@
 			(at 73.66 238.76 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Diodes Incorporated"
+			(at 73.66 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "AP2171WG-7"
+			(at 73.66 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C176524"
+			(at 73.66 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "6a905acd-9a14-5349-9f2f-e69ef2bfb7d6"))
 		(pin "2" (uuid "3cfe3858-a8a3-536c-ab56-1ffc384faa2f"))
 		(pin "3" (uuid "52e152d0-b6ed-507a-83ef-8ebc1f50097d"))
@@ -4934,6 +5366,18 @@
 			(at 43.18 248.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Samsung Electro-Mechanics"
+			(at 43.18 248.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "CL05A105KA5NQNC"
+			(at 43.18 248.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C52923"
+			(at 43.18 248.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "c3f72982-32dc-55b1-bb0f-4c1583684f94"))
 		(pin "2" (uuid "1332a5ce-bece-544c-ac79-ec195dc55925"))
 		(instances
@@ -5004,6 +5448,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 55.88 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "YAGEO"
+			(at 55.88 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-0710KL"
+			(at 55.88 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C25744"
 			(at 55.88 251.46 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5095,7 +5551,7 @@
 		(at 93.98 241.3 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -5162,6 +5618,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 99.06 248.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Murata Electronics"
+			(at 99.06 248.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "GRM188R61A106ME69D"
+			(at 99.06 248.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C19702"
 			(at 99.06 248.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5238,6 +5706,18 @@
 			(at 114.3 246.38 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "YAGEO"
+			(at 114.3 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-071KL"
+			(at 114.3 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C11702"
+			(at 114.3 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "397031cc-7e16-5efa-89e2-b711f0b1f98c"))
 		(pin "2" (uuid "73c7a7da-cecc-5e2d-a513-f12e686f53a2"))
 		(instances
@@ -5272,6 +5752,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 114.3 259.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Lite-On"
+			(at 114.3 259.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "LTST-C190GKT"
+			(at 114.3 259.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C72043"
 			(at 114.3 259.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5370,6 +5862,18 @@
 			(at 198.12 238.76 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Diodes Incorporated"
+			(at 198.12 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "AP2171WG-7"
+			(at 198.12 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C176524"
+			(at 198.12 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "cd82495e-05c4-593b-8922-c867c0ea5a10"))
 		(pin "2" (uuid "adb8faf8-6a4b-506c-a466-07ec3a18c803"))
 		(pin "3" (uuid "639df4ae-9ce5-54ba-941b-0a3a39c399dd"))
@@ -5446,6 +5950,18 @@
 			(at 167.64 248.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "Samsung Electro-Mechanics"
+			(at 167.64 248.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "CL05A105KA5NQNC"
+			(at 167.64 248.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C52923"
+			(at 167.64 248.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "7e738ce1-7e62-5caf-8c7a-f7da9f02817d"))
 		(pin "2" (uuid "adceba4b-ae93-594b-80dc-4dd4e4aff834"))
 		(instances
@@ -5516,6 +6032,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 180.34 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "YAGEO"
+			(at 180.34 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-0710KL"
+			(at 180.34 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C25744"
 			(at 180.34 251.46 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5607,7 +6135,7 @@
 		(at 218.44 241.3 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -5674,6 +6202,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 223.52 248.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Murata Electronics"
+			(at 223.52 248.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "GRM188R61A106ME69D"
+			(at 223.52 248.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C19702"
 			(at 223.52 248.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5750,6 +6290,18 @@
 			(at 238.76 246.38 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "manf" "YAGEO"
+			(at 238.76 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "RC0402FR-071KL"
+			(at 238.76 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C11702"
+			(at 238.76 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "09e43f63-ef90-5faa-b36f-c9e1dd2a5945"))
 		(pin "2" (uuid "8d19b9b2-ea0e-5ee5-80b0-b1abfa001b03"))
 		(instances
@@ -5784,6 +6336,18 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
+			(at 238.76 259.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf" "Lite-On"
+			(at 238.76 259.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "manf#" "LTST-C190GKT"
+			(at 238.76 259.08 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "LCSC" "C72043"
 			(at 238.76 259.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)

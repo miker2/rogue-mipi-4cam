@@ -1,0 +1,554 @@
+{
+  "stackup": "JLC04161H-3313 (0.0994mm prepreg er=4.05, 1.265mm core er=4.40, 15um mask er=3.80, B.Cu+In2.Cu+In1.Cu GND)",
+  "old_7628_fcu": {
+    "name": "Before Fix #1: F.Cu on JLC04161H-7628 (0.210mm)",
+    "actual_w_mm": 0.15,
+    "actual_gap_mm": 0.15,
+    "actual_L_mm": 40.0,
+    "rows": [
+      {
+        "freq_mhz": 100.0,
+        "zdiff_ohm": 128.6,
+        "sdd11_db": -28.44,
+        "sdd21_db": -0.015,
+        "scd21_db": -240.0,
+        "next_s31_db": -29.11,
+        "fext_s41_db": -34.63
+      },
+      {
+        "freq_mhz": 300.0,
+        "zdiff_ohm": 128.61,
+        "sdd11_db": -19.22,
+        "sdd21_db": -0.08,
+        "scd21_db": -240.0,
+        "next_s31_db": -20.38,
+        "fext_s41_db": -25.87
+      },
+      {
+        "freq_mhz": 600.0,
+        "zdiff_ohm": 128.67,
+        "sdd11_db": -14.24,
+        "sdd21_db": -0.229,
+        "scd21_db": -240.0,
+        "next_s31_db": -16.6,
+        "fext_s41_db": -22.08
+      },
+      {
+        "freq_mhz": 900.0,
+        "zdiff_ohm": 128.79,
+        "sdd11_db": -12.42,
+        "sdd21_db": -0.359,
+        "scd21_db": -240.0,
+        "next_s31_db": -15.83,
+        "fext_s41_db": -21.55
+      },
+      {
+        "freq_mhz": 1200.0,
+        "zdiff_ohm": 128.99,
+        "sdd11_db": -12.41,
+        "sdd21_db": -0.404,
+        "scd21_db": -240.0,
+        "next_s31_db": -16.37,
+        "fext_s41_db": -22.93
+      },
+      {
+        "freq_mhz": 1800.0,
+        "zdiff_ohm": 130.49,
+        "sdd11_db": -18.9,
+        "sdd21_db": -0.279,
+        "scd21_db": -240.0,
+        "next_s31_db": -26.68,
+        "fext_s41_db": -25.97
+      },
+      {
+        "freq_mhz": 2400.0,
+        "zdiff_ohm": 126.71,
+        "sdd11_db": -20.0,
+        "sdd21_db": -0.323,
+        "scd21_db": -240.0,
+        "next_s31_db": -17.41,
+        "fext_s41_db": -17.49
+      }
+    ]
+  },
+  "fixed_3313_fcu": {
+    "name": "Final F.Cu/B.Cu Microstrip (JLC04161H-3313)",
+    "actual_w_mm": 0.15,
+    "actual_gap_mm": 0.15,
+    "actual_L_mm": 40.0,
+    "rows": [
+      {
+        "freq_mhz": 100.0,
+        "zdiff_ohm": 108.38,
+        "sdd11_db": -38.51,
+        "sdd21_db": -0.011,
+        "scd21_db": -240.0,
+        "next_s31_db": -37.34,
+        "fext_s41_db": -44.63
+      },
+      {
+        "freq_mhz": 300.0,
+        "zdiff_ohm": 108.39,
+        "sdd11_db": -29.24,
+        "sdd21_db": -0.038,
+        "scd21_db": -240.0,
+        "next_s31_db": -28.16,
+        "fext_s41_db": -35.41
+      },
+      {
+        "freq_mhz": 600.0,
+        "zdiff_ohm": 108.42,
+        "sdd11_db": -24.11,
+        "sdd21_db": -0.083,
+        "scd21_db": -240.0,
+        "next_s31_db": -23.33,
+        "fext_s41_db": -30.45
+      },
+      {
+        "freq_mhz": 900.0,
+        "zdiff_ohm": 108.49,
+        "sdd11_db": -22.11,
+        "sdd21_db": -0.129,
+        "scd21_db": -240.0,
+        "next_s31_db": -21.75,
+        "fext_s41_db": -28.47
+      },
+      {
+        "freq_mhz": 1200.0,
+        "zdiff_ohm": 108.6,
+        "sdd11_db": -21.94,
+        "sdd21_db": -0.168,
+        "scd21_db": -240.0,
+        "next_s31_db": -22.11,
+        "fext_s41_db": -27.53
+      },
+      {
+        "freq_mhz": 1800.0,
+        "zdiff_ohm": 109.36,
+        "sdd11_db": -27.58,
+        "sdd21_db": -0.22,
+        "scd21_db": -240.0,
+        "next_s31_db": -31.63,
+        "fext_s41_db": -24.45
+      },
+      {
+        "freq_mhz": 2400.0,
+        "zdiff_ohm": 107.07,
+        "sdd11_db": -31.95,
+        "sdd21_db": -0.28,
+        "scd21_db": -240.0,
+        "next_s31_db": -25.97,
+        "fext_s41_db": -20.82
+      }
+    ]
+  },
+  "old_in2_no_bcu": {
+    "name": "Before Fix #2: In2.Cu WITHOUT B.Cu GND Pour",
+    "actual_w_mm": 0.15,
+    "actual_gap_mm": 0.15,
+    "actual_L_mm": 40.0,
+    "rows": [
+      {
+        "freq_mhz": 100.0,
+        "zdiff_ohm": 126.46,
+        "sdd11_db": -28.25,
+        "sdd21_db": -0.017,
+        "scd21_db": -240.0,
+        "next_s31_db": -20.78,
+        "fext_s41_db": -25.82
+      },
+      {
+        "freq_mhz": 300.0,
+        "zdiff_ohm": 126.49,
+        "sdd11_db": -19.08,
+        "sdd21_db": -0.088,
+        "scd21_db": -240.0,
+        "next_s31_db": -13.08,
+        "fext_s41_db": -17.9
+      },
+      {
+        "freq_mhz": 600.0,
+        "zdiff_ohm": 126.6,
+        "sdd11_db": -14.28,
+        "sdd21_db": -0.24,
+        "scd21_db": -240.0,
+        "next_s31_db": -10.83,
+        "fext_s41_db": -14.93
+      },
+      {
+        "freq_mhz": 900.0,
+        "zdiff_ohm": 126.82,
+        "sdd11_db": -12.79,
+        "sdd21_db": -0.358,
+        "scd21_db": -240.0,
+        "next_s31_db": -10.53,
+        "fext_s41_db": -13.89
+      },
+      {
+        "freq_mhz": 1200.0,
+        "zdiff_ohm": 127.23,
+        "sdd11_db": -13.36,
+        "sdd21_db": -0.379,
+        "scd21_db": -240.0,
+        "next_s31_db": -10.29,
+        "fext_s41_db": -13.17
+      },
+      {
+        "freq_mhz": 1800.0,
+        "zdiff_ohm": 133.52,
+        "sdd11_db": -25.44,
+        "sdd21_db": -0.268,
+        "scd21_db": -240.0,
+        "next_s31_db": -12.34,
+        "fext_s41_db": -12.99
+      },
+      {
+        "freq_mhz": 2400.0,
+        "zdiff_ohm": 125.21,
+        "sdd11_db": -16.21,
+        "sdd21_db": -0.431,
+        "scd21_db": -240.0,
+        "next_s31_db": -14.44,
+        "fext_s41_db": -22.02
+      }
+    ]
+  },
+  "fixed_in2_with_bcu": {
+    "name": "Final In2.Cu Stripline WITH B.Cu GND Pour",
+    "actual_w_mm": 0.15,
+    "actual_gap_mm": 0.15,
+    "actual_L_mm": 40.0,
+    "rows": [
+      {
+        "freq_mhz": 100.0,
+        "zdiff_ohm": 92.69,
+        "sdd11_db": -37.67,
+        "sdd21_db": -0.017,
+        "scd21_db": -240.0,
+        "next_s31_db": -34.48,
+        "fext_s41_db": -70.42
+      },
+      {
+        "freq_mhz": 300.0,
+        "zdiff_ohm": 92.71,
+        "sdd11_db": -28.53,
+        "sdd21_db": -0.054,
+        "scd21_db": -240.0,
+        "next_s31_db": -25.32,
+        "fext_s41_db": -61.11
+      },
+      {
+        "freq_mhz": 600.0,
+        "zdiff_ohm": 92.75,
+        "sdd11_db": -23.83,
+        "sdd21_db": -0.11,
+        "scd21_db": -240.0,
+        "next_s31_db": -20.57,
+        "fext_s41_db": -52.62
+      },
+      {
+        "freq_mhz": 900.0,
+        "zdiff_ohm": 92.84,
+        "sdd11_db": -22.66,
+        "sdd21_db": -0.158,
+        "scd21_db": -240.0,
+        "next_s31_db": -19.27,
+        "fext_s41_db": -47.04
+      },
+      {
+        "freq_mhz": 1200.0,
+        "zdiff_ohm": 93.02,
+        "sdd11_db": -24.02,
+        "sdd21_db": -0.194,
+        "scd21_db": -240.0,
+        "next_s31_db": -20.31,
+        "fext_s41_db": -43.74
+      },
+      {
+        "freq_mhz": 1800.0,
+        "zdiff_ohm": 100.33,
+        "sdd11_db": -52.55,
+        "sdd21_db": -0.27,
+        "scd21_db": -240.0,
+        "next_s31_db": -41.19,
+        "fext_s41_db": -42.25
+      },
+      {
+        "freq_mhz": 2400.0,
+        "zdiff_ohm": 92.39,
+        "sdd11_db": -23.92,
+        "sdd21_db": -0.379,
+        "scd21_db": -240.0,
+        "next_s31_db": -21.26,
+        "fext_s41_db": -43.16
+      }
+    ]
+  },
+  "xtalk_in2_csi4": {
+    "name": "Worst MIPI Crosstalk (CSI4_CLK_P <-> CSI4_D1_P, In2.Cu, L=21.4mm, gap=0.10mm)",
+    "actual_w_mm": 0.15,
+    "actual_gap_mm": 0.1,
+    "actual_L_mm": 21.5,
+    "rows": [
+      {
+        "freq_mhz": 100.0,
+        "zdiff_ohm": 87.66,
+        "sdd11_db": -38.25,
+        "sdd21_db": -0.01,
+        "scd21_db": -240.0,
+        "next_s31_db": -36.85,
+        "fext_s41_db": -73.84
+      },
+      {
+        "freq_mhz": 300.0,
+        "zdiff_ohm": 87.67,
+        "sdd11_db": -28.84,
+        "sdd21_db": -0.033,
+        "scd21_db": -240.0,
+        "next_s31_db": -27.42,
+        "fext_s41_db": -65.09
+      },
+      {
+        "freq_mhz": 600.0,
+        "zdiff_ohm": 87.69,
+        "sdd11_db": -23.21,
+        "sdd21_db": -0.074,
+        "scd21_db": -240.0,
+        "next_s31_db": -21.78,
+        "fext_s41_db": -59.53
+      },
+      {
+        "freq_mhz": 900.0,
+        "zdiff_ohm": 87.72,
+        "sdd11_db": -20.34,
+        "sdd21_db": -0.118,
+        "scd21_db": -240.0,
+        "next_s31_db": -18.88,
+        "fext_s41_db": -55.47
+      },
+      {
+        "freq_mhz": 1200.0,
+        "zdiff_ohm": 87.77,
+        "sdd11_db": -18.76,
+        "sdd21_db": -0.159,
+        "scd21_db": -240.0,
+        "next_s31_db": -17.25,
+        "fext_s41_db": -51.9
+      },
+      {
+        "freq_mhz": 1800.0,
+        "zdiff_ohm": 87.95,
+        "sdd11_db": -18.03,
+        "sdd21_db": -0.213,
+        "scd21_db": -240.0,
+        "next_s31_db": -16.34,
+        "fext_s41_db": -46.43
+      },
+      {
+        "freq_mhz": 2400.0,
+        "zdiff_ohm": 88.33,
+        "sdd11_db": -20.3,
+        "sdd21_db": -0.23,
+        "scd21_db": -240.0,
+        "next_s31_db": -18.17,
+        "fext_s41_db": -43.12
+      }
+    ]
+  },
+  "xtalk_in2_csi2": {
+    "name": "MIPI Crosstalk (CSI2_CLK_P <-> CSI2_D1_N, In2/B.Cu, L=19.5mm, gap=0.10mm)",
+    "actual_w_mm": 0.15,
+    "actual_gap_mm": 0.1,
+    "actual_L_mm": 19.5,
+    "rows": [
+      {
+        "freq_mhz": 100.0,
+        "zdiff_ohm": 87.64,
+        "sdd11_db": -39.08,
+        "sdd21_db": -0.009,
+        "scd21_db": -240.0,
+        "next_s31_db": -37.69,
+        "fext_s41_db": -74.42
+      },
+      {
+        "freq_mhz": 300.0,
+        "zdiff_ohm": 87.64,
+        "sdd11_db": -29.64,
+        "sdd21_db": -0.029,
+        "scd21_db": -240.0,
+        "next_s31_db": -28.25,
+        "fext_s41_db": -65.53
+      },
+      {
+        "freq_mhz": 600.0,
+        "zdiff_ohm": 87.66,
+        "sdd11_db": -23.95,
+        "sdd21_db": -0.066,
+        "scd21_db": -240.0,
+        "next_s31_db": -22.54,
+        "fext_s41_db": -60.04
+      },
+      {
+        "freq_mhz": 900.0,
+        "zdiff_ohm": 87.69,
+        "sdd11_db": -20.96,
+        "sdd21_db": -0.106,
+        "scd21_db": -240.0,
+        "next_s31_db": -19.53,
+        "fext_s41_db": -56.32
+      },
+      {
+        "freq_mhz": 1200.0,
+        "zdiff_ohm": 87.73,
+        "sdd11_db": -19.22,
+        "sdd21_db": -0.145,
+        "scd21_db": -240.0,
+        "next_s31_db": -17.75,
+        "fext_s41_db": -53.09
+      },
+      {
+        "freq_mhz": 1800.0,
+        "zdiff_ohm": 87.88,
+        "sdd11_db": -17.95,
+        "sdd21_db": -0.202,
+        "scd21_db": -240.0,
+        "next_s31_db": -16.33,
+        "fext_s41_db": -47.85
+      },
+      {
+        "freq_mhz": 2400.0,
+        "zdiff_ohm": 88.17,
+        "sdd11_db": -19.07,
+        "sdd21_db": -0.226,
+        "scd21_db": -240.0,
+        "next_s31_db": -17.13,
+        "fext_s41_db": -44.31
+      }
+    ]
+  },
+  "xtalk_spi_bus": {
+    "name": "SPI Crosstalk (CAM_SPI_MISO <-> CAM_SPI_SCK, L=29.6mm, gap=0.10mm)",
+    "actual_w_mm": 0.15,
+    "actual_gap_mm": 0.1,
+    "actual_L_mm": 29.5,
+    "rows": [
+      {
+        "freq_mhz": 100.0,
+        "zdiff_ohm": 102.96,
+        "sdd11_db": -49.63,
+        "sdd21_db": -0.008,
+        "scd21_db": -240.0,
+        "next_s31_db": -36.55,
+        "fext_s41_db": -45.6
+      },
+      {
+        "freq_mhz": 300.0,
+        "zdiff_ohm": 102.97,
+        "sdd11_db": -40.23,
+        "sdd21_db": -0.025,
+        "scd21_db": -240.0,
+        "next_s31_db": -27.2,
+        "fext_s41_db": -36.26
+      },
+      {
+        "freq_mhz": 600.0,
+        "zdiff_ohm": 102.99,
+        "sdd11_db": -34.64,
+        "sdd21_db": -0.051,
+        "scd21_db": -240.0,
+        "next_s31_db": -21.83,
+        "fext_s41_db": -30.9
+      },
+      {
+        "freq_mhz": 900.0,
+        "zdiff_ohm": 103.02,
+        "sdd11_db": -31.85,
+        "sdd21_db": -0.078,
+        "scd21_db": -240.0,
+        "next_s31_db": -19.36,
+        "fext_s41_db": -28.43
+      },
+      {
+        "freq_mhz": 1200.0,
+        "zdiff_ohm": 103.08,
+        "sdd11_db": -30.4,
+        "sdd21_db": -0.105,
+        "scd21_db": -240.0,
+        "next_s31_db": -18.3,
+        "fext_s41_db": -27.28
+      },
+      {
+        "freq_mhz": 1800.0,
+        "zdiff_ohm": 103.31,
+        "sdd11_db": -30.2,
+        "sdd21_db": -0.158,
+        "scd21_db": -240.0,
+        "next_s31_db": -19.2,
+        "fext_s41_db": -26.52
+      },
+      {
+        "freq_mhz": 2400.0,
+        "zdiff_ohm": 104.02,
+        "sdd11_db": -33.76,
+        "sdd21_db": -0.208,
+        "scd21_db": -240.0,
+        "next_s31_db": -26.11,
+        "fext_s41_db": -24.26
+      }
+    ]
+  },
+  "spi_se": {
+    "name": "IMU SPI Single-Ended Microstrip (0.105mm, JLC04161H-3313)",
+    "actual_w_mm": 0.105,
+    "rows": [
+      {
+        "freq_mhz": 24.0,
+        "z0_ohm": 70.35,
+        "eeff": 3.205,
+        "atten_db_cm": 0.0007,
+        "s11_db": -42.44,
+        "s21_db": -0.001
+      },
+      {
+        "freq_mhz": 50.0,
+        "z0_ohm": 70.35,
+        "eeff": 3.205,
+        "atten_db_cm": 0.0015,
+        "s11_db": -36.07,
+        "s21_db": -0.004
+      },
+      {
+        "freq_mhz": 100.0,
+        "z0_ohm": 70.35,
+        "eeff": 3.205,
+        "atten_db_cm": 0.003,
+        "s11_db": -30.07,
+        "s21_db": -0.009
+      },
+      {
+        "freq_mhz": 250.0,
+        "z0_ohm": 70.36,
+        "eeff": 3.205,
+        "atten_db_cm": 0.0076,
+        "s11_db": -22.2,
+        "s21_db": -0.039
+      },
+      {
+        "freq_mhz": 600.0,
+        "z0_ohm": 70.37,
+        "eeff": 3.205,
+        "atten_db_cm": 0.0181,
+        "s11_db": -15.08,
+        "s21_db": -0.171
+      },
+      {
+        "freq_mhz": 1200.0,
+        "z0_ohm": 70.43,
+        "eeff": 3.205,
+        "atten_db_cm": 0.0363,
+        "s11_db": -10.67,
+        "s21_db": -0.469
+      }
+    ]
+  }
+}

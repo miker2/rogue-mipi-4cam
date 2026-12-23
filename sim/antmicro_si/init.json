@@ -1,0 +1,14 @@
+{
+  "netclass": "",
+  "nets": [
+    "CSI0_CLK_P",
+    "CSI0_CLK_N",
+    "CSI2_CLK_P",
+    "CSI2_CLK_N",
+    "CSI4_CLK_P",
+    "CSI4_CLK_N",
+    "CSI6_D0_P",
+    "CSI6_D0_N",
+    "CAM_SPI_SCK"
+  ]
+}
