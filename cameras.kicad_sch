@@ -2165,7 +2165,7 @@
 			)
 		)
 	)
-	(global_label "CSI0_D0_P"
+	(global_label "CSI0_D0_N"
 		(shape bidirectional)
 		(at 101.6 55.88 180)
 		(effects
@@ -2178,7 +2178,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI0_D0_P"
+	(global_label "CSI0_D0_N"
 		(shape bidirectional)
 		(at 101.6 50.8 180)
 		(effects
@@ -2191,7 +2191,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI0_D0_N"
+	(global_label "CSI0_D0_P"
 		(shape bidirectional)
 		(at 101.6 60.96 180)
 		(effects
@@ -2204,7 +2204,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI0_D0_N"
+	(global_label "CSI0_D0_P"
 		(shape bidirectional)
 		(at 101.6 66.04 180)
 		(effects
@@ -2217,7 +2217,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI0_D1_P"
+	(global_label "CSI0_D1_N"
 		(shape bidirectional)
 		(at 137.16 55.88 0)
 		(effects
@@ -2230,7 +2230,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI0_D1_P"
+	(global_label "CSI0_D1_N"
 		(shape bidirectional)
 		(at 137.16 50.8 0)
 		(effects
@@ -2243,7 +2243,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI0_D1_N"
+	(global_label "CSI0_D1_P"
 		(shape bidirectional)
 		(at 137.16 60.96 0)
 		(effects
@@ -2256,7 +2256,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI0_D1_N"
+	(global_label "CSI0_D1_P"
 		(shape bidirectional)
 		(at 137.16 66.04 0)
 		(effects
@@ -2354,7 +2354,7 @@
 			)
 		)
 	)
-	(global_label "CSI1_D0_P"
+	(global_label "CSI1_D0_N"
 		(shape bidirectional)
 		(at 160.02 55.88 180)
 		(effects
@@ -2367,7 +2367,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI1_D0_P"
+	(global_label "CSI1_D0_N"
 		(shape bidirectional)
 		(at 160.02 50.8 180)
 		(effects
@@ -2380,7 +2380,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI1_D0_N"
+	(global_label "CSI1_D0_P"
 		(shape bidirectional)
 		(at 160.02 60.96 180)
 		(effects
@@ -2393,7 +2393,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI1_D0_N"
+	(global_label "CSI1_D0_P"
 		(shape bidirectional)
 		(at 160.02 66.04 180)
 		(effects
@@ -2406,7 +2406,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI1_D1_P"
+	(global_label "CSI1_D1_N"
 		(shape bidirectional)
 		(at 195.58 55.88 0)
 		(effects
@@ -2419,7 +2419,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI1_D1_P"
+	(global_label "CSI1_D1_N"
 		(shape bidirectional)
 		(at 195.58 50.8 0)
 		(effects
@@ -2432,7 +2432,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI1_D1_N"
+	(global_label "CSI1_D1_P"
 		(shape bidirectional)
 		(at 195.58 60.96 0)
 		(effects
@@ -2445,7 +2445,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI1_D1_N"
+	(global_label "CSI1_D1_P"
 		(shape bidirectional)
 		(at 195.58 66.04 0)
 		(effects
@@ -2543,7 +2543,7 @@
 			)
 		)
 	)
-	(global_label "CSI0_CLK_P"
+	(global_label "CSI0_CLK_N"
 		(shape bidirectional)
 		(at 101.6 99.06 180)
 		(effects
@@ -2556,7 +2556,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI0_CLK_P"
+	(global_label "CSI0_CLK_N"
 		(shape bidirectional)
 		(at 101.6 93.98 180)
 		(effects
@@ -2569,7 +2569,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI0_CLK_N"
+	(global_label "CSI0_CLK_P"
 		(shape bidirectional)
 		(at 101.6 104.14 180)
 		(effects
@@ -2582,7 +2582,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI0_CLK_N"
+	(global_label "CSI0_CLK_P"
 		(shape bidirectional)
 		(at 101.6 109.22 180)
 		(effects
@@ -3245,7 +3245,7 @@
 			)
 		)
 	)
-	(global_label "CSI2_D0_P"
+	(global_label "CSI2_D0_N"
 		(shape bidirectional)
 		(at 299.72 55.88 180)
 		(effects
@@ -3258,7 +3258,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI2_D0_P"
+	(global_label "CSI2_D0_N"
 		(shape bidirectional)
 		(at 299.72 50.8 180)
 		(effects
@@ -3271,7 +3271,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI2_D0_N"
+	(global_label "CSI2_D0_P"
 		(shape bidirectional)
 		(at 299.72 60.96 180)
 		(effects
@@ -3284,7 +3284,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI2_D0_N"
+	(global_label "CSI2_D0_P"
 		(shape bidirectional)
 		(at 299.72 66.04 180)
 		(effects
@@ -3297,7 +3297,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI2_D1_P"
+	(global_label "CSI2_D1_N"
 		(shape bidirectional)
 		(at 335.28 55.88 0)
 		(effects
@@ -3310,7 +3310,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI2_D1_P"
+	(global_label "CSI2_D1_N"
 		(shape bidirectional)
 		(at 335.28 50.8 0)
 		(effects
@@ -3323,7 +3323,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI2_D1_N"
+	(global_label "CSI2_D1_P"
 		(shape bidirectional)
 		(at 335.28 60.96 0)
 		(effects
@@ -3336,7 +3336,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI2_D1_N"
+	(global_label "CSI2_D1_P"
 		(shape bidirectional)
 		(at 335.28 66.04 0)
 		(effects
@@ -3434,7 +3434,7 @@
 			)
 		)
 	)
-	(global_label "CSI3_D0_P"
+	(global_label "CSI3_D0_N"
 		(shape bidirectional)
 		(at 358.14 55.88 180)
 		(effects
@@ -3447,7 +3447,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI3_D0_P"
+	(global_label "CSI3_D0_N"
 		(shape bidirectional)
 		(at 358.14 50.8 180)
 		(effects
@@ -3460,7 +3460,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI3_D0_N"
+	(global_label "CSI3_D0_P"
 		(shape bidirectional)
 		(at 358.14 60.96 180)
 		(effects
@@ -3473,7 +3473,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI3_D0_N"
+	(global_label "CSI3_D0_P"
 		(shape bidirectional)
 		(at 358.14 66.04 180)
 		(effects
@@ -3486,7 +3486,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI3_D1_P"
+	(global_label "CSI3_D1_N"
 		(shape bidirectional)
 		(at 393.7 55.88 0)
 		(effects
@@ -3499,7 +3499,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI3_D1_P"
+	(global_label "CSI3_D1_N"
 		(shape bidirectional)
 		(at 393.7 50.8 0)
 		(effects
@@ -3512,7 +3512,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI3_D1_N"
+	(global_label "CSI3_D1_P"
 		(shape bidirectional)
 		(at 393.7 60.96 0)
 		(effects
@@ -3525,7 +3525,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI3_D1_N"
+	(global_label "CSI3_D1_P"
 		(shape bidirectional)
 		(at 393.7 66.04 0)
 		(effects
@@ -3623,7 +3623,7 @@
 			)
 		)
 	)
-	(global_label "CSI2_CLK_P"
+	(global_label "CSI2_CLK_N"
 		(shape bidirectional)
 		(at 299.72 99.06 180)
 		(effects
@@ -3636,7 +3636,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI2_CLK_P"
+	(global_label "CSI2_CLK_N"
 		(shape bidirectional)
 		(at 299.72 93.98 180)
 		(effects
@@ -3649,7 +3649,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI2_CLK_N"
+	(global_label "CSI2_CLK_P"
 		(shape bidirectional)
 		(at 299.72 104.14 180)
 		(effects
@@ -3662,7 +3662,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI2_CLK_N"
+	(global_label "CSI2_CLK_P"
 		(shape bidirectional)
 		(at 299.72 109.22 180)
 		(effects
@@ -4325,7 +4325,7 @@
 			)
 		)
 	)
-	(global_label "CSI4_D0_P"
+	(global_label "CSI4_D0_N"
 		(shape bidirectional)
 		(at 101.6 170.18 180)
 		(effects
@@ -4338,7 +4338,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI4_D0_P"
+	(global_label "CSI4_D0_N"
 		(shape bidirectional)
 		(at 101.6 165.1 180)
 		(effects
@@ -4351,7 +4351,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI4_D0_N"
+	(global_label "CSI4_D0_P"
 		(shape bidirectional)
 		(at 101.6 175.26 180)
 		(effects
@@ -4364,7 +4364,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI4_D0_N"
+	(global_label "CSI4_D0_P"
 		(shape bidirectional)
 		(at 101.6 180.34 180)
 		(effects
@@ -4377,7 +4377,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI4_D1_P"
+	(global_label "CSI4_D1_N"
 		(shape bidirectional)
 		(at 137.16 170.18 0)
 		(effects
@@ -4390,7 +4390,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI4_D1_P"
+	(global_label "CSI4_D1_N"
 		(shape bidirectional)
 		(at 137.16 165.1 0)
 		(effects
@@ -4403,7 +4403,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI4_D1_N"
+	(global_label "CSI4_D1_P"
 		(shape bidirectional)
 		(at 137.16 175.26 0)
 		(effects
@@ -4416,7 +4416,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI4_D1_N"
+	(global_label "CSI4_D1_P"
 		(shape bidirectional)
 		(at 137.16 180.34 0)
 		(effects
@@ -4514,7 +4514,7 @@
 			)
 		)
 	)
-	(global_label "CSI5_D0_P"
+	(global_label "CSI5_D0_N"
 		(shape bidirectional)
 		(at 160.02 170.18 180)
 		(effects
@@ -4527,7 +4527,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI5_D0_P"
+	(global_label "CSI5_D0_N"
 		(shape bidirectional)
 		(at 160.02 165.1 180)
 		(effects
@@ -4540,7 +4540,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI5_D0_N"
+	(global_label "CSI5_D0_P"
 		(shape bidirectional)
 		(at 160.02 175.26 180)
 		(effects
@@ -4553,7 +4553,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI5_D0_N"
+	(global_label "CSI5_D0_P"
 		(shape bidirectional)
 		(at 160.02 180.34 180)
 		(effects
@@ -4566,7 +4566,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI5_D1_P"
+	(global_label "CSI5_D1_N"
 		(shape bidirectional)
 		(at 195.58 170.18 0)
 		(effects
@@ -4579,7 +4579,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI5_D1_P"
+	(global_label "CSI5_D1_N"
 		(shape bidirectional)
 		(at 195.58 165.1 0)
 		(effects
@@ -4592,7 +4592,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI5_D1_N"
+	(global_label "CSI5_D1_P"
 		(shape bidirectional)
 		(at 195.58 175.26 0)
 		(effects
@@ -4605,7 +4605,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI5_D1_N"
+	(global_label "CSI5_D1_P"
 		(shape bidirectional)
 		(at 195.58 180.34 0)
 		(effects
@@ -4703,7 +4703,7 @@
 			)
 		)
 	)
-	(global_label "CSI4_CLK_P"
+	(global_label "CSI4_CLK_N"
 		(shape bidirectional)
 		(at 101.6 213.36 180)
 		(effects
@@ -4716,7 +4716,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI4_CLK_P"
+	(global_label "CSI4_CLK_N"
 		(shape bidirectional)
 		(at 101.6 208.28 180)
 		(effects
@@ -4729,7 +4729,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI4_CLK_N"
+	(global_label "CSI4_CLK_P"
 		(shape bidirectional)
 		(at 101.6 218.44 180)
 		(effects
@@ -4742,7 +4742,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI4_CLK_N"
+	(global_label "CSI4_CLK_P"
 		(shape bidirectional)
 		(at 101.6 223.52 180)
 		(effects
@@ -5405,7 +5405,7 @@
 			)
 		)
 	)
-	(global_label "CSI6_D0_P"
+	(global_label "CSI6_D0_N"
 		(shape bidirectional)
 		(at 299.72 170.18 180)
 		(effects
@@ -5418,7 +5418,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI6_D0_P"
+	(global_label "CSI6_D0_N"
 		(shape bidirectional)
 		(at 299.72 165.1 180)
 		(effects
@@ -5431,7 +5431,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI6_D0_N"
+	(global_label "CSI6_D0_P"
 		(shape bidirectional)
 		(at 299.72 175.26 180)
 		(effects
@@ -5444,7 +5444,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI6_D0_N"
+	(global_label "CSI6_D0_P"
 		(shape bidirectional)
 		(at 299.72 180.34 180)
 		(effects
@@ -5457,7 +5457,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI6_D1_P"
+	(global_label "CSI6_D1_N"
 		(shape bidirectional)
 		(at 335.28 170.18 0)
 		(effects
@@ -5470,7 +5470,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI6_D1_P"
+	(global_label "CSI6_D1_N"
 		(shape bidirectional)
 		(at 335.28 165.1 0)
 		(effects
@@ -5483,7 +5483,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI6_D1_N"
+	(global_label "CSI6_D1_P"
 		(shape bidirectional)
 		(at 335.28 175.26 0)
 		(effects
@@ -5496,7 +5496,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI6_D1_N"
+	(global_label "CSI6_D1_P"
 		(shape bidirectional)
 		(at 335.28 180.34 0)
 		(effects
@@ -5594,7 +5594,7 @@
 			)
 		)
 	)
-	(global_label "CSI7_D0_P"
+	(global_label "CSI7_D0_N"
 		(shape bidirectional)
 		(at 358.14 170.18 180)
 		(effects
@@ -5607,7 +5607,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI7_D0_P"
+	(global_label "CSI7_D0_N"
 		(shape bidirectional)
 		(at 358.14 165.1 180)
 		(effects
@@ -5620,7 +5620,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI7_D0_N"
+	(global_label "CSI7_D0_P"
 		(shape bidirectional)
 		(at 358.14 175.26 180)
 		(effects
@@ -5633,7 +5633,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI7_D0_N"
+	(global_label "CSI7_D0_P"
 		(shape bidirectional)
 		(at 358.14 180.34 180)
 		(effects
@@ -5646,7 +5646,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI7_D1_P"
+	(global_label "CSI7_D1_N"
 		(shape bidirectional)
 		(at 393.7 170.18 0)
 		(effects
@@ -5659,7 +5659,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI7_D1_P"
+	(global_label "CSI7_D1_N"
 		(shape bidirectional)
 		(at 393.7 165.1 0)
 		(effects
@@ -5672,7 +5672,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI7_D1_N"
+	(global_label "CSI7_D1_P"
 		(shape bidirectional)
 		(at 393.7 175.26 0)
 		(effects
@@ -5685,7 +5685,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI7_D1_N"
+	(global_label "CSI7_D1_P"
 		(shape bidirectional)
 		(at 393.7 180.34 0)
 		(effects
@@ -5783,7 +5783,7 @@
 			)
 		)
 	)
-	(global_label "CSI6_CLK_P"
+	(global_label "CSI6_CLK_N"
 		(shape bidirectional)
 		(at 299.72 213.36 180)
 		(effects
@@ -5796,7 +5796,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI6_CLK_P"
+	(global_label "CSI6_CLK_N"
 		(shape bidirectional)
 		(at 299.72 208.28 180)
 		(effects
@@ -5809,7 +5809,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI6_CLK_N"
+	(global_label "CSI6_CLK_P"
 		(shape bidirectional)
 		(at 299.72 218.44 180)
 		(effects
@@ -5822,7 +5822,7 @@
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 	)
-	(global_label "CSI6_CLK_N"
+	(global_label "CSI6_CLK_P"
 		(shape bidirectional)
 		(at 299.72 223.52 180)
 		(effects
