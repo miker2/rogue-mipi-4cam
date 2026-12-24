@@ -51,7 +51,7 @@ All coordinates verified to `≤ 0.006 mm` between Connect Tech's `JCB005_3D_MOD
 - **4× Hirose `FH12-22S-0.5SH(55)` 22-pin FPC sockets** (`~16.4 mm` wide each):
   - **Option A (recommended, ultra-clean routing)**: 2 along the **Top (North) edge** flanking `MH3` (`CAM0` left-of-center, `CAM1` right-of-center) + 1 along the **Left (West) edge** (`CAM2`) + 1 along the **Right (East) edge** (`CAM3`) — identical to Connect Tech's `JCB005` exit geometry, keeping all 4× `EK004418` cables clear of the 10G PHY heatsink!
   - **Option B**: 2 along Left edge + 2 along Right edge (if top USB-C cables interfere with top-exiting FPCs).
-- **`J6` (External Sync, JST SH 1×9)** & **`J7` (QWIIC, JST SH 1×4)**: Placed along an accessible top/side edge clear of the FPCs and mounting screws.
+- **`J6` (External Sync, Samtec `FTSH-105-01-L-DV-K` 2×5 `1.27 mm` Vertical SMD)** & **`J7` (QWIIC, JST SH 1×4)**: Placed along an accessible edge clear of the FPCs and mounting screws.
 
 ---
 
