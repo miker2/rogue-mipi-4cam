@@ -2,8 +2,8 @@
   "nets": [
     {
       "name": "CAM_SPI_SCK",
-      "length": "83.400",
-      "width": "0.105",
+      "length": "74.305",
+      "width": "0.115",
       "impedance": 50.0,
       "diff": false,
       "charts": {

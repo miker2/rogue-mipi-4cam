@@ -2,7 +2,7 @@
   "nets": [
     {
       "name": "CSI6_D0_P",
-      "length": "55.345",
+      "length": "45.521",
       "width": "0.150",
       "impedance": 50.0,
       "diff": true,
@@ -14,7 +14,7 @@
     },
     {
       "name": "CSI6_D0_N",
-      "length": "41.543",
+      "length": "42.671",
       "width": "0.150",
       "impedance": 50.0,
       "diff": true,

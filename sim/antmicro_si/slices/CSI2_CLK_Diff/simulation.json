@@ -52,6 +52,15 @@
     {
       "number": 7,
       "impedance": 50.0,
+      "layer": 0,
+      "excite": false,
+      "type": "lumped",
+      "width": 150.0,
+      "plane": 1
+    },
+    {
+      "number": 8,
+      "impedance": 50.0,
       "layer": 3,
       "excite": false,
       "type": "lumped",
@@ -59,18 +68,9 @@
       "plane": 2
     },
     {
-      "number": 8,
-      "impedance": 50.0,
-      "layer": 0,
-      "excite": false,
-      "type": "lumped",
-      "width": 105.0,
-      "plane": 1
-    },
-    {
       "number": 9,
       "impedance": 50.0,
-      "layer": 0,
+      "layer": 2,
       "excite": false,
       "type": "lumped",
       "width": 150.0,
@@ -79,11 +79,11 @@
     {
       "number": 10,
       "impedance": 50.0,
-      "layer": 0,
+      "layer": 3,
       "excite": false,
       "type": "lumped",
       "width": 150.0,
-      "plane": 1
+      "plane": 2
     },
     {
       "number": 11,
@@ -97,11 +97,11 @@
     {
       "number": 12,
       "impedance": 50.0,
-      "layer": 0,
+      "layer": 3,
       "excite": false,
       "type": "lumped",
       "width": 150.0,
-      "plane": 1
+      "plane": 2
     },
     {
       "number": 13,
@@ -115,11 +115,11 @@
     {
       "number": 14,
       "impedance": 50.0,
-      "layer": 2,
+      "layer": 3,
       "excite": false,
       "type": "lumped",
       "width": 150.0,
-      "plane": 1
+      "plane": 2
     },
     {
       "number": 15,
@@ -142,20 +142,20 @@
     {
       "number": 17,
       "impedance": 50.0,
-      "layer": 3,
+      "layer": 0,
       "excite": false,
       "type": "lumped",
       "width": 150.0,
-      "plane": 2
+      "plane": 1
     },
     {
       "number": 18,
       "impedance": 50.0,
-      "layer": 3,
+      "layer": 2,
       "excite": false,
       "type": "lumped",
       "width": 150.0,
-      "plane": 2
+      "plane": 1
     },
     {
       "number": 19,
@@ -169,7 +169,7 @@
     {
       "number": 20,
       "impedance": 50.0,
-      "layer": 2,
+      "layer": 0,
       "excite": false,
       "type": "lumped",
       "width": 150.0,
@@ -199,17 +199,17 @@
       "layer": 0,
       "excite": false,
       "type": "lumped",
-      "width": 105.0,
+      "width": 150.0,
       "plane": 1
     },
     {
       "number": 24,
       "impedance": 50.0,
-      "layer": 2,
+      "layer": 3,
       "excite": false,
       "type": "lumped",
-      "width": 150.0,
-      "plane": 1
+      "width": 115.0,
+      "plane": 2
     },
     {
       "number": 25,
@@ -217,33 +217,35 @@
       "layer": 2,
       "excite": false,
       "type": "lumped",
-      "width": 150.0,
+      "width": 115.0,
       "plane": 1
     },
     {
       "number": 26,
       "impedance": 50.0,
-      "layer": 2,
+      "layer": 3,
       "excite": false,
       "type": "lumped",
-      "width": 150.0,
-      "plane": 1
+      "width": 115.0,
+      "plane": 2
     },
     {
       "number": 27,
       "impedance": 50.0,
-      "layer": 0,
+      "layer": 3,
       "excite": false,
       "type": "lumped",
-      "width": 105.0,
-      "plane": 1
+      "width": 115.0,
+      "plane": 2
     },
     {
       "number": 28,
-      "impedance": 50,
+      "impedance": 50.0,
       "layer": 3,
       "excite": false,
-      "type": "vertical"
+      "type": "lumped",
+      "width": 115.0,
+      "plane": 2
     },
     {
       "number": 29,
@@ -367,7 +369,7 @@
     {
       "number": 46,
       "impedance": 50,
-      "layer": 0,
+      "layer": 3,
       "excite": false,
       "type": "vertical"
     },
@@ -380,7 +382,7 @@
     },
     {
       "number": 48,
-      "impedance": 50.0,
+      "impedance": 50,
       "layer": 0,
       "excite": false,
       "type": "vertical"
@@ -394,28 +396,28 @@
     },
     {
       "number": 50,
-      "impedance": 50,
+      "impedance": 50.0,
       "layer": 0,
       "excite": false,
       "type": "vertical"
     },
     {
       "number": 51,
-      "impedance": 50,
+      "impedance": 50.0,
       "layer": 0,
       "excite": false,
       "type": "vertical"
     },
     {
       "number": 52,
-      "impedance": 50,
+      "impedance": 50.0,
       "layer": 0,
       "excite": false,
       "type": "vertical"
     },
     {
       "number": 53,
-      "impedance": 50,
+      "impedance": 50.0,
       "layer": 0,
       "excite": false,
       "type": "vertical"
@@ -471,7 +473,7 @@
     },
     {
       "number": 61,
-      "impedance": 50.0,
+      "impedance": 50,
       "layer": 0,
       "excite": false,
       "type": "vertical"

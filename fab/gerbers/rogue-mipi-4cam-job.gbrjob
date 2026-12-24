@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "10.0.9-10.0.9~ubuntu26.04.1"
     },
-    "CreationDate": "2026-12-23T11:35:25-08:00"
+    "CreationDate": "2026-12-24T13:39:00-08:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -14,8 +14,8 @@
       "Revision": "rev?"
     },
     "Size": {
-      "X": 75.15,
-      "Y": 40.35
+      "X": 78.15,
+      "Y": 42.35
     },
     "LayerNumber": 4,
     "BoardThickness": 1.6,
@@ -25,21 +25,21 @@
   "DesignRules": [
     {
       "Layers": "Outer",
-      "PadToPad": 0.1,
-      "PadToTrack": 0.1,
-      "TrackToTrack": 0.1,
+      "PadToPad": 0.105,
+      "PadToTrack": 0.105,
+      "TrackToTrack": 0.105,
       "MinLineWidth": 0.1,
       "TrackToRegion": 0.14,
       "RegionToRegion": 0.14
     },
     {
       "Layers": "Inner",
-      "PadToPad": 0.1,
-      "PadToTrack": 0.1,
-      "TrackToTrack": 0.1,
-      "MinLineWidth": 0.105,
-      "TrackToRegion": 0.16,
-      "RegionToRegion": 0.16
+      "PadToPad": 0.105,
+      "PadToTrack": 0.105,
+      "TrackToTrack": 0.105,
+      "MinLineWidth": 0.115,
+      "TrackToRegion": 0.13,
+      "RegionToRegion": 0.13
     }
   ],
   "FilesAttributes": [

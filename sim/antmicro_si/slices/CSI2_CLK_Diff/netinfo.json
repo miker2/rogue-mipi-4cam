@@ -2,7 +2,7 @@
   "nets": [
     {
       "name": "CSI2_CLK_P",
-      "length": "31.751",
+      "length": "43.246",
       "width": "0.150",
       "impedance": 50.0,
       "diff": true,
@@ -14,7 +14,7 @@
     },
     {
       "name": "CSI2_CLK_N",
-      "length": "36.053",
+      "length": "47.103",
       "width": "0.150",
       "impedance": 50.0,
       "diff": true,
