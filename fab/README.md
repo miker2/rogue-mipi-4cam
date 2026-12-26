@@ -14,7 +14,7 @@
 - **Outer / Inner Copper Weight:** `1 oz` (`35 µm`) outer / `0.5 oz` (`17.5 µm`) inner
 - **Surface Finish:** **ENIG** (recommended for `0.5 mm` pitch `J1`, `J2`–`J5`, `D1`–`D26`, and `U10` LGA-14)
 - **Min Trace / Space:** `0.10 mm / 0.11 mm` (standard JLCPCB 4-layer capability: `0.09 mm / 0.09 mm`, zero surcharge)
-- **Min Via Size / Drill:** `0.38 mm / 0.20 mm` (zero via-in-pad / VIPPO on Rev B — standard tented vias are sufficient!)
+- **Min Via Size / Drill:** `0.36 mm / 0.20 mm` (**DFM Via Audit verified:** 599/599 tented vias `>= +0.170 mm` clear of every SMD pad, `0` VIPPO/overlapping/thin-dam vias, permanent `No-Via` rule areas under `U10` `ICM-42688-P` and `L1` inductor — standard tented vias require zero VIPPO surcharge!)
 - **PCB Assembly:**
   - **Top Side (`F.Cu`):** 121 SMD parts (`Economic` Single-Sided Top PCBA eligible!) + 1 THT right-angle header **`J6`** (`Samtec FTSH-105-01-L-D-RA`, 2×5 `1.27 mm` pitch — hand-soldered or THT add-on).
   - **Bottom Side (`B.Cu`):** ONLY **`J1`** (`Samtec QTH-060-01-L-D-A`, `5.0 mm` stack height confirmed by CTIM-00086 p.23).

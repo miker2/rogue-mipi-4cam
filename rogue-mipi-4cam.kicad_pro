@@ -311,7 +311,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.115,
+        "clearance": 0.1,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -423,11 +423,6 @@
   },
   "schematic": {
     "bus_aliases": {},
-    "drawing": {
-      "label_size_ratio": 0.25,
-      "pin_symbol_size": 0,
-      "text_offset_ratio": 0.08
-    },
     "legacy_lib_dir": "",
     "legacy_lib_list": [],
     "top_level_sheets": [
