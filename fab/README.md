@@ -10,7 +10,7 @@
   - **`rogue-mipi-4cam-jlcpcb-top-only-cpl.csv`** (**121 Top SMD placements**).
 - **No-IMU Variant — Two-Sided PCBA with `U10` + `J6` DNP:**
   - **`rogue-mipi-4cam-jlcpcb-no-imu-bom.csv`** & **`rogue-mipi-4cam-jlcpcb-no-imu-cpl.csv`** (**30 lines / 121 SMD parts**, 120 Top + Bottom `J1`; footprint `U10` also accepts drop-in Bosch `BMI323`/`BMI270` or TDK `ICM-42688-P`/`ICM-45686`).
-- **Verified JLCPCB CCW CPL Rotation Offsets (applied to all variants):** `U1`/`U11` (`-90°`), `U2`/`U3`/`U12`/`U13` (`+180°`), `U4`/`U5–U9` (`+270°`), `D19–D24` (`+180°`), `J8` (`+180°`), `U10` (`ICM-45686` `C22459454`)/`J1`/`J2–J5`/`J7`/`D1–D18`/`D25–D26`/`L1`/`FB1`/passives (`0°`).
+- **Verified JLCPCB CCW CPL Rotation Offsets (applied to all variants):** `U1`/`U11` (`-90°`), `U2`/`U3`/`U12`/`U13` (`+180°`), `U4`/`U5–U9` (`+270°`), `D19–D24` (`+180°`), `J1` (`+180°`, chamfers North matching Rogue `P1` & `B.SilkS`, alignment pegs South into NPTH holes), `J8` (`+180°`), `U10` (`ICM-45686` `C22459454`)/`J2–J5`/`J7`/`D1–D18`/`D25–D26`/`L1`/`FB1`/passives (`0°`).
 - **DIY / Hand-Populated Parts (Qty 1 per board, Digi-Key / Mouser):**
   - `J6` *(all variants)*: Samtec `FTSH-105-01-L-D-RA` (2×5 `1.27 mm` right-angle THT)
   - `J1` *(top-only variant only)*: Samtec `QTH-060-01-L-D-A` (120-pin `0.5 mm` bottom mezzanine, `5.0 mm` stack height)
