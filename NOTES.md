@@ -92,12 +92,12 @@ Verified directly from [docs/VC_MIPI_Camera_Module_Manual.html](docs/VC_MIPI_Cam
 
 ---
 
-## 6. Remaining Open Verification Items (Before Ordering PCBs/Parts)
+## 6. Verification Status & Bring-Up Checklist
 
-- [ ] **Calipers on Rogue Rev D M2.5 standoffs**: Confirm `5.0 mm` (`QTH-060-01-L-D-A`) vs `8.0 mm` (`QTH-060-02-L-D-A`) — identical PCB footprint.
-- [ ] **Multimeter check on `EK004418 V1.1` cable**: Beep out Pin 1 ↔ Pin 22 and contact side against `FH12-22S-0.5SH(55)` bottom-contact orientation.
-- [ ] **Fan voltage check**: Confirm cooling fan label (`12V` vs `5V`) before connecting via PicoBlade extension to Rogue `P11` (`12V FAN`).
-- [ ] **Connect Tech Rogue BSP software checks (bring-up)**:
-  - Verify `I2C3` (`i2c@3180000`) and `FSYNC1` (`P1` pin 85) GPIO mapping.
-  - Enable `CAM_SPI` (`P1` pins 111–114) pinmux in Jetson pinmux / device tree overlay for `ICM-42688-P` (`U10`) + external IMU (`J8`, CS on `CAM_INT3`, INT on `CAM_INT2`).
-  - Add 4-lane `#if VC_MIPI_LANES == 4` DTS overlay block (`serial_a/c/e/g`) in `vc_mipi_nvidia`.
+- [x] **Calipers on Rogue Rev D M2.5 standoffs**: Confirmed **`4.9–5.15 mm`** (`QTH-060-01-L-D-A`, 5 mm) and all 3 hole spacings within `< 1 mm`; confirmed `P1` North chamfers + `+3.3 V` on Pins `118/120` (NE).
+- [x] **Multimeter check on `EK004418 V1.1` cable + `VC MIPI IMX568` (`VK000636`)**: Confirmed same-side (Type A) straight-through cable and end-to-end `GND`/`+3.3 V` polarity (**22-for-22 match** with `FH12-22S-0.5SH(55)`).
+- [x] **Fan voltage check**: Confirmed `Delta KFB0612HA` (`12 V, 0.40 A`) — wire to Rogue `P11` (`12V FAN`) via Molex `51021-0400` / `0151340402` PicoBlade pigtail.
+- [ ] **Connect Tech Rogue BSP software checks (bring-up — see `software/`):**
+  - Run `software/pinmux/verify-rogue-p1-pins.sh` on Rogue `AGX202` to confirm live Tegra234 balls for `I2C3`, `FSYNC1` (`P1` pin 85), `CAM_SPI` (`P1` pins 111–114), and `CAM_INT1..3` (`P1` pins 117/106/103).
+  - Configure **TDK `ICM-45686`** (`U10`, DS-000577) + external SPI IMU (`J8`, CS on `CAM_INT3`, INT on `CAM_INT2`) with Pin 9 in `FSYNC` input mode.
+  - Deploy 4-lane `#if VC_MIPI_LANES == 4` DTS overlay (`serial_a/c/e/g`) for `VC MIPI IMX568` + `TCA9548A@70` (Ch 0–3 cameras, Ch 6 Qwiic).

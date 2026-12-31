@@ -14,16 +14,12 @@ The Connect Tech Rogue `AGX202` is **`92.00 mm × 107.00 mm`**. On its top side 
 - **Immediately south of `P1`** (toward the 10GbE RJ45 & 12V power edge) is the **tall black 10G PHY heatsink (`CTIA-01285`, ~22–25 mm tall)** — hard keepout! The adapter board **must extend NORTH of `P1`** (toward the USB-C edge), matching Connect Tech's `JCB005` form factor.
 - At **`75.00 mm` width** centered on `P1`, the board sits cleanly **between** the Rogue's left-edge (`MISC I/O`, `CAN`) and right-edge (`uSD`, `12V FAN`) connectors (~8.5 mm margin per side).
 
-### Board Outline — Selected **Shape 2: Chamfered Trapezoid** (`1.6 mm` 4-layer)
+### Board Outline — Rev B (Recommended, `main`) vs. Rev A (`revA`)
 Using **KiCad Top-View Coordinates** (`origin (0, 0)` at Top-Left reference corner near the Rogue's USB-C edge; `+X` = Right, `+Y` = Down toward the 10G PHY heatsink):
 
-- **Bounding envelope**: `X = [0.000, 75.000] mm`, `Y = [0.000, 40.200] mm` (trimmed from `29.8 cm²` rectangle down to `~24.2 cm²` so Rogue's `P11` `12V FAN`, `P13` `uSD`, USB3+OTG, and MISC/CAN connectors stay uncovered).
-- **Chamfered Trapezoid vertices** (with `1.5 mm` corner fillets):
-  - Top North edge: `(13.5, 0.0)` → `(61.5, 0.0)` (`48.0 mm` wide, hosting `MH3`, `J3`, `J4`, `U10` IMU, and `J8` External IMU)
-  - East chamfer: `(61.5, 0.0)` → `(61.5, 6.0)` → `(75.0, 31.0)` → `(75.0, 40.2)` (angled at `~28.4°` off vertical; or tuned to `30.0°` clean routing angle while staying clear of `P11` & `P13`)
-  - Bottom edge: `(75.0, 40.2)` → `(0.0, 40.2)` (parallel to 10G PHY heatsink, spanning `MH1` & `MH2` ears)
-  - West chamfer: `(0.0, 40.2)` → `(0.0, 31.0)` → `(13.5, 6.0)` → `(13.5, 0.0)`
-- **Bottom-side keepout rule**: Keep **`B.Cu` completely free of all components except `J1` (Samtec `QTH-060`)**. Place all 4× Hirose FPC sockets (`J2`–`J5`), `J6` (sync), `J7` (QWIIC), `J8` (Ext IMU), `J9` (DNP spare header), `U10` (`ICM-42688-P`), buck regulator, ICs, and passives on **`F.Cu` (top side)**.
+- **Rev B (`main`, Recommended):** **`64.2 × 42.2 mm`** main orthogonal rectangle (`X = [-3.0, 61.2]`, `Y = [-2.0, 40.2]`) + **45° structural chamfer** to the SE `MH2` ear (`78.0 × 42.2 mm` overall bbox, `X = [-3.0, 75.0]`), leaving `P11` `12V FAN`, `P13` `uSD`, low-profile USB-C ports, and heatsink 100% clear with 100% `0°/90°` orthogonal component placement.
+- **Rev A (`revA`):** **Shape 2 Chamfered Trapezoid** (`X = [0.000, 75.000]`, `Y = [0.000, 40.200]`, `48.0 mm` North edge tapering to `75.0 mm` M2.5 base).
+- **Bottom-side keepout rule (both revisions):** Keep **`B.Cu` completely free of all components except `J1` (Samtec `QTH-060-01-L-D-A`)**. Place all 4× Hirose FPC sockets (`J2`–`J5`), `J6` (sync), `J7` (QWIIC), `J8` (Ext IMU), `J9` (DNP spare header), `U10` (`ICM-45686`), buck regulator, ICs, and passives on **`F.Cu` (top side)**.
 
 ---
 
@@ -51,12 +47,13 @@ All coordinates verified to `≤ 0.006 mm` between Connect Tech's `JCB005_3D_MOD
 - **4× Hirose `FH12-22S-0.5SH(55)` 22-pin FPC sockets** (`~16.4 mm` wide each):
   - **Option A (recommended, ultra-clean routing)**: 2 along the **Top (North) edge** flanking `MH3` (`CAM0` left-of-center, `CAM1` right-of-center) + 1 along the **Left (West) edge** (`CAM2`) + 1 along the **Right (East) edge** (`CAM3`) — identical to Connect Tech's `JCB005` exit geometry, keeping all 4× `EK004418` cables clear of the 10G PHY heatsink!
   - **Option B**: 2 along Left edge + 2 along Right edge (if top USB-C cables interfere with top-exiting FPCs).
-- **`J6` (External Sync, JST SH 1×9)** & **`J7` (QWIIC, JST SH 1×4)**: Placed along an accessible top/side edge clear of the FPCs and mounting screws.
+- **`J6` (External Sync, Samtec 2×5 `1.27 mm`: `FTSH-105-01-L-D-RA` South-facing RA THT on Rev B / `FTSH-105-01-L-DV-K` Vert SMD on Rev A)** & **`J7` (QWIIC, JST SH 1×4 `SM04B-SRSS-TB`, East-facing on Rev B)**: Placed along accessible edges clear of the FPCs, heatsink, and mounting screws.
 
 ---
 
-## 4. Physical Measurements to Confirm on Your Bench Before Ordering `J1`
+## 4. Physical Bench Measurements (Verified on Rogue `AGX202` Rev D, 2026-12-31)
 
-Because Samtec **`QTH-060-01-L-D-A`** (5.00 mm mated height) and **`QTH-060-02-L-D-A`** (8.00 mm mated height) use the **exact same PCB footprint**, schematic & layout can proceed immediately, while you verify two quick measurements on your actual Rogue `AGX202` Rev D hardware:
-1. **Standoff height on your Rogue `AGX202`**: `CTIM-00086` p. 20 specifies `M2.5, 5 mm` standoffs (`QTH-060-01-L-D-A`), whereas Connect Tech's `JCB005` STEP model uses `QTH-060-02-C-D-A` (8 mm, likely for bottom-mounted connectors + spacer). Measure your actual standoffs with calipers (5.0 mm vs 8.0 mm) to pick `-01` vs `-02`.
-2. **Custom aluminum bracket clearance**: Confirm whether your machined aluminum bracket leaves the `75.0 × 40.2 mm` zone above `P1` clear (both X/Y and Z-height), and which edge(s) are easiest for exiting the `EK004418` FPC cables.
+- [x] **Standoff height & spacing:** Measured **`4.9–5.15 mm`** height (confirms **`QTH-060-01-L-D-A`**, 5.00 mm mated height) and all 3 mounting-hole spacings (`67.00 mm` / `46.47 mm` / `46.47 mm`) confirmed within `< 1 mm`.
+- [x] **`P1` (`QSH-060`) orientation:** Confirmed North-edge 45° chamfers and `+3.3 V` continuity on top-right Pins `118/120` (NE, microSD end) — matches `J1` PCB copper & JLCPCB `J1 = 180.0°` CPL rotation.
+- [x] **`EK004418 V1.1` FPC cables + `VC MIPI IMX568` (`VK000636`):** Confirmed same-side (Type A) straight-through cables and verified `GND` / `+3.3 V` polarity end-to-end (**22-for-22 match** with `J2`–`J5`).
+- [x] **Cooling fan (`Delta KFB0612HA`):** Confirmed **`12 V, 0.40 A`** PWM blower (mates to Rogue `P11` via Molex `51021-0400` / `0151340402` PicoBlade pigtail).

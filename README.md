@@ -9,12 +9,12 @@
 
 ## Hardware Revisions
 
-Both revisions share the **exact same 6-sheet schematic, netlist, and 10-pin `J6` sync pinout**, verified with **0 ERC / 0 DRC errors / 0 DRC warnings / 0 unconnected items** in KiCad 10 and an unbroken **`In1.Cu` solid GND reference plane** on JLCPCB's 4-layer `JLC04161H-3313` controlled-impedance stackup:
+Both revisions share the same 6-sheet hierarchical architecture, 10-pin `J6` sync pinout, and **TDK `ICM-45686`** IMU (`C22459454`), verified with **0 ERC / 0 DRC errors / 0 DRC warnings / 0 unconnected items** in KiCad 10, **strict via-DFM** (`0` VIPPO, `0` thin solder-mask dams, `0` vias under `U10`/`L1`), and an unbroken **`In1.Cu` solid GND reference plane** on JLCPCB's 4-layer `JLC04161H-3313` controlled-impedance stackup:
 
 | Revision | Branch / Tag | Board Outline | `J6` Sync Connector | Key Differences |
 |---|---|---|---|---|
-| **Rev B (Recommended)** | `main` / `v2.0-revB` | `64.2 × 42.2 mm` orthogonal rectangle + 45° structural chamfer to SE `MH2` ear (`78.0 mm` max width) | Samtec `FTSH-105-01-L-D-RA` (2×5 `1.27 mm` right-angle THT, South-facing) | 100% `0°/90°` orthogonal placement; `J8` moved North between `J3` & `MH3`; East-facing horizontal Qwiic `J7`; 21% fewer trace segments; full clearance around `P13` uSD, `P11` fan, low-profile USB-C ports, and heatsink. |
-| **Rev A** | `revA` / `v1.0-revA` | `75.0 × 40.2 mm` chamfered trapezoid | Samtec `FTSH-105-01-L-DV-K` (2×5 `1.27 mm` vertical SMD, shrouded) | Original compact trapezoid layout; updated to the same 2×5 `J6` pinout as Rev B. |
+| **Rev B (Recommended)** | `main` / `v2.0-revB` | `64.2 × 42.2 mm` orthogonal rectangle + 45° structural chamfer to SE `MH2` ear (`78.0 mm` max width) | Samtec `FTSH-105-01-L-D-RA` (2×5 `1.27 mm` right-angle THT, South-facing) | 100% `0°/90°` orthogonal placement; `J8` moved North between `J3` & `MH3`; East-facing horizontal Qwiic `J7`; adds zero-extra-BOM-line `U14`/`C28` (`CAM_SYNC_3V3→1V8` to `U10`), `R53` (`10 kΩ` `CAM_INT1` pull-down), & `R54`/`R55` (`FRSYNC2` `CLKIN` option); full clearance around `P13` uSD, `P11` fan, low-profile USB-C ports, and heatsink. |
+| **Rev A** | `revA` / `v1.0-revA` | `75.0 × 40.2 mm` chamfered trapezoid | Samtec `FTSH-105-01-L-DV-K` (2×5 `1.27 mm` vertical SMD, shrouded, `C5155080`) | Original compact trapezoid layout; updated with all 15 verified JLCPCB LCSC codes, `ICM-45686`, strict via-DFM, and clean `B.SilkS`. |
 
 ---
 

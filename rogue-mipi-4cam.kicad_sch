@@ -222,7 +222,7 @@
 		(embedded_fonts no)
 	)
 	)
-	(text "ROGUE AGX202 4x 4-LANE MIPI CSI-2 + DUAL-IMU VIO ADAPTER (rogue-mipi-4cam)\nTarget Carrier: Connect Tech Rogue AGX202 (P1: Samtec QSH-060-01-L-D)\nCameras: 4x VC MIPI IMX568 | IMUs: Onboard ICM-45686 + Ext 3.3V SPI (J8)\nBoard Outline: Shape 2 Chamfered Trapezoid (4-Layer 100-Ohm Controlled Impedance)"
+	(text "ROGUE AGX202 4x 4-LANE MIPI CSI-2 + DUAL-IMU VIO ADAPTER (rogue-mipi-4cam)\nTarget Carrier: Connect Tech Rogue AGX202 (P1: Samtec QSH-060-01-L-D)\nCameras: 4x VC MIPI IMX568 | IMUs: Onboard ICM-45686 + Ext 3.3V SPI (J8)\nBoard Outline: Rev B 64.2x42.2mm Orthogonal Rectangle + 45-deg SE Ear (78.0x42.2mm)"
 		(exclude_from_sim no)
 		(at 20 16 0)
 		(effects

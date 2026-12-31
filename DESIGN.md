@@ -11,7 +11,7 @@ Forked from [antmicro/jetson-agx-csi-adapter](https://github.com/antmicro/jetson
 - **Ports**: 4× 4-lane MIPI CSI-2 (22-pin 0.5 mm **bottom-contact** FPC, 3.3V). Marginal BOM cost over 2 ports is ~$3–$6/board.
 - **Carrier Interface (`J1`)**:
   - Rogue `P1` is Samtec **`QSH-060-01-L-D`** with **M2.5, 5 mm mounting standoffs** (`CTIM-00086`, p. 20).
-  - Mating connector on this board: **`QTH-060-01-L-D-A`** (5 mm stack height) — *changed from Antmicro's `-03` (11 mm DevKit stack height)*, pending mechanical clearance check against the custom aluminum bracket.
+  - Mating connector on this board: **`QTH-060-01-L-D-A`** (5 mm stack height) — *changed from Antmicro's `-03` (11 mm DevKit stack height)*, **bench-confirmed** (`4.9–5.15 mm` measured standoffs on Rogue `AGX202` Rev D).
   - Note: Rogue `P1` pins **55, 56, 57, 58** carry **`+12V` (up to 2A)** (differs from NVIDIA DevKit `J509`); pins **108, 110, 118, 120** all carry **`3.3V`** (`CTIM-00086`, pp. 21–22).
 - **Power Architecture (3.3V, ≥ 1.0 A budget)**:
   - Each `VC MIPI IMX568` draws up to **`180 mA @ 3.3V`** active (`45 mA` standby) with **`3.3V ± 5%` (`3.135V` min) required at the camera input** (`VC_MIPI_Camera_Module_Manual.html`, §1.2).
@@ -22,7 +22,8 @@ Forked from [antmicro/jetson-agx-csi-adapter](https://github.com/antmicro/jetson
   - Pinout: `1/9/10=GND`, `2=+3V3_AUX`, `3=EXT_CAM_SYNC`, `4=CAM_SYNC_3V3`, `5..8=TRG_CAM0..3_EXT`.
   - **`U2` (`SN74LV1T34DBVR`)** translates 1.8V `FSYNC1` (`J1` pin 85) → 3.3V cleanly without overvoltage hazard; **`U4` (`SN74LVC2G32DCTR`)** OR-combines `FSYNC1_3V3`, external 3.3V trigger (`J6` pin 3), and optional master-camera `CAM0_FLASH` onto `CAM_SYNC_3V3` feeding all 4 camera `TRG` pins (host pin 6) and `J8` external IMU `FSYNC`. All 4 `FLASH` pins (host pin 5) are exposed via test points (`TP6`–`TP9`).
 - **Dual-IMU VIO Subsystem (Sheet 5: `imu_aux.kicad_sch`)**:
-  - **Onboard Primary IMU (`U10`, TDK `ICM-45686`, BalancedGyro™)**: Placed at North-Center beside `MH3` (closest to the stereo camera pair, stiffest mounting, farthest from `U3` buck). Native 1.8V SPI on `CAM_SPI` (`J1` pins 111–114), `INT1` on `CAM_INT1` (`J1` pin 117 — push-pull active-high, relies on Tegra pinmux pull-down), hardware `FSYNC` tied to `FSYNC1` (`J1` pin 85 — **must stay in FSYNC input mode, never 32.768 kHz `CLKIN`**, since `FSYNC1` also triggers cameras), filtered `+1V8_IMU` via `FB1`.
+  - **Onboard Primary IMU (`U10`, TDK `ICM-45686`, BalancedGyro™)**: Placed at North-Center beside `MH3` (closest to the stereo camera pair, stiffest mounting, farthest from `U3` buck). Native 1.8V SPI on `CAM_SPI` (`J1` pins 111–114), `INT1` on `CAM_INT1` (`J1` pin 117 — push-pull active-high, with **`R53 = 10 kΩ`** pull-down to `GND` on Rev B matching `R47` on `J8`), filtered `+1V8_IMU` via `FB1`.
+    - **Unified Hardware Sync (`U14`, `R54`, `R55` on Rev B):** **`U14` (`SN74LV1T34DBVR`, powered at `+1V8` with `C28 = 100 nF`)** down-translates the combined `CAM_SYNC_3V3` OR-bus to `CAM_SYNC_1V8` and feeds `U10` Pin 9 (`IMU1_FSYNC`) through **`R54 = 0 Ω`** (populated), ensuring external triggers on `J6` (`EXT_CAM_SYNC`) and `CAM0_FLASH` tag `U10` identically to all 4 cameras and `J8`! Optional **`R55 = 0 Ω DNP`** from `FRSYNC2` (`P1` pin 98) enables future `32.768 kHz CLKIN` clocking (remove `R54`, populate `R55`) without triggering the cameras. *(Rev A ties `U10` Pin 9 directly to `FSYNC1`.)*
   - **External Stereo-Center IMU Header (`J8`, JST SH 1×8 Vertical `BM08B-SRSS-TB`)**: Supports a remote 3.3V SPI IMU mounted directly at the stereo midpoint. **`U11` (`SN74AVC4T245PWR`)** translates `SCK`/`MOSI` (1.8V→3.3V) and `MISO` (3.3V→1.8V) with **`2~OE` gated by `CAM_INT3` (`IMU2_CS#`)** so `J8` automatically tri-states `MISO` when deselected (zero bus contention with `U10`). **`U12` (`SN74LV1T34DBVR`)** buffers `IMU2_CS#`, **`U13` (`SN74LVC1T45DBVR`)** translates `IMU2_INT` (`R47` 10 kΩ pull-down → active-high push-pull), and `J8` pin 7 carries `CAM_SYNC_3V3` for synchronized stereo+IMU timestamping.
 - **Spare-Pin Expansion Header (`J9`, `2×12` 1.27 mm Vertical SMD, DNP)**:
   - Unpopulated by default (`DNP`), exposing all remaining unused `P1` 1.8V signals (`I2C2`, `I2C5`, `FRSYNC2–4`, `CAM0/1_RST#`, `CAM0/1_PWDN`, `CAM_MCLK2–4`, `CAM_INT4`, `+2.8V`, `+1.8V`, `+3.3V`, `GND`). SMD footprint avoids punching through-hole vias through the `In1.Cu` GND reference plane.
@@ -70,9 +71,9 @@ Matches Vision Components' official manual (§1.4.1 "Processor board (22 Pin) re
 | **21** | 2 | `CSI_DAT0_N` | Even CSI brick `D0_N` |
 | **22** | 1 | **`GND`** | |
 
-## Remaining Pre-Layout Checklist
-- [ ] Visually/multimeter-verify physical `EK004418 V1.1` cable pin 1 ↔ pin 22 continuity and contact side against a bottom-contact 22-pin FPC socket datasheet (e.g., Molex `54548-2271` / TE / Amphenol) before PCB layout.
-- [ ] Extract Rogue `AGX202` `P1` position and M2.5 5 mm standoff coordinates from `AGX202_3DMODELS.zip` and measure clearance against your custom aluminum bracket to finalize board outline, mounting holes, and `QTH-060-01` vs `-02`/`-03` stack height.
-- [ ] Decide on local `12V → 3.3V` buck (from `P1` pins 55–58) vs. Rogue `3.3V` rail (pins 108/110/118/120), plus per-port load switches.
-- [ ] Migrate KiCad symbols/footprints off missing Antmicro external libraries to KiCad 9 standard / local project libraries so ERC & DRC run with 0 warnings/errors.
-- [ ] Confirm `vc_mipi_nvidia` 4-lane DTS overlay (`#if VC_MIPI_LANES == 4`, `PIX_CLK_HZ`, `serial_a`/`c`/`e`/`g`) on Connect Tech's Rogue BSP.
+## Verification Checklist
+- [x] Visually/multimeter-verified physical `EK004418 V1.1` cable (`Type A` straight-through, same-side contacts) and end-to-end `GND`/`+3.3 V` polarity against `VC MIPI IMX568` (`VK000636`) — **22-for-22 match** with Hirose `FH12-22S-0.5SH(55)`.
+- [x] Extracted Rogue `AGX202` `P1` position & M2.5 standoff coordinates from `AGX202_3DMODELS.zip` and bench-confirmed `4.9–5.15 mm` standoffs (`QTH-060-01-L-D-A`, 5.0 mm) + `P1` Pin-1 orientation (`+3.3 V` NE on pins `118/120`, North 45° chamfers).
+- [x] Selected local `TPS563201` `12V → 3.318V` buck (from `P1` pins 55–58, with `R5`/`R6` 0805 fallback to Rogue `3.3V`) + 5× `AP2171WG-7` current-limited load switches.
+- [x] Migrated all KiCad symbols/footprints to KiCad 10 standard + local project libraries with **0 ERC / 0 DRC errors / 0 DRC warnings / 0 unconnected** and live JLCPCB 3D placement verification.
+- [ ] Confirm `vc_mipi_nvidia` 4-lane DTS overlay (`#if VC_MIPI_LANES == 4`, `PIX_CLK_HZ`, `serial_a`/`c`/`e`/`g`) and `ICM-45686` driver bring-up on Connect Tech's Rogue BSP (tracked in `software/`).
