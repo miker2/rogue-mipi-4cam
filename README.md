@@ -1,6 +1,6 @@
 # `rogue-mipi-4cam` — 4-Camera MIPI CSI-2 + Dual-IMU Adapter for Connect Tech Rogue AGX202
 
-4-layer KiCad 10 PCB adapter board connecting the **Connect Tech Rogue AGX202** carrier (NVIDIA Jetson AGX Orin `P1` 120-pin Samtec `QSH-060`) to **4× 4-lane MIPI CSI-2 cameras** (`22-pin 0.5 mm` Hirose `FH12-22S-0.5SH(55)` FPCs, e.g., Vision Components `VC MIPI IMX568` with `EK004418 V1.1` shielded cables, plus event/ToF/thermal CSI-2 modules), an onboard **`ICM-42688-P` 6-axis IMU**, an external SPI IMU port (`J8`), hardware frame sync (`J6`), and Qwiic I2C (`J7`).
+4-layer KiCad 10 PCB adapter board connecting the **Connect Tech Rogue AGX202** carrier (NVIDIA Jetson AGX Orin `P1` 120-pin Samtec `QSH-060`) to **4× 4-lane MIPI CSI-2 cameras** (`22-pin 0.5 mm` Hirose `FH12-22S-0.5SH(55)` FPCs, e.g., Vision Components `VC MIPI IMX568` with `EK004418 V1.1` shielded cables, plus event/ToF/thermal CSI-2 modules), an onboard **`ICM-45686` 6-axis IMU**, an external SPI IMU port (`J8`), hardware frame sync (`J6`), and Qwiic I2C (`J7`).
 
 > **Google Drive Project Folder (Reports, BOM CSV/XLSX, Schematics, SI Analysis & Renders):**
 > [rogue-mipi-4cam on Google Drive](https://drive.google.com/drive/folders/1Du-SfwPMhLBqXNftphR3cMeqwflW5jQc)
@@ -24,7 +24,7 @@ Both revisions share the **exact same 6-sheet schematic, netlist, and 10-pin `J6
 - **4× 4-Lane MIPI CSI-2 (`J2`–`J5`)**: Standard 22-pin `0.5 mm` FPC sockets (`FH12-22S-0.5SH(55)`) with 100 Ω differential routing over solid `In1.Cu` GND and TI `TPD4E05U06DQAR` low-capacitance (`0.42 pF`) flow-through ESD arrays.
 - **Power Distribution**: Onboard `TPS563201` 12V→3.3V buck regulator + 5× `AP2171WG-7` current-limited load switches (4× per-camera + 1× Aux).
 - **I2C & Hardware Frame Sync (`J6`, `J7`)**: `TCA9548APWR` 8-channel I2C mux, contention-free `SN74LV1T34` + `SN74LVC2G32` 1.8V→3.3V frame sync fanout on `J6` (2×5 `1.27 mm`), and Qwiic I2C on `J7` (`SM04B-SRSS-TB`).
-- **Dual-IMU VIO (`U10`, `J8`)**: Onboard TDK `ICM-42688-P` plus vertical 8-pin JST SH (`BM08B-SRSS-TB`) external SPI + `FSYNC` header (`J8`) for a stereo-center IMU daughterboard, with unused `P1` pins broken out to a DNP `2×10` header (`J9`).
+- **Dual-IMU VIO (`U10`, `J8`)**: Onboard TDK `ICM-45686` (BalancedGyro™) plus vertical 8-pin JST SH (`BM08B-SRSS-TB`) external SPI + `FSYNC` header (`J8`) for a stereo-center IMU daughterboard, with unused `P1` pins broken out to a DNP `2×12` header (`J9`).
 
 ---
 
