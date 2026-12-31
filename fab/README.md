@@ -2,19 +2,18 @@
 
 ## 1. Files Included
 - **`rogue-mipi-4cam-gerbers.zip`** — Complete 4-layer Gerbers (`F.Cu`, `In1.Cu`, `In2.Cu`, `B.Cu`, Solder Mask, Silkscreen, Paste, `Edge.Cuts`) + Excellon PTH/NPTH drill files.
-- **Default Upload Package — Two-Sided PCBA with `U10` + `J6` DNP/DIY *(Recommended Balance)*:**
-  - **`rogue-mipi-4cam-jlcpcb-bom.csv`** (**30 lines / 121 SMD parts**: 120 Top + Bottom `J1` `C116054`, 100% matched & in stock on JLCPCB, zero Code 605 warnings; `U10` `ICM-42688-P` and THT `J6` `FTSH-105-01-L-D-RA` omitted for DIY to save `~$46` vs JLC's TDK `U10` price while letting JLC reflow `0.5 mm` 120-pin bottom `J1`).
-  - **`rogue-mipi-4cam-jlcpcb-cpl.csv`** (**121 SMD placements**, 100% live-verified in JLCPCB's 3D viewer).
-- **Budget Top-Only Variant — Single-Sided Top PCBA with `J1` + `U10` + `J6` DNP/DIY *(Lowest Cost)*:**
-  - **`rogue-mipi-4cam-jlcpcb-top-only-bom.csv`** (**29 lines / 120 Top SMD parts**; eliminates double-sided setup + JLC `J1`/`U10` cost; reflow `J1` + `U10` locally and iron-solder `J6`).
-  - **`rogue-mipi-4cam-jlcpcb-top-only-cpl.csv`** (**120 Top SMD placements**).
-- **Full SMD Variant — Two-Sided PCBA with Only THT `J6` DIY:**
-  - **`rogue-mipi-4cam-jlcpcb-full-bom.csv`** & **`rogue-mipi-4cam-jlcpcb-full-cpl.csv`** (**31 lines / 122 SMD parts**, all SMD including `U10` + `J1` populated by JLCPCB).
-- **Verified JLCPCB CCW CPL Rotation Offsets (applied to all variants):** `U1`/`U11` (`-90°`), `U2`/`U3`/`U12`/`U13` (`+180°`), `U4`/`U5–U9` (`+270°`), `D19–D24` (`+180°`), `J8` (`+180°`), `U10`/`J1`/`J2–J5`/`J7`/`D1–D18`/`D25–D26`/`L1`/`FB1`/passives (`0°`).
+- **Default Upload Package — Full Two-Sided PCBA with TDK `ICM-45686` (`C22459454`, `$8.13`) + Bottom `J1` Included *(Recommended — Only THT `J6` DIY!)*:**
+  - **`rogue-mipi-4cam-jlcpcb-bom.csv`** (**31 lines / 122 SMD parts**: 121 Top incl. `U10 = ICM-45686` + Bottom `J1` `C116054`, 100% matched & in stock on JLCPCB, zero Code 605 warnings; THT `J6` `FTSH-105-01-L-D-RA` excluded for 60 s manual iron-soldering).
+  - **`rogue-mipi-4cam-jlcpcb-cpl.csv`** (**122 SMD placements**, 100% live-verified in JLCPCB's 3D viewer).
+- **Budget Top-Only Variant — Single-Sided Top PCBA with `ICM-45686` on Top (`J1` + `J6` DIY):**
+  - **`rogue-mipi-4cam-jlcpcb-top-only-bom.csv`** (**30 lines / 121 Top SMD parts**; JLCPCB populates `ICM-45686` LGA-14 + all top SMD; reflow bottom `J1` locally and iron-solder `J6`).
+  - **`rogue-mipi-4cam-jlcpcb-top-only-cpl.csv`** (**121 Top SMD placements**).
+- **No-IMU Variant — Two-Sided PCBA with `U10` + `J6` DNP:**
+  - **`rogue-mipi-4cam-jlcpcb-no-imu-bom.csv`** & **`rogue-mipi-4cam-jlcpcb-no-imu-cpl.csv`** (**30 lines / 121 SMD parts**, 120 Top + Bottom `J1`; footprint `U10` also accepts drop-in Bosch `BMI323`/`BMI270` or TDK `ICM-42688-P`/`ICM-45686`).
+- **Verified JLCPCB CCW CPL Rotation Offsets (applied to all variants):** `U1`/`U11` (`-90°`), `U2`/`U3`/`U12`/`U13` (`+180°`), `U4`/`U5–U9` (`+270°`), `D19–D24` (`+180°`), `J8` (`+180°`), `U10` (`ICM-45686` `C22459454`)/`J1`/`J2–J5`/`J7`/`D1–D18`/`D25–D26`/`L1`/`FB1`/passives (`0°`).
 - **DIY / Hand-Populated Parts (Qty 1 per board, Digi-Key / Mouser):**
   - `J6` *(all variants)*: Samtec `FTSH-105-01-L-D-RA` (2×5 `1.27 mm` right-angle THT)
-  - `U10` *(default & top-only)*: TDK InvenSense `ICM-42688-P` (LGA-14 `2.5×3.0 mm`)
-  - `J1` *(top-only only)*: Samtec `QTH-060-01-L-D-A` (120-pin `0.5 mm` bottom mezzanine, `5.0 mm` stack height)
+  - `J1` *(top-only variant only)*: Samtec `QTH-060-01-L-D-A` (120-pin `0.5 mm` bottom mezzanine, `5.0 mm` stack height)
 
 ## 2. Exact JLCPCB PCB Order Settings (Required for 100 Ω MIPI CSI-2)
 - **Revision:** **Rev B** (`64.2 × 42.2 mm` main orthogonal rectangle + 45° structural chamfer to SE `MH2` ear, `78.0 × 42.2 mm` overall bounding box; Rev A trapezoid preserved on GitHub tag `v1.0-revA` / branch `revA`).
