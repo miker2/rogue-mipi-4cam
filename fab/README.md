@@ -3,7 +3,8 @@
 ## 1. Files Included
 - **`rogue-mipi-4cam-gerbers.zip`** — Complete 4-layer Gerbers (`F.Cu`, `In1.Cu`, `In2.Cu`, `B.Cu`, Solder Mask, Silkscreen, Paste, `Edge.Cuts`) + Excellon PTH/NPTH drill files.
 - **`rogue-mipi-4cam-jlcpcb-bom.csv`** — Live-verified JLCPCB SMD PCBA BOM (**31 lines / 122 SMD parts**, 100% matched & in stock on JLCPCB, all hyphenated designator ranges expanded for zero Code 605 warnings; THT `J6` `FTSH-105-01-L-D-RA` excluded for 60 s manual iron-soldering; DNP parts `J9`, `R2`, `R19`, `R20`, `R34` excluded).
-- **`rogue-mipi-4cam-jlcpcb-cpl.csv`** — JLCPCB Pick-and-Place Centroid file (**122 SMD placements**: 121 Top SMD + Bottom `J1` `C116054`, with verified JLCPCB rotation offsets for `U1`/`U11` and `SOT-23` ICs).
+- **`rogue-mipi-4cam-jlcpcb-cpl.csv`** — JLCPCB Pick-and-Place Centroid file (**122 SMD placements**: 121 Top SMD + Bottom `J1` `C116054`), **100% visually verified in JLCPCB's live 2D/3D Component Placement viewer** (zero Code 605 warnings, zero shortfalls, all Pin-1 dots & leads dead-on):
+  - Verified JLCPCB CCW rotation offsets applied: `U1`/`U11` (`-90°`), `U2`/`U3`/`U12`/`U13` (`+180°`), `U4`/`U5–U9` (`+270°`), `D19–D24` (`+180°`), `J8` (`+180°`), `U10`/`J1`/`J2–J5`/`J7`/`D1–D18`/`D25–D26`/`L1`/`FB1`/passives (`0°`).
 
 ## 2. Exact JLCPCB PCB Order Settings (Required for 100 Ω MIPI CSI-2)
 - **Revision:** **Rev B** (`64.2 × 42.2 mm` main orthogonal rectangle + 45° structural chamfer to SE `MH2` ear, `78.0 × 42.2 mm` overall bounding box; Rev A trapezoid preserved on GitHub tag `v1.0-revA` / branch `revA`).

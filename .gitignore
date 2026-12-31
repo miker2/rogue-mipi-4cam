@@ -24,9 +24,11 @@ fp-info-cache
 *.dsn
 *.ses
 
-# Exported BOM files
+# Exported BOM files (keep curated fab/ and docs/ release CSVs tracked)
 *.xml
 *.csv
+!fab/*.csv
+!docs/*.csv
 
 # Ignore large vendor CAD archives and 3D models
 mech/*.zip
