@@ -3259,7 +3259,7 @@
 			(at 96.52 96.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C130026"
+		(property "LCSC" "C5155080"
 			(at 96.52 96.52 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3358,15 +3358,15 @@
 			(at 121.92 60.96 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf" "Murata Electronics"
+		(property "manf" "Samsung Electro-Mechanics"
 			(at 121.92 60.96 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf#" "GRM155R71E104KE14D"
+		(property "manf#" "CL05B104KB54PNC"
 			(at 121.92 60.96 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C307331"
 			(at 121.92 60.96 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5014,7 +5014,7 @@
 			(at 259.08 53.34 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C100023"
+		(property "LCSC" "C100024"
 			(at 259.08 53.34 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5130,15 +5130,15 @@
 			(at 243.84 38.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf" "Murata Electronics"
+		(property "manf" "Samsung Electro-Mechanics"
 			(at 243.84 38.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf#" "GRM155R71E104KE14D"
+		(property "manf#" "CL05B104KB54PNC"
 			(at 243.84 38.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C307331"
 			(at 243.84 38.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5361,7 +5361,7 @@
 			(at 304.8 55.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C265698"
+		(property "LCSC" "C2862085"
 			(at 304.8 55.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5411,7 +5411,7 @@
 			(at 355.6 66.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C265698"
+		(property "LCSC" "C2862085"
 			(at 355.6 66.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5461,7 +5461,7 @@
 			(at 365.76 106.68 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C265698"
+		(property "LCSC" "C2862085"
 			(at 365.76 106.68 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5574,15 +5574,15 @@
 			(at 386.08 106.68 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf" "Murata Electronics"
+		(property "manf" "Samsung Electro-Mechanics"
 			(at 386.08 106.68 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf#" "GRM155R71E104KE14D"
+		(property "manf#" "CL05B104KB54PNC"
 			(at 386.08 106.68 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C307331"
 			(at 386.08 106.68 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6591,6 +6591,10 @@
 			(at 261.62 182.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
+		(property "LCSC" "C5155080"
+			(at 261.62 182.88 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(pin "1" (uuid "c6c4bf90-5dec-5a0a-bb6f-cc112a2d840b"))
 		(pin "2" (uuid "1b14bcb9-7a69-5783-b392-95fc036fd344"))
 		(pin "3" (uuid "58a8d045-38b4-54a3-9bdc-fb641bfaec3f"))
@@ -6847,7 +6851,7 @@
 			(at 274.32 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C160404"
+		(property "LCSC" "C5155080"
 			(at 274.32 226.06 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -7014,7 +7018,7 @@
 			(at 347.98 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C134793"
+		(property "LCSC" "C5155080"
 			(at 347.98 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -7215,7 +7219,7 @@
 			(at 347.98 220.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C134793"
+		(property "LCSC" "C5155080"
 			(at 347.98 220.98 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)

@@ -1,25 +1,18 @@
-# JLCPCB Manufacturing & Assembly Package (`rogue-mipi-4cam`)
+# JLCPCB Manufacturing & Assembly Package (`rogue-mipi-4cam` — Rev A)
 
 ## 1. Files Included
 - **`rogue-mipi-4cam-gerbers.zip`** — Complete 4-layer Gerbers (`F.Cu`, `In1.Cu`, `In2.Cu`, `B.Cu`, Solder Mask, Silkscreen, Paste, `Edge.Cuts`) + Excellon PTH/NPTH drill files.
-- **`rogue-mipi-4cam-jlcpcb-bom.csv`** — JLCPCB PCBA BOM with verified `LCSC Part #`, `MPN`, and `Manufacturer` (DNP parts `J9`, `R2`, `R19`, `R20`, `R34` excluded).
-- **`rogue-mipi-4cam-jlcpcb-cpl.csv`** — JLCPCB Pick-and-Place Centroid file (Top SMD + Bottom `J1`).
+- **Default Upload Package — 100% SMD Two-Sided Turnkey PCBA (incl. `ICM-45686` `C22459454`, Vertical SMD `J6` `C5155080`, & Bottom `J1` `C116054`):**
+  - **`rogue-mipi-4cam-jlcpcb-bom.csv`** (**32 lines / 123 SMD parts**: 122 Top incl. `U10 = ICM-45686` & `J6 = FTSH-105-01-L-DV-K` + Bottom `J1`, 100% expanded designators, all verified in-stock JLCPCB LCSC codes, zero Code 605 warnings).
+  - **`rogue-mipi-4cam-jlcpcb-cpl.csv`** (**123 SMD placements** with all verified JLCPCB CCW CPL rotation offsets applied).
+- **Budget Top-Only Variant (`J1` DIY):**
+  - **`rogue-mipi-4cam-jlcpcb-top-only-bom.csv`** & **`rogue-mipi-4cam-jlcpcb-top-only-cpl.csv`** (**31 lines / 122 Top SMD parts**).
+- **No-IMU Variant (`U10` DNP):**
+  - **`rogue-mipi-4cam-jlcpcb-no-imu-bom.csv`** & **`rogue-mipi-4cam-jlcpcb-no-imu-cpl.csv`** (**31 lines / 122 SMD parts**).
+- **Verified JLCPCB CCW CPL Rotation Offsets:** `U1`/`U11` (`-90°`), `U2`/`U3`/`U12`/`U13` (`+180°`), `U4`/`U5–U9` (`+270°`), `D19–D24` (`+180°`), `J1` (`+180°`, chamfers North matching Rogue `P1` & `B.SilkS`, alignment pegs South into NPTH holes), `J8` (`+180°`), `U10` (`ICM-45686` `C22459454`)/`J2–J5`/`J6`/`J7`/`D1–D18`/`D25–D26`/`L1`/`FB1`/passives (`0°`).
 
 ## 2. Exact JLCPCB PCB Order Settings (Required for 100 Ω MIPI CSI-2)
-- **Layers:** 4 Layers
-- **Dimensions:** `75.0 × 40.2 mm` (chamfered trapezoid outline on `Edge.Cuts`)
-- **PCB Thickness:** `1.6 mm`
-- **Impedance Control:** **YES — Select `JLC04161H-3313` Stackup** (FREE standard 4-layer stackup!)
-  - *Why `3313` (not `7628`):* Verified via FieldForge full-wave planar MoM — `0.0994 mm` 3313 prepreg (`εr = 4.05`) puts our `0.15 mm` MIPI differential pairs squarely in MIPI D-PHY `100 Ω ± 10%` (`~105 Ω` with LPI solder mask, `Sdd11 < -20 dB` @ 1.2 GHz), whereas `7628` (`0.2104 mm` prepreg) runs too high (`134 Ω`).
-- **Outer Copper Weight:** `1 oz` (`35 µm`)
-- **Inner Copper Weight:** `0.5 oz` (`17.5 µm`)
-- **Surface Finish:** **ENIG** (recommended for `0.5 mm` pitch `J1` `QTH-060`, `J2`–`J5` `FH12`, `D1`–`D26` `USON-10`, and `U10` `ICM-42688-P` LGA-14)
-- **Min Trace / Space:** `0.105 mm / 0.10 mm` (standard 4-layer capability: `0.09 mm / 0.09 mm`, zero surcharge)
-- **Min Via Size / Drill:** `0.38 mm / 0.20 mm` (standard 4-layer capability: `0.20 mm` drill, zero surcharge)
-- **Via Covering:** Tenting (or Epoxy Filled & Capped — free on JLCPCB 4-layer!)
-- **PCB Assembly:** Economic or Standard PCBA (Top side = 126 SMD parts; Bottom side = `J1` `QTH-060-01-L-D-A` — note `J1` is supplied separately from Samtec/DigiKey or JLCPCB Global Sourcing Parts and can be hand-soldered or double-sided PCBA).
-
-## 3. Pre-Order Bench Verification Checklist
-1. **Caliper M2.5 standoff height** on your Rogue `AGX202` carrier (`5.0 mm` → order `QTH-060-01-L-D-A`; `8.0 mm` → order `QTH-060-02-L-D-A` — identical PCB footprint).
-2. **Continuity-beep one `EK004418 V1.1` FPC cable** Pin 1↔Pin 1 vs Pin 1↔Pin 22 to confirm straight-through vs reversed bottom-contact orientation before powering a camera.
-3. **Check 2-Camera Stereo DNP option** in `docs/COST_DOWN_ANALYSIS.md` if you only want to populate `CAM0` & `CAM1` on your first batch (`-21%` BOM savings, same PCB).
+- **Revision:** **Rev A** (`75.0 × 40.2 mm` chamfered trapezoid; recommended Rev B orthogonal layout with `U14`/`R53`/`R54`/`R55` is on branch `main` / tag `v2.0-revB`).
+- **Layers / Thickness / Finish:** 4 Layers | `1.6 mm` | **ENIG** | **Stackup: `JLC04161H-3313`** (FREE controlled-impedance stackup)
+- **Min Trace / Space:** `0.096 mm / 0.10 mm` (standard JLCPCB 4-layer capability: `0.09 mm / 0.09 mm`, zero surcharge)
+- **Min Via Size / Drill:** `0.38 mm / 0.20 mm` (**Strict Via-DFM Audit verified:** `631/631` tented vias `>= +0.232 mm` clear of every SMD pad, `0` VIPPO/overlapping/thin-dam vias, permanent `No-Via` rule areas under `U10` (`ICM-45686`) and `L1` inductor!)

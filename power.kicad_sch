@@ -1977,15 +1977,15 @@
 			(at 76.2 73.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf" "Murata Electronics"
+		(property "manf" "Samsung Electro-Mechanics"
 			(at 76.2 73.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf#" "GRM155R71E104KE14D"
+		(property "manf#" "CL05B104KB54PNC"
 			(at 76.2 73.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C307331"
 			(at 76.2 73.66 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2257,7 +2257,7 @@
 			(at 154.94 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C351335"
+		(property "LCSC" "C305171"
 			(at 154.94 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2298,15 +2298,15 @@
 			(at 142.24 66.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf" "Murata Electronics"
+		(property "manf" "Samsung Electro-Mechanics"
 			(at 142.24 66.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf#" "GRM155R71E104KE14D"
+		(property "manf#" "CL05B104KB54PNC"
 			(at 142.24 66.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C307331"
 			(at 142.24 66.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2525,15 +2525,15 @@
 			(at 205.74 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf" "Murata Electronics"
+		(property "manf" "Samsung Electro-Mechanics"
 			(at 205.74 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf#" "GRM155R71E104KE14D"
+		(property "manf#" "CL05B104KB54PNC"
 			(at 205.74 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C307331"
 			(at 205.74 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2618,7 +2618,7 @@
 			(at 157.48 86.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C25777"
+		(property "LCSC" "C130276"
 			(at 157.48 86.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3038,7 +3038,7 @@
 			(at 304.8 58.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C72043"
+		(property "LCSC" "C125093"
 			(at 304.8 58.42 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3534,7 +3534,7 @@
 			(at 73.66 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C176524"
+		(property "LCSC" "C110466"
 			(at 73.66 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4011,7 +4011,7 @@
 			(at 114.3 193.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C72043"
+		(property "LCSC" "C125093"
 			(at 114.3 193.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4118,7 +4118,7 @@
 			(at 198.12 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C176524"
+		(property "LCSC" "C110466"
 			(at 198.12 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4595,7 +4595,7 @@
 			(at 238.76 193.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C72043"
+		(property "LCSC" "C125093"
 			(at 238.76 193.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4702,7 +4702,7 @@
 			(at 322.58 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C176524"
+		(property "LCSC" "C110466"
 			(at 322.58 172.72 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5179,7 +5179,7 @@
 			(at 363.22 193.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C72043"
+		(property "LCSC" "C125093"
 			(at 363.22 193.04 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5286,7 +5286,7 @@
 			(at 73.66 238.76 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C176524"
+		(property "LCSC" "C110466"
 			(at 73.66 238.76 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5763,7 +5763,7 @@
 			(at 114.3 259.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C72043"
+		(property "LCSC" "C125093"
 			(at 114.3 259.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5870,7 +5870,7 @@
 			(at 198.12 238.76 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C176524"
+		(property "LCSC" "C110466"
 			(at 198.12 238.76 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6347,7 +6347,7 @@
 			(at 238.76 259.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C72043"
+		(property "LCSC" "C125093"
 			(at 238.76 259.08 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
