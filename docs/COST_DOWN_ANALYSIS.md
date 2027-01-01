@@ -1,6 +1,6 @@
 # Cost-Down & Sourcing Analysis (`rogue-mipi-4cam`)
 
-Live BOM pricing was initially extracted via **KiCost v1.1.21** (`docs/rogue-mipi-4cam-kicost.xlsx`) directly from the Digi-Key and Mouser APIs on **2026-12-23** (`35/35` BOM lines matched on Digi-Key, `34/35` on Mouser), and **live-verified on JLCPCB Turnkey PCBA on 2026-12-31** for Rev B (`31` JLCPCB SMD lines / `126` SMD parts after swapping `U10` to in-stock **TDK `ICM-45686` `C22459454`** at `$8.13`, switching `J6` to Samtec `2×5` `FTSH-105-01-L-D-RA`, and adding `U14`/`C28`/`R53`/`R54` with **\$0 extra extended-feeder fees** because all 4 reuse existing BOM lines!).
+Live BOM pricing was initially extracted via **KiCost v1.1.21** (`docs/rogue-mipi-4cam-kicost.xlsx`) directly from the Digi-Key and Mouser APIs on **2026-12-23** (`35/35` BOM lines matched on Digi-Key, `34/35` on Mouser), and **live-verified on JLCPCB Turnkey PCBA on 2026-12-31** for Rev B (`31` JLCPCB SMD lines / `127` SMD parts after swapping `U10` to in-stock **TDK `ICM-45686` `C22459454`** at `$8.13`, switching `J6` to Samtec `2×5` `FTSH-105-01-L-D-RA`, and adding `U14`/`C28`/`R53`/`R54`/`R56` with **\$0 extra extended-feeder fees** because all 5 reuse existing BOM lines!).
 
 > **Live JLCPCB Turnkey Prototype Quote (2026-12-31, Rev B, Qty 5 bare ENIG `JLC04161H-3313` / Qty 2 Both-Sides Standard PCBA incl. `ICM-45686` + bottom `J1`):** **`$221.62`** total (**`$201.62`** after JLCPCB's `$20` PCBA coupon; only THT `J6` hand-soldered). Selecting **Top-Only Economic PCBA** (DIY `J1` + `J6`) saves an additional `~$35–$50` in double-sided setup/stencil charges.
 
@@ -35,8 +35,8 @@ Just **4 line items account for ~70% of the entire component BOM**:
 | 7 | `U5`–`U9` | Diodes `AP2171WG-7` | 5 | $0.204 | **$1.02** | 3.5% |
 | 8 | `J6`–`J8` | Samtec `FTSH-105` + JST `BM08B` / `SM04B` | 3 | $0.37–$1.80 | **~$2.60** | ~8.5% |
 | 9 | `U2, U4, U12, U13, U14` | TI 1.8V↔3.3V Logic/Buffers | 5 | $0.26–$0.53 | **$1.75** | ~5.8% |
-| 10 | All Passives + `U3` + `L1` + `FB1` + LEDs | 93 components *(Rev B)* | 93 | — | **$2.15** | ~7.0% |
-| **Total** | **127 populated parts *(126 SMD + 1 THT `J6`)*** | **32 unique MPNs** | **127** | — | **~$30.30** | **100.0%** |
+| 10 | All Passives + `U3` + `L1` + `FB1` + LEDs | 94 components *(Rev B)* | 94 | — | **$2.16** | ~7.0% |
+| **Total** | **128 populated parts *(127 SMD + 1 THT `J6`)*** | **32 unique MPNs** | **128** | — | **~$30.31** | **100.0%** |
 
 ---
 

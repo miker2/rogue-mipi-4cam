@@ -13,7 +13,7 @@ Both revisions share the same 6-sheet hierarchical architecture, 10-pin `J6` syn
 
 | Revision | Branch / Tag | Board Outline | `J6` Sync Connector | Key Differences |
 |---|---|---|---|---|
-| **Rev B (Recommended)** | `main` / `v2.0-revB` | `64.2 × 42.2 mm` orthogonal rectangle + 45° structural chamfer to SE `MH2` ear (`78.0 mm` max width) | Samtec `FTSH-105-01-L-D-RA` (2×5 `1.27 mm` right-angle THT, South-facing) | 100% `0°/90°` orthogonal placement; `J8` moved North between `J3` & `MH3`; East-facing horizontal Qwiic `J7`; adds zero-extra-BOM-line `U14`/`C28` (`CAM_SYNC_3V3→1V8` to `U10`), `R53` (`10 kΩ` `CAM_INT1` pull-down), & `R54`/`R55` (`FRSYNC2` `CLKIN` option); full clearance around `P13` uSD, `P11` fan, low-profile USB-C ports, and heatsink. |
+| **Rev B (Recommended)** | `main` / `v2.0-revB` | `64.2 × 42.2 mm` orthogonal rectangle + 45° structural chamfer to SE `MH2` ear (`78.0 mm` max width) | Samtec `FTSH-105-01-L-D-RA` (2×5 `1.27 mm` right-angle THT, South-facing) | 100% `0°/90°` orthogonal placement; `J8` moved North between `J3` & `MH3`; East-facing horizontal Qwiic `J7`; adds zero-extra-BOM-line `U14`/`C28` (`CAM_SYNC_3V3→1V8` to `U10`), `R53` (`10 kΩ` `CAM_INT1` pull-down), `R54`/`R55` (`FRSYNC2` `CLKIN` option), & `R56`/`R57` (`CAM_VDD_SYS_EN` `P1.119`/`PAC.07` `IMU2_CS#` fallback); full clearance around `P13` uSD, `P11` fan, low-profile USB-C ports, and heatsink. |
 | **Rev A** | `revA` / `v1.0-revA` | `75.0 × 40.2 mm` chamfered trapezoid | Samtec `FTSH-105-01-L-DV-K` (2×5 `1.27 mm` vertical SMD, shrouded, `C5155080`) | Original compact trapezoid layout; updated with all 15 verified JLCPCB LCSC codes, `ICM-45686`, strict via-DFM, and clean `B.SilkS`. |
 
 ---
