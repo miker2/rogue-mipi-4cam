@@ -1,0 +1,149 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/*
+ * rogue-mipi-4cam-pins.dtsi
+ *
+ * Single source of truth for Connect Tech Rogue AGX202 (Rev D) P1 -> Tegra234
+ * controller paths and GPIO assignments used by all DT overlays in this folder.
+ *
+ * Synced against:
+ *   - Rev B PCB commit f9b837c (U14 CAM_SYNC_3V3->1V8, R53 10k PD on CAM_INT1,
+ *     R54 populated CAM_SYNC_1V8->U10 Pin 9 / R55 DNP FRSYNC2->U10 Pin 9)
+ *   - Live jetson-agx (192.168.55.1) L4T R39.2 / Linux 6.8.12-1021-tegra
+ *     base DTB: /boot/kernel_tegra234-orin-agx-cti-AGX202.dtb (p3701-0005, 64 GB)
+ *
+ * Remaining items to confirm:
+ *   Only CAM_INT1 (P1 pin 117), CAM_INT2 (P1 pin 106), and CAM_INT3 (P1 pin 103)
+ *   remain unconfirmed (agx202.dtb has no gpio-line-names on SoC GPIO chips, and
+ *   CTI's KDB379 table only documents P3 MISC I/O: PH.00, PA.01, PA.02, PBB.01).
+ *   After excluding P3 and all pins claimed by AGX202/JCB DTBs, the remaining
+ *   unclaimed candidates in CTI's pinmux /GPIO/ section are:
+ *     - 12 bidirectional main GPIOs: PA.03, PG.03, PH.01, PL.03, PQ.01, PQ.04,
+ *       PR.01, PZ.02, PAC.02, PAC.03, PAC.04, PAC.05
+ *     - 2 AON input-only GPIOs: PEE.02, PEE.05
+ *   Placeholders below use safe unclaimed PAC.02..04 (NOT PQ.06/PQ.07/PP.04 which
+ *   collide with MCLK05, MODULE_SHDN_N, and vi0 in CTI's MB1 pinmux!).
+ *   Confirm actual wiring via Connect Tech support or by probing TP24/TP25/TP26
+ *   on Rev B bring-up (sudo verify-rogue-p1-pins.sh --probe-candidates).
+ *
+ * All non-CSI-2 I/O on Rogue P1 is 1.8 V LVCMOS (CTIM-00086 p. 22).
+ */
+
+#include <dt-bindings/gpio/gpio.h>
+#include <dt-bindings/gpio/tegra234-gpio.h>
+#include <dt-bindings/interrupt-controller/irq.h>
+
+/* Board compatible list matching live CTI Rogue AGX202 + p3701-0005 (64 GB) & p3701-0000 */
+#define ROGUE_BOARD_COMPATIBLE \
+	"nvidia,p3737-0000+p3701-0005", "nvidia,p3701-0005", \
+	"nvidia,p3737-0000+p3701-0000", "nvidia,p3701-0000", "nvidia,tegra234"
+
+/* --------------------------------------------------------------------------
+ * Camera I2C bus (P1 pins 75=I2C3_SCL, 77=I2C3_SDA -> U1 TCA9548APWR @ 0x70)
+ * Verified live on jetson-agx: /dev/i2c-2 = 3180000.i2c, status = "okay".
+ * -------------------------------------------------------------------------- */
+#define ROGUE_CAM_I2C_PATH          "/bus@0/i2c@3180000"
+#define ROGUE_TCA9548_ADDR          0x70
+
+/* --------------------------------------------------------------------------
+ * Camera SPI bus (P1 pins 111=SCK, 112=MOSI, 113=CS0, 114=MISO)
+ *
+ * Verified against live jetson-agx agx202.dtb + c300000.pinmux (~/rogue-pins.txt):
+ *   - spi@3210000 (SPI1) is enabled as /dev/spidev0.0 (P3 MISC I/O per CTIM-00086 p. 19).
+ *   - spi@3230000 (SPI3, PY.00..03) conflicts with PY.00 (10GbE PHY reset) & PY.04 (ptn5150).
+ *   - spi@c260000 (SPI2, AON PCC.00..03, gpiochip1:12..15 / gpio-688..691):
+ *       ALL FOUR PINS (spi2_sck_pcc0, spi2_miso_pcc1, spi2_mosi_pcc2, spi2_cs0_pcc3)
+ *       are unclaimed AND ALREADY muxed to function=spi2 in stock CTI AGX202 MB1 pinmux!
+ *       -> Onboard U10 works immediately via runtime .dtbo overlay (NO MB1 reflash needed!).
+ * -------------------------------------------------------------------------- */
+#define ROGUE_CAM_SPI_PATH          "/bus@0/spi@c260000"
+
+/* Native HW CS0 (P1 pin 113 = CAM_SPI_CS0 -> U10 ICM-45686 pin 12 AP_CS, 10k PU R44).
+ * Already muxed to function=spi2 (spi2_cs0_pcc3, gpiochip1:15 / gpio-691).
+ * Both IMU overlays keep slot 0 = <0> in cs-gpios (native HW CS0). */
+#define ROGUE_IMU1_CS_CTRL          &gpio_aon
+#define ROGUE_IMU1_CS_PIN           TEGRA234_AON_GPIO(CC, 3)
+
+/* GPIO CS1# (P1 pin 103 = CAM_INT3 -> U11 2OE# MISO gate + U12 -> R51 -> J8 pin 5).
+ * 10k PU R45 to +1V8 -> active-low. Pulling LOW asserts CS1# AND enables U11 MISO!
+ * SAFE PLACEHOLDER — VERIFY_ON_TARGET!
+ * Using unclaimed bidirectional candidate PAC.02 (spi5_mosi_pac2, CTI pinmux line 1957);
+ * replaces earlier PP.04 which is muxed to vi0 in CTI's MB1 pinmux. */
+#define ROGUE_IMU2_CS_CTRL          &gpio
+#define ROGUE_IMU2_CS_PIN           TEGRA234_MAIN_GPIO(AC, 2)
+
+/* --------------------------------------------------------------------------
+ * IMU Interrupts & Hardware Frame Sync (all 1.8 V at Rogue P1)
+ * -------------------------------------------------------------------------- */
+
+/* U10 (ICM-45686) INT1 (P1 pin 117 = CAM_INT1).
+ * Rev B f9b837c: R53 10k PULL-DOWN on PCB -> configure ICM-45686 INT1 push-pull, active-high,
+ * and set Tegra pinmux pull = TEGRA_PIN_PULL_NONE.
+ * SAFE PLACEHOLDER — VERIFY_ON_TARGET!
+ * Using unclaimed bidirectional candidate PAC.03 (spi5_cs0_pac3, CTI pinmux line 1967);
+ * replaces earlier PQ.06 which is MCLK05/extperiph4 in CTI's MB1 pinmux. */
+#define ROGUE_IMU1_INT_CTRL         &gpio
+#define ROGUE_IMU1_INT_PIN          TEGRA234_MAIN_GPIO(AC, 3)
+
+/* J8 (external ICM-45686) INT (P1 pin 106 = CAM_INT2 <- U13 B->A <- J8 pin 6).
+ * Rev B R47 = 10k PULL-DOWN on 3.3V IMU2_INT_3V3 -> configure external IMU INT active-high push-pull.
+ * SAFE PLACEHOLDER — VERIFY_ON_TARGET!
+ * Using unclaimed bidirectional candidate PAC.04 (soc_gpio57_pac4, CTI pinmux line 1977);
+ * replaces earlier PQ.07 which is MODULE_SHDN_N in CTI's MB1 pinmux! */
+#define ROGUE_IMU2_INT_CTRL         &gpio
+#define ROGUE_IMU2_INT_PIN          TEGRA234_MAIN_GPIO(AC, 4)
+
+/* FSYNC1 (P1 pin 85 -> U2 -> U4 -> CAM_SYNC_3V3 -> J2..J5 pin 6, J8 pin 7,
+ *         and U14 SN74LV1T34 (+1V8) -> R54 (0R pop) -> U10 pin 9 FSYNC).
+ * Rev B R31 = 10k PULL-DOWN -> idle-LOW, active-HIGH trigger pulse.
+ * Verified on live jetson-agx agx202.dtb (~/rogue-pins.txt):
+ *   tsc_sig_gen@c6a0000/generator@380 uses gpio_pinmux = <&gpio_aon 0x0a 0x01>
+ *   = TEGRA234_AON_GPIO(BB, 2) (PBB.02 / soc_gpio50_pbb2, /dev/gpiochip1:10 / gpio-686),
+ *   currently running status="okay", freq_hz=30, duty_cycle=25% in base agx202.dtb.
+ * (R55 DNP routes FRSYNC2 P1 pin 98 to U10 pin 9 for optional future 32.768 kHz CLKIN.) */
+#define ROGUE_FSYNC1_CTRL           &gpio_aon
+#define ROGUE_FSYNC1_PIN            TEGRA234_AON_GPIO(BB, 2)
+
+/* --------------------------------------------------------------------------
+ * Camera enable toggles (comment out unused ports; Rev B initially populates CAM1+CAM2)
+ * -------------------------------------------------------------------------- */
+/* #define ROGUE_ENABLE_CAM0 */
+#define ROGUE_ENABLE_CAM1
+#define ROGUE_ENABLE_CAM2
+/* #define ROGUE_ENABLE_CAM3 */
+
+#ifdef ROGUE_ENABLE_CAM0
+#define ROGUE_CAM0_EN 1
+#else
+#define ROGUE_CAM0_EN 0
+#endif
+#ifdef ROGUE_ENABLE_CAM1
+#define ROGUE_CAM1_EN 1
+#else
+#define ROGUE_CAM1_EN 0
+#endif
+#ifdef ROGUE_ENABLE_CAM2
+#define ROGUE_CAM2_EN 1
+#else
+#define ROGUE_CAM2_EN 0
+#endif
+#ifdef ROGUE_ENABLE_CAM3
+#define ROGUE_CAM3_EN 1
+#else
+#define ROGUE_CAM3_EN 0
+#endif
+#define ROGUE_NUM_CAMS (ROGUE_CAM0_EN + ROGUE_CAM1_EN + ROGUE_CAM2_EN + ROGUE_CAM3_EN)
+
+/* --------------------------------------------------------------------------
+ * VC MIPI IMX568 4-lane parameters (from docs/VC_MIPI_Camera_Module_Manual.html)
+ *   - 2472 x 2064, Global Shutter, 1.2 Gbps/lane max (4.8 Gbps total @ 4 lanes)
+ *   - RAW8:  max 97.0 fps (pix_clk_hz ~= 600000000)
+ *   - RAW10: max 79.4 fps (pix_clk_hz ~= 480000000)
+ *   - RAW12: max 67.2 fps (pix_clk_hz ~= 400000000)
+ *   Note: VC MIPI modules expose sensor at 0x1a and VC FPGA/trigger MCU at 0x10.
+ * -------------------------------------------------------------------------- */
+#define VC_IMX568_I2C_ADDR          0x1a
+#define VC_IMX568_NUM_LANES         "4"
+#define VC_IMX568_BUS_WIDTH         4
+#define VC_IMX568_PIX_CLK_HZ_RAW10  "480000000"
+#define VC_IMX568_ACTIVE_W          "2472"
+#define VC_IMX568_ACTIVE_H          "2064"

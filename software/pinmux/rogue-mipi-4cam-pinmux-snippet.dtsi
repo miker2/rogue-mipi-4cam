@@ -1,0 +1,148 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/*
+ * rogue-mipi-4cam-pinmux-snippet.dtsi
+ *
+ * MB1 BCT pinmux & GPIO-default template for Connect Tech Rogue AGX202 (Rev D)
+ * with rogue-mipi-4cam Rev B attached to P1.
+ *
+ * WARNING: Ball names below MUST be verified against your Connect Tech AGX202
+ *          schematic / pinmux DTSI (run ./verify-rogue-p1-pins.sh on target)
+ *          before pasting into Linux_for_Tegra/bootloader/generic/BCT/!
+ *
+ * VERIFIED ON LIVE jetson-agx (~/rogue-pins.txt, c300000.pinmux):
+ *   - SPI2 (spi2_sck_pcc0 .. spi2_cs0_pcc3, gpiochip1:12..15 / gpio-688..691) is
+ *     ALREADY configured to function=spi2 and unclaimed out of the box!
+ *   - Therefore NO MB1 reflash is needed for I2C3, FSYNC1, or onboard U10 (native HW CS0).
+ *   - Only CAM_INT1 (pin 117), CAM_INT2 (pin 106), and CAM_INT3 (pin 103) remain to be
+ *     confirmed. CTI's KDB379 table only covers P3 MISC I/O (PH.00, PA.01, PA.02, PBB.01).
+ *     Unclaimed candidates left in CTI's MB1 pinmux /GPIO/ section:
+ *       - 12 bidirectional main GPIOs: PA.03, PG.03, PH.01, PL.03, PQ.01, PQ.04,
+ *         PR.01, PZ.02, PAC.02, PAC.03, PAC.04, PAC.05
+ *       - 2 AON input-only GPIOs: PEE.02, PEE.05
+ *     Confirm via Connect Tech support or by probing Rev B test points:
+ *       TP24 = CAM_INT1 (IMU1_INT1), TP25 = CAM_INT3 (IMU2_CS#), TP26 = CAM_INT2 (IMU2_INT)
+ *     (run: sudo ./verify-rogue-p1-pins.sh --probe-candidates).
+ *
+ * Reference template synced with Rev B commit f9b837c & live jetson-agx agx202.dtb:
+ *   - CAM_SPI (P1 pins 111-114) = SPI2 AON (spi2_sck_pcc0 .. spi2_cs0_pcc3) [verified!]
+ *   - FSYNC1  (P1 pin 85)       = GPIO3_PBB.02 (soc_gpio50_pbb2, gpiochip1:10 / gpio-686,
+ *                                 tsc_sig_gen@c6a0000/generator@380)
+ *                                 Feeds U2->U4->CAM_SYNC_3V3->cameras + J8 pin 7 + U14->R54->U10 pin 9.
+ *                                 (R55 DNP routes FRSYNC2 P1 pin 98 to U10 pin 9 for optional CLKIN.)
+ *   - CAM_INT1/2/3              = placeholders in rogue-mipi-4cam-pins.dtsi use safe unclaimed
+ *                                 PAC.03 / PAC.04 / PAC.02 (replacing colliding PQ.06/PQ.07/PP.04).
+ *                                 Replace with the actual ball names below once confirmed!
+ */
+
+#include <dt-bindings/pinctrl/pinctrl-tegra.h>
+
+/* ---- Paste into pinmux_default node (MB1 BCT pinmux .dtsi) ---- */
+pinmux_rogue_mipi_4cam_snippet {
+	/* CAM_SPI_SCK (P1 pin 111) — VERIFY_ON_TARGET (assumed AON SPI2) */
+	spi2_sck_pcc0 {
+		nvidia,pins = "spi2_sck_pcc0";
+		nvidia,function = "spi2";
+		nvidia,pull = <TEGRA_PIN_PULL_NONE>;
+		nvidia,tristate = <TEGRA_PIN_DISABLE>;
+		nvidia,enable-input = <TEGRA_PIN_ENABLE>; /* loopback/feedback safe */
+		nvidia,io-high-voltage = <TEGRA_PIN_DISABLE>;
+		nvidia,lpdr = <TEGRA_PIN_DISABLE>;
+	};
+
+	/* CAM_SPI_MISO (P1 pin 114) — weak PULL_DOWN prevents float when CS0 & CS1 idle */
+	spi2_miso_pcc1 {
+		nvidia,pins = "spi2_miso_pcc1";
+		nvidia,function = "spi2";
+		nvidia,pull = <TEGRA_PIN_PULL_DOWN>;
+		nvidia,tristate = <TEGRA_PIN_ENABLE>;
+		nvidia,enable-input = <TEGRA_PIN_ENABLE>;
+		nvidia,io-high-voltage = <TEGRA_PIN_DISABLE>;
+		nvidia,lpdr = <TEGRA_PIN_DISABLE>;
+	};
+
+	/* CAM_SPI_MOSI (P1 pin 112) */
+	spi2_mosi_pcc2 {
+		nvidia,pins = "spi2_mosi_pcc2";
+		nvidia,function = "spi2";
+		nvidia,pull = <TEGRA_PIN_PULL_NONE>;
+		nvidia,tristate = <TEGRA_PIN_DISABLE>;
+		nvidia,enable-input = <TEGRA_PIN_DISABLE>;
+		nvidia,io-high-voltage = <TEGRA_PIN_DISABLE>;
+		nvidia,lpdr = <TEGRA_PIN_DISABLE>;
+	};
+
+	/* CAM_SPI_CS0 (P1 pin 113) — R44 10k PU to +1V8 on Rev B PCB.
+	 * Matches stock CTI AGX202 MB1 pinmux (function = "spi2", native HW CS0).
+	 * Both IMU overlays keep slot 0 = <0> in cs-gpios so no MB1 reflash is needed for U10. */
+	spi2_cs0_pcc3 {
+		nvidia,pins = "spi2_cs0_pcc3";
+		nvidia,function = "spi2";
+		nvidia,pull = <TEGRA_PIN_PULL_NONE>;
+		nvidia,tristate = <TEGRA_PIN_DISABLE>;
+		nvidia,enable-input = <TEGRA_PIN_DISABLE>;
+		nvidia,io-high-voltage = <TEGRA_PIN_DISABLE>;
+		nvidia,lpdr = <TEGRA_PIN_DISABLE>;
+	};
+
+	/* FSYNC1 (P1 pin 85 = GPIO3_PBB.02 / soc_gpio50_pbb2) — R31 10k PD on Rev B PCB.
+	 * Verified on live agx202.dtb: tsc_sig_gen@c6a0000/generator@380 uses PBB.02 (0x0a).
+	 * Option A (lowest jitter, default in cameras overlay): SFIO tsc_edge_out0 (verify exact
+	 *          function name in L4T R39.2 pinmux template).
+	 * Option B (userspace fsync_pulse_gen or monitor): function = "rsvd0" (GPIO mode). */
+	gpio_pbb2_fsync1 {
+		nvidia,pins = "soc_gpio50_pbb2";
+		nvidia,function = "rsvd0";     /* change to tsc_edge_out0 SFIO for HW TSC */
+		nvidia,pull = <TEGRA_PIN_PULL_NONE>;
+		nvidia,tristate = <TEGRA_PIN_DISABLE>;
+		nvidia,enable-input = <TEGRA_PIN_ENABLE>; /* allow edge monitoring if input */
+		nvidia,io-high-voltage = <TEGRA_PIN_DISABLE>;
+		nvidia,lpdr = <TEGRA_PIN_DISABLE>;
+	};
+
+	/* CAM_INT3 (P1 pin 103) = GPIO CS1# + U11 2OE# — R45 10k PU to +1V8 on Rev B PCB.
+	 * Drive HIGH by default so J8 is deselected and external MISO stays tri-stated!
+	 * REPLACE "soc_gpioXX_pyz" with actual ball name from CTI AGX202 pinmux! */
+	cam_int3_imu2_cs_placeholder {
+		nvidia,pins = "REPLACE_CAM_INT3_BALL_NAME";
+		nvidia,function = "rsvd0";
+		nvidia,pull = <TEGRA_PIN_PULL_NONE>;
+		nvidia,tristate = <TEGRA_PIN_DISABLE>;
+		nvidia,enable-input = <TEGRA_PIN_DISABLE>;
+		nvidia,io-high-voltage = <TEGRA_PIN_DISABLE>;
+		nvidia,lpdr = <TEGRA_PIN_DISABLE>;
+	};
+
+	/* CAM_INT1 (P1 pin 117) = U10 ICM-45686 INT1.
+	 * Rev B f9b837c added R53 10k PD on PCB (matching R47 on J8) -> PULL_NONE here. */
+	cam_int1_imu1_int_placeholder {
+		nvidia,pins = "REPLACE_CAM_INT1_BALL_NAME";
+		nvidia,function = "rsvd0";
+		nvidia,pull = <TEGRA_PIN_PULL_NONE>;
+		nvidia,tristate = <TEGRA_PIN_ENABLE>;
+		nvidia,enable-input = <TEGRA_PIN_ENABLE>;
+		nvidia,io-high-voltage = <TEGRA_PIN_DISABLE>;
+		nvidia,lpdr = <TEGRA_PIN_DISABLE>;
+	};
+
+	/* CAM_INT2 (P1 pin 106) = J8 IMU2_INT via U13 — R47 10k PD on 3.3V side. */
+	cam_int2_imu2_int_placeholder {
+		nvidia,pins = "REPLACE_CAM_INT2_BALL_NAME";
+		nvidia,function = "rsvd0";
+		nvidia,pull = <TEGRA_PIN_PULL_NONE>;
+		nvidia,tristate = <TEGRA_PIN_ENABLE>;
+		nvidia,enable-input = <TEGRA_PIN_ENABLE>;
+		nvidia,io-high-voltage = <TEGRA_PIN_DISABLE>;
+		nvidia,lpdr = <TEGRA_PIN_DISABLE>;
+	};
+};
+
+/* ---- Paste into gpio@c2f0000 / gpio@2200000 gpio-default nodes ----
+ *
+ * AON gpio-default (gpio@c2f0000):
+ *   gpio-output-high = < ... TEGRA234_AON_GPIO(CC, 3) ... >; // CS0# idle HIGH
+ *   gpio-output-low  = < ... TEGRA234_AON_GPIO(BB, 2) ... >; // FSYNC1 (PBB.02) idle LOW (omit if TSC SFIO)
+ *
+ * Main gpio-default (gpio@2200000):
+ *   gpio-output-high = < ... ROGUE_IMU2_CS_PIN ... >;        // CAM_INT3 / CS1# idle HIGH!
+ *   gpio-input       = < ... ROGUE_IMU1_INT_PIN ROGUE_IMU2_INT_PIN ... >;
+ */

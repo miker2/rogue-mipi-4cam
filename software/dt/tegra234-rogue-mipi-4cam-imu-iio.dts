@@ -1,0 +1,116 @@
+// SPDX-License-Identifier: Apache-2.0
+/*
+ * tegra234-rogue-mipi-4cam-imu-iio.dts
+ *
+ * Mode B (Linux kernel IIO inv_icm45600 backport) for rogue-mipi-4cam Rev B.
+ * Do NOT load simultaneously with tegra234-rogue-mipi-4cam-imu-spidev.dtbo!
+ *
+ * NOTE: Mainline inv_icm45600 merged in Linux v6.19 (not in JetPack 7.x Linux 6.8).
+ * See software/imu/kernel-iio-backport/README.md before enabling this overlay.
+ *
+ * Binding properties match upstream Documentation/devicetree/bindings/iio/imu/
+ * invensense,icm45600.yaml (compatible = "invensense,icm45686").
+ */
+
+/dts-v1/;
+/plugin/;
+
+#include "rogue-mipi-4cam-pins.dtsi"
+
+/ {
+	overlay-name = "rogue-mipi-4cam Rev B Dual ICM-45686 (IIO inv_icm45600 Mode B)";
+	jetson-header-name = "Jetson AGX CSI Connector";
+	compatible = ROGUE_BOARD_COMPATIBLE;
+
+	fragment@0 {
+		target-path = "/";
+		__overlay__ {
+			rogue_imu1_vdd_1v8: regulator-rogue-imu1-1v8 {
+				compatible = "regulator-fixed";
+				regulator-name = "rogue_imu1_1v8";
+				regulator-min-microvolt = <1800000>;
+				regulator-max-microvolt = <1800000>;
+				regulator-always-on;
+				regulator-boot-on;
+			};
+
+			rogue_imu2_vdd_3v3: regulator-rogue-imu2-3v3 {
+				compatible = "regulator-fixed";
+				regulator-name = "rogue_imu2_3v3";
+				regulator-min-microvolt = <3318000>;
+				regulator-max-microvolt = <3318000>;
+				regulator-always-on;
+				regulator-boot-on;
+			};
+		};
+	};
+
+	fragment@1 {
+		target-path = ROGUE_CAM_SPI_PATH;
+		__overlay__ {
+			status = "okay";
+			#address-cells = <1>;
+			#size-cells = <0>;
+			num-cs = <2>;
+
+			/* Slot 0 = <0> (native HW CS0 on spi2_cs0_pcc3, ALREADY muxed to function=spi2
+			 *          in stock CTI AGX202 MB1 pinmux — zero MB1 reflash needed for U10!).
+			 * Slot 1 = GPIO CS1# on CAM_INT3 (asserts J8 CS# + enables U11 2OE# MISO gate). */
+			cs-gpios = <0>,
+				   <ROGUE_IMU2_CS_CTRL ROGUE_IMU2_CS_PIN GPIO_ACTIVE_LOW>;
+
+			/* U10: Onboard ICM-45686 (1.8V native).
+			 * Rev B f9b837c: INT1 (CAM_INT1) has R53 10k pull-down on PCB -> rising edge, push-pull.
+			 * Pin 9 is wired via U14/R54 to shared CAM_SYNC_1V8 — DO NOT set clkin-gpios! */
+			imu@0 {
+				compatible = "invensense,icm45686";
+				reg = <0>;
+				spi-max-frequency = <24000000>;
+				vdd-supply = <&rogue_imu1_vdd_1v8>;
+				vddio-supply = <&rogue_imu1_vdd_1v8>;
+				interrupt-parent = <ROGUE_IMU1_INT_CTRL>;
+				interrupts = <ROGUE_IMU1_INT_PIN IRQ_TYPE_EDGE_RISING>;
+				interrupt-names = "int1";
+				fsync-gpios = <ROGUE_FSYNC1_CTRL ROGUE_FSYNC1_PIN GPIO_ACTIVE_HIGH>;
+
+				/* Mounting matrix: update once mechanical CAD frame is locked */
+				mount-matrix = "1", "0", "0",
+					       "0", "1", "0",
+					       "0", "0", "1";
+
+				controller-data {
+					/* Native HW CS0 (slot 0 in cs-gpios is <0>). */
+					nvidia,enable-hw-based-cs;
+					nvidia,cs-setup-clk-count = <4>;
+					nvidia,cs-hold-clk-count = <4>;
+				};
+			};
+
+			/* J8: External ICM-45686 (3.3V level-shifted via U11/U12/U13).
+			 * IMU2_INT_3V3 has 10k pull-down R47 -> active-high push-pull, rising edge.
+			 * NOTE: fsync-gpios is intentionally omitted here because upstream
+			 * devm_gpiod_get() would return -EBUSY claiming the same FSYNC1 pin
+			 * already claimed by imu@0; patch driver to use GPIOD_FLAGS_BIT_NONEXCLUSIVE
+			 * (or keep FSYNC handling in userspace) to tag both IMUs from FSYNC1. */
+			imu@1 {
+				compatible = "invensense,icm45686";
+				reg = <1>;
+				spi-max-frequency = <12000000>;
+				vdd-supply = <&rogue_imu2_vdd_3v3>;
+				vddio-supply = <&rogue_imu2_vdd_3v3>;
+				interrupt-parent = <ROGUE_IMU2_INT_CTRL>;
+				interrupts = <ROGUE_IMU2_INT_PIN IRQ_TYPE_EDGE_RISING>;
+				interrupt-names = "int1";
+
+				mount-matrix = "1", "0", "0",
+					       "0", "1", "0",
+					       "0", "0", "1";
+
+				controller-data {
+					nvidia,cs-setup-clk-count = <8>;
+					nvidia,cs-hold-clk-count = <8>;
+				};
+			};
+		};
+	};
+};

@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: GPL-2.0
+# Rename to Kbuild after copying Linux v6.19 drivers/iio/imu/inv_icm45600/ into ./src/
+# (Verify exact .c filenames against your v6.19 checkout.)
+
+CONFIG_INV_ICM45600     := m
+CONFIG_INV_ICM45600_SPI := m
+
+obj-$(CONFIG_INV_ICM45600) += inv-icm45600.o
+inv-icm45600-y := \
+	src/inv_icm45600_core.o \
+	src/inv_icm45600_accel.o \
+	src/inv_icm45600_gyro.o \
+	src/inv_icm45600_temp.o \
+	src/inv_icm45600_buffer.o
+
+obj-$(CONFIG_INV_ICM45600_SPI) += inv-icm45600-spi.o
+inv-icm45600-spi-y := src/inv_icm45600_spi.o
+
+ccflags-y += -I$(src)/src -DCONFIG_INV_ICM45600_MODULE

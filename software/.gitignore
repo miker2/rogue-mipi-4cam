@@ -1,0 +1,9 @@
+dt/build/
+imu/dual_imu_reader
+imu/fsync_pulse_gen
+imu/test_icm45686_parser
+*.o
+*.ko
+*.mod*
+*.order
+*.symvers

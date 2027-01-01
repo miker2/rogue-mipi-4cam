@@ -1,0 +1,77 @@
+// SPDX-License-Identifier: Apache-2.0
+/*
+ * tegra234-rogue-mipi-4cam-imu-spidev.dts
+ *
+ * Mode A (Userspace spidev + Linux GPIO v2 IRQ reader) for rogue-mipi-4cam Rev B.
+ * Do NOT load simultaneously with tegra234-rogue-mipi-4cam-imu-iio.dtbo!
+ *
+ * Bus mapping (VERIFY ROGUE_CAM_SPI_PATH & GPIO macros in rogue-mipi-4cam-pins.dtsi!):
+ *   - CS0 (reg = <0>): U10 onboard ICM-45686 (1.8V native, P1 pin 113 CAM_SPI_CS0, R44 10k PU)
+ *   - CS1 (reg = <1>): J8 external ICM-45686 (3.3V via U11/U12, P1 pin 103 CAM_INT3, R45 10k PU)
+ *                      NOTE: CAM_INT3 drives BOTH U11 pin 14 (2OE# MISO gate) AND U12 (IMU2_CS#).
+ *                      Using cs-gpios guarantees kernel SPI mutex serialization and automatic
+ *                      MISO tri-state between CS0 and CS1 transactions — zero bus contention.
+ *
+ * Interrupts & FSYNC1 are opened directly by userspace (dual_imu_reader) via /dev/gpiochip*
+ * chardev v2 ioctls to obtain kernel IRQ CLOCK_MONOTONIC timestamps with zero libgpiod ABI issues.
+ */
+
+/dts-v1/;
+/plugin/;
+
+#include "rogue-mipi-4cam-pins.dtsi"
+
+/ {
+	overlay-name = "rogue-mipi-4cam Rev B Dual ICM-45686 (spidev Mode A)";
+	jetson-header-name = "Jetson AGX CSI Connector";
+	compatible = ROGUE_BOARD_COMPATIBLE;
+
+	fragment@0 {
+		target-path = ROGUE_CAM_SPI_PATH;
+		__overlay__ {
+			status = "okay";
+			#address-cells = <1>;
+			#size-cells = <0>;
+			num-cs = <2>;
+
+			/* Slot 0 = <0> (native HW CS0 on spi2_cs0_pcc3, ALREADY muxed to function=spi2
+			 *          in stock CTI AGX202 MB1 pinmux — zero MB1 reflash needed for U10!).
+			 * Slot 1 = GPIO CS1# on CAM_INT3 (asserts J8 CS# + enables U11 2OE# MISO gate). */
+			cs-gpios = <0>,
+				   <ROGUE_IMU2_CS_CTRL ROGUE_IMU2_CS_PIN GPIO_ACTIVE_LOW>;
+
+			/* U10: Onboard TDK ICM-45686 (1.8V native, max 24 MHz SPI) */
+			imu_onboard: spidev@0 {
+				compatible = "tegra-spidev";
+				reg = <0>;
+				spi-max-frequency = <24000000>;
+				/* ICM-45686 supports SPI Mode 0 (CPOL=0, CPHA=0) and Mode 3 */
+
+				controller-data {
+					/* Native HW CS0 (slot 0 in cs-gpios is <0>). */
+					nvidia,enable-hw-based-cs;
+					nvidia,cs-setup-clk-count = <4>;
+					nvidia,cs-hold-clk-count = <4>;
+					nvidia,rx-clk-tap-delay = <0>;
+					nvidia,tx-clk-tap-delay = <0>;
+				};
+			};
+
+			/* J8: External TDK ICM-45686 (3.3V via U11/U12 + 22R + TPD4E05U06 + cable).
+			 * Capped at 12 MHz initially for margin over JST SH cable; raise to 20-24 MHz
+			 * after scoping SCK/MISO eye on the actual harness. */
+			imu_external: spidev@1 {
+				compatible = "tegra-spidev";
+				reg = <1>;
+				spi-max-frequency = <12000000>;
+
+				controller-data {
+					nvidia,cs-setup-clk-count = <8>;
+					nvidia,cs-hold-clk-count = <8>;
+					nvidia,rx-clk-tap-delay = <0>;
+					nvidia,tx-clk-tap-delay = <0>;
+				};
+			};
+		};
+	};
+};
