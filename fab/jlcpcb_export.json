@@ -1,0 +1,17 @@
+{
+  "cpl_rot_offset": {
+    "U1": -90, "U11": -90,
+    "U2": 180, "U3": 180, "U12": 180, "U13": 180, "U14": 180,
+    "U4": 270, "U5": 270, "U6": 270, "U7": 270, "U8": 270, "U9": 270,
+    "D19": 180, "D20": 180, "D21": 180, "D22": 180, "D23": 180, "D24": 180,
+    "J1": 180, "J8": 180
+  },
+  "cpl_pos_offset": {},
+  "ignore_ref_prefixes": ["TP", "H", "MH", "FID"],
+  "ignore_refs": ["J9"],
+  "variants": [
+    {"name": "rogue-mipi-4cam-jlcpcb", "omit": ["J6"], "desc": "Two-sided, J6 hand-soldered"},
+    {"name": "rogue-mipi-4cam-jlcpcb-top-only", "omit": ["J6", "J1"], "desc": "Top only, J1 and J6 by hand"},
+    {"name": "rogue-mipi-4cam-jlcpcb-no-imu", "omit": ["J6", "U10"], "desc": "Two-sided without the IMU"}
+  ]
+}
