@@ -35,3 +35,9 @@ mech/*.zip
 mech/*.x_t
 mech/*.step
 mech/*.stp
+
+# Python / pytest / local virtualenvs (tools/mipi_router)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
