@@ -27,10 +27,6 @@ Review of schematic, layout, fab outputs, SI report, documentation and software.
 
 P and N are routed as independent single-ended traces. Only **15 %** of total P length has its N partner on the same layer within 0.5 mm centre to centre. The median P-to-N distance is over 1.5 mm on 15 of 20 pairs, and 8.7 mm on `CSI2_D0`.
 
-![CSI2 D0 and D1 routing over the B.Cu ground pour](revB_review_csi2_routing.png)
-
-*`CSI2_D0` and `CSI2_D1` only. P: red F.Cu, orange In2, purple B.Cu. N: dark blue F.Cu, light blue In2, green B.Cu. Grey-green is the B.Cu ground pour. The two P traces run together; their N partners go round opposite sides.*
-
 Reference copper is also broken. Share of MIPI length with no ground copper directly on the adjacent layer:
 
 | Layer | MIPI length | Adjacent layer | No copper there |
