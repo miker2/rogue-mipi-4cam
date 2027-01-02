@@ -2355,11 +2355,11 @@
 			(at 175.26 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf" "Murata Electronics"
+		(property "manf" "Samsung Electro-Mechanics"
 			(at 175.26 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf#" "GRM21BR61A226ME44L"
+		(property "manf#" "CL21A226MAQNNNE"
 			(at 175.26 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2440,11 +2440,11 @@
 			(at 190.5 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf" "Murata Electronics"
+		(property "manf" "Samsung Electro-Mechanics"
 			(at 190.5 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf#" "GRM21BR61A226ME44L"
+		(property "manf#" "CL21A226MAQNNNE"
 			(at 190.5 76.2 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2907,6 +2907,17 @@
 		(stroke (width 0.2) (type dash))
 		(fill (type none))
 		(uuid "26604192-ba2e-5636-8eae-feec591661ab")
+	)
+	(text "WARNING: never fit R2 while R1 is fitted.\nR1 pulls EN to +12V; R2 would feed that into the 1.8V SoC pin CAM_VDD_SYS_EN."
+		(exclude_from_sim no)
+		(at 62 126 0)
+		(effects
+			(font
+				(size 1.4 1.4) (bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "7c1a5b0e-52d4-4f0e-9d53-6c2f0f3e7a11")
 	)
 	(text "MAIN 3.3V STATUS LED"
 		(exclude_from_sim no)

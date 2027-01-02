@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>MIPI routing A/B</title>
+<meta name="claude:search" content="A side-by-side PCB routing comparison. Two synchronised board views show twenty MIPI CSI-2 differential pairs, each in its own colour, before and after a re-route. Pick a pair or a camera to isolate it, zoom in, overlay the two versions and compare coupling, skew and via counts. Also known as a layout diff or PCB diff viewer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15121b);--ink:light-dark(#1b1526,#f1edf7);--soft:light-dark(#5d566b,#b5adc4);--line:light-dark(#d9d4e2,#3a3446);--on:light-dark(#1b1526,#f1edf7);--bad:light-dark(#b3182f,#ff8b97);--good:light-dark(#0a6b55,#63dcb9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+header,section{max-width:1500px;margin:auto;padding:14px max(2vw,16px)}
+h1{font-size:clamp(28px,3.4vw,40px);line-height:1.05;margin:8px 0 6px}
+h2{font-size:22px;margin:0 0 8px}p{margin:0 0 8px;max-width:75ch;color:var(--soft)}
+button{font:600 15px/1 inherit;font-family:inherit;min-height:44px;padding:0 13px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--on);color:var(--bg);border-color:var(--on)}
+button:focus-visible,tr:focus-visible,svg:focus-visible{outline:3px solid #7b5cff;outline-offset:2px}
+.pick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 22px}
+.cam{display:flex;flex-wrap:wrap;gap:5px;align-content:start}.cam>button:first-child{flex:1 0 100%;text-align:left}
+.cam .pair{padding:0 9px;font-size:14px;display:flex;align-items:center;gap:6px}
+i{display:inline-block;width:16px;height:10px;border-radius:3px;background:var(--c);box-shadow:0 0 0 1px #0006}
+.bar{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 10px;align-items:center}.bar span{flex:1 1 20px}
+.views{display:grid;grid-template-columns:1fr 1fr;gap:10px}.views.over{grid-template-columns:1fr}.views.over #fb{display:none}
+figure{margin:0;position:relative}figcaption{font-weight:700;margin-bottom:4px}
+svg{display:block;width:100%;aspect-ratio:78/44;background:#1d1030;border-radius:8px;touch-action:none;cursor:grab}
+svg text{fill:#cfc4e6;font-weight:700;text-anchor:middle;dominant-baseline:middle;pointer-events:none}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;color:var(--soft);margin-top:8px}.key svg{display:inline;width:46px;height:10px;aspect-ratio:auto;background:none;border-radius:0;vertical-align:middle;cursor:auto}
+.key line{stroke:var(--ink);stroke-width:3}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:7px 9px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child,td:first-child{text-align:left}
+thead th{font-size:14px;color:var(--soft);font-weight:600}#all tr[data-p]{cursor:pointer}#all tr.sel td{background:light-dark(#efeaff,#2c2442)}
+.bad{color:var(--bad);font-weight:600}.good{color:var(--good);font-weight:600}
+#one td:first-child{white-space:normal}@media(max-width:900px){.pick{grid-template-columns:1fr 1fr}}@media(max-width:640px){.views{grid-template-columns:1fr}table{font-size:13px}th,td{padding:7px 6px}}
+</style></head><body>
+<header><h1>MIPI routing, before and after</h1>
+<p>A is Rev B as it was. B is the re-route. Pick a pair to see the same two lines on both boards.</p></header>
+<section><div class="pick" id="pick"></div>
+<div class="bar"><button id="allb">All pairs</button><button id="prev">Previous</button><button id="next">Next</button><span></span>
+<button id="over" aria-pressed="false">Overlay</button><button id="ctx" aria-pressed="false">Show other pairs</button><button id="fit">Zoom to selection</button><button id="full">Whole board</button><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button></div>
+<div class="views" id="views"><figure id="fa"><figcaption id="ca">A: old Rev B</figcaption><svg id="A" tabindex="0" role="img" aria-label="Board A routing"></svg></figure>
+<figure id="fb"><figcaption>B: re-routed</figcaption><svg id="B" tabindex="0" role="img" aria-label="Board B routing"></svg></figure></div>
+<div class="key"><span><svg viewBox="0 0 46 10"><line x1="0" x2="46" y1="5" y2="5"/></svg> F.Cu (top)</span>
+<span><svg viewBox="0 0 46 10"><line x1="0" x2="46" y1="5" y2="5" stroke-dasharray="3 4"/></svg> In2.Cu (inner)</span>
+<span><svg viewBox="0 0 46 10"><line x1="0" x2="46" y1="5" y2="5" stroke-dasharray="11 4"/></svg> B.Cu (bottom)</span>
+<span>Full colour is P, pale is N. White rings are vias.</span><span>Drag to move. Pinch, or Ctrl and scroll, to zoom. Both views move together.</span></div></section>
+<section><h2 id="sel"></h2><div class="scroll"><table id="one"></table></div></section>
+<section><h2>All 20 pairs</h2><p>Select a row to show that pair. Red values miss the limit.</p><div class="scroll"><table id="all"></table></div></section>
+<script>{
+const D=/*DATA*/null;
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+const COL={CSI0_CLK:'#ffe119',CSI0_D0:'#ff4d6d',CSI0_D1:'#4bd15c',CSI1_D0:'#6aa0ff',CSI1_D1:'#f58231',
+CSI2_CLK:'#46f0f0',CSI2_D0:'#f032e6',CSI2_D1:'#bfef45',CSI3_D0:'#b071ff',CSI3_D1:'#e0a458',
+CSI4_CLK:'#fabed4',CSI4_D0:'#2bb5a8',CSI4_D1:'#ff6f3c',CSI5_D0:'#3f7bff',CSI5_D1:'#d6d04a',
+CSI6_CLK:'#aaffc3',CSI6_D0:'#d0605e',CSI6_D1:'#39a9e0',CSI7_D0:'#ffb000',CSI7_D1:'#dcbeff'};
+const CAMS=[['CAM0 (J2)','CSI0','CSI1'],['CAM1 (J3)','CSI2','CSI3'],['CAM2 (J4)','CSI4','CSI5'],['CAM3 (J5)','CSI6','CSI7']];
+const order=CAMS.flatMap(([,a,b])=>Object.keys(COL).filter(p=>p.startsWith(a)||p.startsWith(b)));
+const pale=c=>'#'+[1,3,5].map(i=>Math.round(parseInt(c.slice(i,i+2),16)*.45+255*.55).toString(16).padStart(2,'0')).join('');
+const FULL=[-3.6,-2.6,79.2,44.2];let view=[...FULL],sel=new Set(order),over=false,ctx=false;
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
+const lines=(g,b,p,grey)=>{for(const k of 'NP'){const c=grey||(k==='P'?COL[p]:pale(COL[p])),q=D[b].pairs[p][k];
+ for(const l of ['B','I','I1','F'])if(q.d[l])el('path',{d:q.d[l],stroke:c,fill:'none','stroke-linecap':l==='F'?'round':'butt',class:'t','data-l':l},g);
+ for(const v of q.vias)el('circle',{cx:v[0],cy:v[1],r:.2,fill:c,stroke:'#fff',class:'v'},g)}};
+const draw=()=>{for(const b of 'AB'){const s=$(b),d=D[over?'B':b];s.replaceChildren();
+ el('path',{d:d.edge,fill:'#2a1a44',stroke:'#8f7fb5','stroke-width':.15},s);el('path',{d:d.pads.B,fill:'#45366a'},s);el('path',{d:d.pads.F,fill:'#5d4a86'},s);
+ for(const[r,x,y]of d.refs)el('text',{x,y,'font-size':1.7},s).textContent=r;
+ if(ctx){const g=el('g',{opacity:.28},s);for(const p of order)if(!sel.has(p))lines(g,over?'B':b,p,'#a89cc4')}
+ if(over&&b==='A'){const g=el('g',{opacity:.75},s);for(const p of order)if(sel.has(p))lines(g,'A',p,'#ffffff')}
+ const g=el('g',{},s);for(const p of order)if(sel.has(p))lines(g,over?'B':b,p)}zoom()};
+const zoom=()=>{for(const b of 'AB'){const s=$(b);s.setAttribute('viewBox',view.join(' '));const px=view[2]/(s.clientWidth||600),w=Math.max(.13,1.5*px);
+ s.querySelectorAll('.t').forEach(e=>{e.setAttribute('stroke-width',w);const l=e.dataset.l;if(l!=='F')e.setAttribute('stroke-dasharray',l==='B'?`${9*px} ${3*px}`:`${2.5*px} ${3*px}`)});
+ s.querySelectorAll('.v').forEach(e=>{e.setAttribute('r',Math.max(.2,1.8*px));e.setAttribute('stroke-width',.7*px)})}};
+const scale=(k,x,y)=>{const w=Math.min(110,Math.max(2,view[2]*k));k=w/view[2];view=[x-(x-view[0])*k,y-(y-view[1])*k,w,view[3]*k];zoom()};
+const mid=k=>scale(k,view[0]+view[2]/2,view[1]+view[3]/2);
+const fit=()=>{let a=1e9,b=1e9,c=-1e9,d=-1e9;for(const r of 'AB')for(const p of sel)for(const k of 'PN')for(const s of Object.values(D[r].pairs[p][k].d))for(const m of s.matchAll(/(-?[\d.]+) (-?[\d.]+)/g)){a=Math.min(a,+m[1]);c=Math.max(c,+m[1]);b=Math.min(b,+m[2]);d=Math.max(d,+m[2])}
+ const w=Math.max(c-a+3,(d-b+3)*78/44),h=w*44/78;view=[(a+c-w)/2,(b+d-h)/2,w,h];zoom()};
+const M=[['Side by side on one layer',s=>s.coupled_pct,'%',v=>v<80,'at least 80 %'],['No ground copper under the line',s=>s.unreferenced_mm,' mm',v=>v>.5,'at most 0.5 mm'],
+['P to N skew',s=>s.pn_skew_ps,' ps',v=>v>1,'at most 1 ps'],['Skew to its clock',s=>s.clock_skew_ps,' ps',v=>Math.abs(v)>26.7,'±26.7 ps'],
+['Farthest ground via from a layer change',s=>s.gnd_via_mm,' mm',v=>v>3.8,'at most 3.8 mm']];
+const cell=(v,u,bad)=>`<td class="${bad?'bad':'good'}">${v}${u}</td>`;
+const table=()=>{const ps=order.filter(p=>sel.has(p)),one=ps.length===1;
+ $('sel').textContent=one?`${ps[0].replace('_',' ')} in numbers`:`${ps.length} pairs, worst value of each`;
+ const worst=(r,f,bad,low)=>ps.map(p=>f(D[r].pairs[p].stats)).reduce((a,b)=>low?Math.min(a,b):Math.abs(b)>Math.abs(a)?b:a);
+ let h='<thead><tr><th>Measure<th>A: old<th>B: new<th>Limit</thead><tbody>';
+ for(const[n,f,u,bad,lim]of M){const a=worst('A',f,bad,f===M[0][1]),b=worst('B',f,bad,f===M[0][1]);h+=`<tr><td>${n}</td>${cell(a,u,bad(a))}${cell(b,u,bad(b))}<td>${lim}</td></tr>`}
+ if(one){const q=r=>D[r].pairs[ps[0]];h+=`<tr><td>Length P / N</td>${['A','B'].map(r=>`<td>${q(r).P.mm} / ${q(r).N.mm} mm</td>`).join('')}<td></td></tr>`;
+  h+=`<tr><td>Vias P / N</td>${['A','B'].map(r=>cell(q(r).P.vias.length+' / '+q(r).N.vias.length,'',q(r).P.vias.length!==q(r).N.vias.length)).join('')}<td>equal</td></tr>`;
+  const ly=r=>['F','I','B'].filter(l=>q(r).P.d[l]||q(r).N.d[l]).map(l=>({F:'F.Cu',I:'In2',B:'B.Cu'})[l]).join(', ');h+=`<tr><td>Layers used</td><td>${ly('A')}</td><td>${ly('B')}</td><td>F.Cu, B.Cu</td></tr>`}
+ $('one').innerHTML=h;
+ document.querySelectorAll('[data-p]').forEach(e=>{const on=sel.has(e.dataset.p);e.tagName==='TR'?e.classList.toggle('sel',on&&sel.size<20):e.setAttribute('aria-pressed',on&&sel.size<20)});
+ document.querySelectorAll('[data-cam]').forEach(e=>{const c=CAMS[e.dataset.cam],q=order.filter(p=>p.startsWith(c[1])||p.startsWith(c[2]));e.setAttribute('aria-pressed',sel.size===5&&q.every(p=>sel.has(p)))});
+ $('allb').setAttribute('aria-pressed',sel.size===20)};
+const choose=(s,z)=>{sel=new Set(s);draw();table();if(z)fit()};
+$('pick').innerHTML=CAMS.map(([n,a,b],i)=>`<div class="cam"><button data-cam="${i}">${n}</button>${order.filter(p=>p.startsWith(a)||p.startsWith(b)).map(p=>`<button class="pair" data-p="${p}"><i style="--c:${COL[p]}"></i>${p.replace('_',' ')}</button>`).join('')}</div>`).join('');
+$('all').innerHTML='<thead><tr><th>Pair<th>Coupled A<th>B<th>P/N skew A<th>B<th>Clock skew A<th>B<th>Vias P/N A<th>B</thead><tbody>'+order.map(p=>{const a=D.A.pairs[p],b=D.B.pairs[p],c=(i,q)=>cell(M[i][1](q.stats),M[i][2],M[i][3](M[i][1](q.stats))),v=q=>cell(q.P.vias.length+'/'+q.N.vias.length,'',q.P.vias.length!==q.N.vias.length);
+ return `<tr data-p="${p}" tabindex="0"><td><i style="--c:${COL[p]}"></i> ${p.replace('_',' ')}</td>${c(0,a)}${c(0,b)}${c(2,a)}${c(2,b)}${c(3,a)}${c(3,b)}${v(a)}${v(b)}</tr>`}).join('');
+$('pick').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.cam){const c=CAMS[b.dataset.cam];return choose(order.filter(p=>p.startsWith(c[1])||p.startsWith(c[2])),true)}
+ const p=b.dataset.p;if(e.shiftKey&&sel.size<20){const s=new Set(sel);s.has(p)&&s.size>1?s.delete(p):s.add(p);return choose(s,true)}choose([p],true)};
+const row=e=>{const t=e.target.closest('tr[data-p]');if(t){choose([t.dataset.p],true);$('views').scrollIntoView({block:'center'})}};
+$('all').onclick=row;$('all').onkeydown=e=>{if(e.key==='Enter')row(e)};
+const step=n=>{const i=sel.size===1?order.indexOf([...sel][0]):n>0?-1:0;choose([order[(i+n+20)%20]],true)};
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('allb').onclick=()=>{view=[...FULL];choose(order)};
+$('over').onclick=e=>{over=!over;e.target.setAttribute('aria-pressed',over);$('views').classList.toggle('over',over);$('ca').textContent=over?'A in white under B in colour (parts shown as on B)':'A: old Rev B';draw()};
+$('ctx').onclick=e=>{ctx=!ctx;e.target.setAttribute('aria-pressed',ctx);draw()};
+$('fit').onclick=fit;$('full').onclick=()=>{view=[...FULL];zoom()};$('in').onclick=()=>mid(.7);$('out').onclick=()=>mid(1/.7);
+for(const b of 'AB'){const s=$(b),pt=new Map(),at=e=>{const r=s.getBoundingClientRect();return[view[0]+(e.clientX-r.left)/r.width*view[2],view[1]+(e.clientY-r.top)/r.height*view[3]]};
+ s.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();scale(Math.exp(e.deltaY*.004),...at(e))},{passive:false});
+ s.onpointerdown=e=>{s.setPointerCapture(e.pointerId);pt.set(e.pointerId,e)};s.onpointerup=s.onpointercancel=e=>pt.delete(e.pointerId);
+ s.onpointermove=e=>{const o=pt.get(e.pointerId);if(!o)return;const k=view[2]/s.clientWidth;if(pt.size===1){view[0]-=(e.clientX-o.clientX)*k;view[1]-=(e.clientY-o.clientY)*k;zoom()}
+  else{const q=[...pt.values()].find(v=>v.pointerId!==e.pointerId),d=v=>Math.hypot(v.clientX-q.clientX,v.clientY-q.clientY);scale(d(o)/Math.max(1,d(e)),...at(q))}pt.set(e.pointerId,e)};
+ s.onkeydown=e=>{const m={ArrowLeft:[-.1,0],ArrowRight:[.1,0],ArrowUp:[0,-.1],ArrowDown:[0,.1]}[e.key];if(m){e.preventDefault();view[0]+=m[0]*view[2];view[1]+=m[1]*view[3];zoom()}if(e.key==='+')mid(.7);if(e.key==='-')mid(1/.7)}}
+const ro=new ResizeObserver(zoom);ro.observe($('A'));
+draw();table();
+}</script></body></html>

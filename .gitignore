@@ -35,3 +35,12 @@ mech/*.zip
 mech/*.x_t
 mech/*.step
 mech/*.stp
+
+# Generated Gerber zip archives (rebuilt from fab/gerbers/ or published in Drive/Releases)
+fab/*.zip
+
+# Python / pytest / local virtualenvs (tools/mipi_router)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/

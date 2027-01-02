@@ -1,0 +1,16 @@
+[project]
+name = "mipi-router"
+version = "0.1.0"
+description = "Coupled differential-pair routing for the rogue-mipi-4cam CSI-2 lanes"
+requires-python = ">=3.12"
+dependencies = ["shapely>=2.0"]
+
+[project.scripts]
+mipi-router = "mipi_router.plan:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

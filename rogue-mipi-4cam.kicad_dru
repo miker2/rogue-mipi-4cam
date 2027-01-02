@@ -1,0 +1,27 @@
+(version 1)
+
+# CSI-2 D-PHY, from NVIDIA DG-10653-001 v1.7 Table 10-6 (1.5 Gbps column).
+# 0.13 mm lines with a 0.15 mm gap are about 95 ohm over GND on JLC04161H-3313 outer layers.
+
+(rule "CSI pair geometry"
+	(condition "A.NetClass == '100Ohm-DIFF-MIPI' && A.Type == 'Track'")
+	(constraint track_width (min 0.125mm) (opt 0.13mm) (max 0.155mm)))
+
+(rule "CSI pair stays coupled"
+	(condition "A.NetClass == '100Ohm-DIFF-MIPI' && A.inDiffPair('*')")
+	(constraint diff_pair_gap (min 0.11mm) (opt 0.15mm))
+	(constraint diff_pair_uncoupled (max 11mm)))
+
+(rule "CSI P/N skew under 1 ps"
+	(condition "A.NetClass == '100Ohm-DIFF-MIPI' && A.inDiffPair('*')")
+	(constraint skew (max 0.17mm) (within_diff_pairs)))
+
+# Two dielectric heights to anything else; pads are exempt (0.5 mm pitch connectors)
+(rule "CSI spacing to other signals"
+	(condition "A.NetClass == '100Ohm-DIFF-MIPI' && B.NetClass != '100Ohm-DIFF-MIPI' && A.Type == 'Track' && B.Type == 'Track'")
+	(constraint clearance (min 0.195mm)))
+
+(rule "CSI only on outer layers"
+	(layer inner)
+	(condition "A.NetClass == '100Ohm-DIFF-MIPI' && A.Type == 'Track'")
+	(constraint disallow track))
