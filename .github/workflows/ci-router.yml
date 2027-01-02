@@ -1,0 +1,36 @@
+name: Router Tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/mipi_router/**'
+      - '.github/workflows/ci-router.yml'
+  pull_request:
+    paths:
+      - 'tools/mipi_router/**'
+      - '.github/workflows/ci-router.yml'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  router-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          cache-dependency-glob: tools/mipi_router/uv.lock
+
+      - name: Run mipi_router pytest suite
+        working-directory: tools/mipi_router
+        run: uv run --frozen pytest -v
+
+      - name: Compile slowroute.cpp
+        run: g++ -O2 -std=c++17 -pthread -o /tmp/slowroute tools/mipi_router/native/slowroute.cpp
