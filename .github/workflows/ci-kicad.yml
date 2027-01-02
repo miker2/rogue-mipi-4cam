@@ -30,7 +30,9 @@ permissions:
 jobs:
   kicad-checks:
     runs-on: ubuntu-latest
-    container: kicad/kicad:10.0-full
+    container:
+      image: kicad/kicad:10.0-full
+      options: --user root
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
