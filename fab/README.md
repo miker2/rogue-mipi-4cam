@@ -3,7 +3,7 @@
 > Regenerated on 2027-01-01 from the re-routed Rev B.1 board. Placement was checked live in JLCPCB's 3D viewer the same day, both sides, after correcting 26 rotations. Use these CPL files, not older ones. **Before ordering:** have JLCPCB confirm the pair width for 100 Ω.
 
 ## 1. Files Included
-- **`rogue-mipi-4cam-gerbers.zip`** — Complete 4-layer Gerbers (`F.Cu`, `In1.Cu`, `In2.Cu`, `B.Cu`, Solder Mask, Silkscreen, Paste, `Edge.Cuts`) + Excellon PTH/NPTH drill files.
+- **`rogue-mipi-4cam-gerbers.zip`** *(not tracked in git — built from `fab/gerbers/` via `export_pcba_package.py` or `zip -j`, and published in Google Drive / GitHub Releases)* — Complete 4-layer Gerbers (`F.Cu`, `In1.Cu`, `In2.Cu`, `B.Cu`, Solder Mask, Silkscreen, Paste, `Edge.Cuts`) + Excellon PTH/NPTH drill files.
 - **Default Upload Package — Full Two-Sided PCBA with TDK `ICM-45686` (`C22459454`, `$8.13`) + `U14`/`C28`/`R53`/`R54`/`R56` Fixes + Bottom `J1` Included *(Recommended — Only THT `J6` DIY!)*:**
   - **`rogue-mipi-4cam-jlcpcb-bom.csv`** (**31 lines / 127 SMD parts**: 126 Top incl. `U10 = ICM-45686`, `U14` `CAM_SYNC_3V3→1V8` buffer, `C28`, `R53`, `R54`, `R56` + Bottom `J1` `C116054`, all codes matched; recheck stock on the day, LED `C125093` was down to 849 on 2027-01-01; `R55`/`R57` `0 Ω` DNP and THT `J6` `FTSH-105-01-L-D-RA` excluded for 60 s manual iron-soldering).
   - **`rogue-mipi-4cam-jlcpcb-cpl.csv`** (**127 SMD placements**, all checked in JLCPCB's 3D viewer and against its footprint data on 2027-01-01).
