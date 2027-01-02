@@ -50,7 +50,7 @@ class Planner:
         if net not in self.blocked:
             r = VIA_DIAMETER / 2
             parts = [s.buffer(r + 0.2) for s in self.copper.values()] + self.no_via
-            parts += [g.buffer(r + (VIA_PAD_DAM if p["net"] == net else 0.17)) for g, p in self.holes]
+            parts += [g.buffer(r + (VIA_PAD_DAM + 0.01 * p["ref"].startswith("TP") if p["net"] == net else 0.17)) for g, p in self.holes]
             self.blocked[net] = prep(unary_union(parts))
         return self.blocked[net]
 
@@ -111,8 +111,9 @@ class Planner:
             while y <= y1 and got < count:
                 x = x0
                 while x <= x1 and got < count:
-                    if (round(x, 3), round(y, 3)) not in power.SKIP_VIAS and self.legal_via(net, (round(x, 3), round(y, 3))):
-                        self.vias.append((net, (round(x, 3), round(y, 3))))
+                    if self.legal_via(net, (round(x, 3), round(y, 3))):
+                        if (round(x, 3), round(y, 3)) not in power.SKIP_VIAS:
+                            self.vias.append((net, (round(x, 3), round(y, 3))))
                         got += 1
                         x += 0.5
                     x += 0.1

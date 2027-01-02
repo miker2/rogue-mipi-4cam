@@ -13,7 +13,7 @@ Both revisions share the same 6-sheet hierarchical architecture, 10-pin `J6` syn
 
 | Revision | Branch / Tag | Board Outline | `J6` Sync Connector | Key Differences |
 |---|---|---|---|---|
-| **Rev B (Recommended)** | `main` / `v2.0-revB` | `64.2 × 42.2 mm` orthogonal rectangle + 45° structural chamfer to SE `MH2` ear (`78.0 mm` max width) | Samtec `FTSH-105-01-L-D-RA` (2×5 `1.27 mm` right-angle THT, South-facing) | 100% `0°/90°` orthogonal placement; `J8` moved North between `J3` & `MH3`; East-facing horizontal Qwiic `J7`; adds zero-extra-BOM-line `U14`/`C28` (`CAM_SYNC_3V3→1V8` to `U10`), `R53` (`10 kΩ` `CAM_INT1` pull-down), `R54`/`R55` (`FRSYNC2` `CLKIN` option), & `R56`/`R57` (`CAM_VDD_SYS_EN` `P1.119`/`PAC.07` `IMU2_CS#` fallback); full clearance around `P13` uSD, `P11` fan, low-profile USB-C ports, and heatsink. |
+| **Rev B.1 (Recommended)** | Re-routed Rev B, not yet tagged. **Do not order `v2.0-revB`** ([why](docs/REVB_REVIEW.md)) | `64.2 × 42.2 mm` orthogonal rectangle + 45° structural chamfer to SE `MH2` ear (`78.0 mm` max width) | Samtec `FTSH-105-01-L-D-RA` (2×5 `1.27 mm` right-angle THT, South-facing) | 100% `0°/90°` orthogonal placement; `J8` moved North between `J3` & `MH3`; East-facing horizontal Qwiic `J7`; adds zero-extra-BOM-line `U14`/`C28` (`CAM_SYNC_3V3→1V8` to `U10`), `R53` (`10 kΩ` `CAM_INT1` pull-down), `R54`/`R55` (`FRSYNC2` `CLKIN` option), & `R56`/`R57` (`CAM_VDD_SYS_EN` `P1.119`/`PAC.07` `IMU2_CS#` fallback); full clearance around `P13` uSD, `P11` fan, low-profile USB-C ports, and heatsink. |
 | **Rev A** | `revA` / `v1.0-revA` | `75.0 × 40.2 mm` chamfered trapezoid | Samtec `FTSH-105-01-L-DV-K` (2×5 `1.27 mm` vertical SMD, shrouded, `C5155080`) | Original compact trapezoid layout; updated with all 15 verified JLCPCB LCSC codes, `ICM-45686`, strict via-DFM, and clean `B.SilkS`. |
 
 ---
@@ -21,7 +21,7 @@ Both revisions share the same 6-sheet hierarchical architecture, 10-pin `J6` syn
 ## Key Features
 
 - **Carrier Interface (`J1`)**: Bottom-side Samtec `QTH-060-01-L-D-A` (5 mm stack height) matching Connect Tech Rogue AGX202 `P1` (`QSH-060-01-L-D`), with 3× M2.5 mounting holes (`MH1`–`MH3`).
-- **4× 4-Lane MIPI CSI-2 (`J2`–`J5`)**: Standard 22-pin `0.5 mm` FPC sockets (`FH12-22S-0.5SH(55)`) with 100 Ω differential routing over solid `In1.Cu` GND and TI `TPD4E05U06DQAR` low-capacitance (`0.42 pF`) flow-through ESD arrays.
+- **4× 4-Lane MIPI CSI-2 (`J2`–`J5`)**: Standard 22-pin `0.5 mm` FPC sockets (`FH12-22S-0.5SH(55)`) routed as coupled, length-matched pairs over solid ground (`F.Cu` over `In1.Cu`, `B.Cu` over `In2.Cu`) and TI `TPD4E05U06DQAR` low-capacitance (`0.42 pF`) flow-through ESD arrays.
 - **Power Distribution**: Onboard `TPS563201` 12V→3.3V buck regulator + 5× `AP2171WG-7` current-limited load switches (4× per-camera + 1× Aux).
 - **I2C & Hardware Frame Sync (`J6`, `J7`)**: `TCA9548APWR` 8-channel I2C mux, contention-free `SN74LV1T34` + `SN74LVC2G32` 1.8V→3.3V frame sync fanout on `J6` (2×5 `1.27 mm`), and Qwiic I2C on `J7` (`SM04B-SRSS-TB`).
 - **Dual-IMU VIO (`U10`, `J8`)**: Onboard TDK `ICM-45686` (BalancedGyro™) plus vertical 8-pin JST SH (`BM08B-SRSS-TB`) external SPI + `FSYNC` header (`J8`) for a stereo-center IMU daughterboard, with unused `P1` pins broken out to a DNP `2×12` header (`J9`).
@@ -33,7 +33,7 @@ Both revisions share the same 6-sheet hierarchical architecture, 10-pin `J6` syn
 - `rogue-mipi-4cam.kicad_pro` / `.kicad_sch` / `.kicad_pcb` — KiCad 10 project, 6-sheet hierarchical schematic, and 4-layer routed PCB.
 - `DESIGN.md`, `BOM.md`, `MECHANICAL.md`, `NOTES.md` — Architecture, component selection, mechanical clearances, and engineering notes.
 - `docs/` — Rendered schematics PDF (`rogue-mipi-4cam-schematics.pdf`), CSV & live KiCost XLSX BOMs, `COST_DOWN_ANALYSIS.md`, 4-layer PCB renders (`pcb_revB_routed.png`, `rect_mockup_v6.png`), and reference manuals.
-- `sim/` — FieldForge full-wave MoM S-parameter & crosstalk verification (`si_verification_report.md`, `fieldforge_em_results.json`, `fieldforge_sparam_plot.png`, `.s4p`/`.s2p` files) and Antmicro `si-wrapper` geometry slices.
+- `sim/` — Signal and supply report for the routed board (`si_verification_report.md`). The S-parameter files and plots are from the old Rev B study of an ideal pair.
 - `fab/` — Ready-to-order JLCPCB 4-layer (`JLC04161H-3313`) Gerbers (`rogue-mipi-4cam-gerbers.zip`), PCBA BOM (`rogue-mipi-4cam-jlcpcb-bom.csv`), Pick-and-Place CPL (`rogue-mipi-4cam-jlcpcb-cpl.csv`), and ordering instructions (`fab/README.md`).
 
 ---

@@ -2,6 +2,8 @@
 
 Review of schematic, layout, fab outputs, SI report, documentation and software. Nothing here was measured on hardware. The companion document is [BRINGUP_PLAN.md](BRINGUP_PLAN.md).
 
+> **Update, 2027-01-01:** this review describes the old Rev B (`33b0069`). H1, H2, M1 to M6 are addressed in Rev B.1; see [ISSUE_LOG.md](ISSUE_LOG.md) for each fix and how it was checked. The software findings S1 to S8 are still open.
+
 **Recommendation: do not order Rev B as it stands.** The schematic is sound, but the MIPI routing is not differential and the SI report does not describe the routed board. Fix H1 and H2 first. If boards already exist, they are still useful for everything except proving 4-lane MIPI margin.
 
 ## What checks out

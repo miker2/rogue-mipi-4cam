@@ -41,6 +41,8 @@ def pads(board) -> list[dict]:
 
 def tidy_silk(board) -> list[str]:
     """Move top-side labels that touch pads or other silkscreen to the nearest clear spot."""
+    from .placement import LABELS
+
     silk = pcbnew.F_SilkS
     texts = [d for d in board.GetDrawings() if d.GetClass() == "PCB_TEXT" and d.GetLayer() == silk]
     texts += [f.Reference() for f in board.GetFootprints() if f.Reference().IsVisible() and f.Reference().GetLayer() == silk]
@@ -59,6 +61,14 @@ def tidy_silk(board) -> list[str]:
     moved = []
     steps = sorted(((i * i + j * j), i, j) for i in range(-50, 51) for j in range(-50, 51))
     for t in texts:
+        if t.GetText() in LABELS:
+            at, angle, size = LABELS[t.GetText()]
+            t.SetPosition(to_iu(at))
+            t.SetTextAngleDegrees(angle)
+            t.SetTextSize(to_iu((size, size)))
+    for t in texts:
+        if t.GetText() in LABELS:
+            continue
         home = t.GetPosition()
         for _, i, j in steps:
             t.SetPosition(pcbnew.VECTOR2I(home.x + i * 100000, home.y + j * 100000))
@@ -100,11 +110,19 @@ def add_via(board, net: str, at, diameter: float, drill: float, locked: bool = T
     board.Add(v)
 
 
+def area_shift(zone):
+    from .placement import NO_VIA_CENTRE
+
+    if zone.GetZoneName() not in NO_VIA_CENTRE:
+        return pcbnew.VECTOR2I(0, 0)
+    return to_iu(NO_VIA_CENTRE[zone.GetZoneName()]) - zone.GetBoundingBox().GetCenter()
+
+
 def extract(pcb: str, out: str) -> None:
     """Place components in memory and write pads, outline and no-via areas for the planner."""
     import json
 
-    from .placement import MOVES, NO_VIA_SHIFT
+    from .placement import MOVES
 
     board = pcbnew.LoadBoard(pcb)
     place(board, MOVES)
@@ -115,7 +133,8 @@ def extract(pcb: str, out: str) -> None:
     areas = []
     for z in board.Zones():
         if z.GetIsRuleArea() and z.GetDoNotAllowVias():
-            dx, dy = NO_VIA_SHIFT.get(z.GetZoneName(), (0, 0))
+            d = area_shift(z)
+            dx, dy = d.x / MM, d.y / MM
             o = z.Outline().Outline(0)
             areas.append([(o.CPoint(i).x / MM + dx, o.CPoint(i).y / MM + dy) for i in range(o.PointCount())])
     json.dump(dict(pads=pads(board), outline=outline, no_via=areas), open(out, "w"))
@@ -154,7 +173,8 @@ def apply(pcb: str, plan_path: str) -> None:
     """Rip up, place, and lay down the planned copper. Overwrites the board file."""
     import json
 
-    from .placement import MOVES, NO_VIA_SHIFT
+    from .placement import FIELDS, MOVES, NO_VIA_CENTRE
+    from .power import BUCK_GND_VIAS, SOLID_GND
 
     plan = json.load(open(plan_path))
     board = pcbnew.LoadBoard(pcb)
@@ -163,8 +183,8 @@ def apply(pcb: str, plan_path: str) -> None:
     for z in list(board.Zones()):
         if z.GetZoneName() == "CSI_REF_IN2":
             board.Delete(z)
-        elif z.GetZoneName() in NO_VIA_SHIFT:
-            z.Move(to_iu(NO_VIA_SHIFT[z.GetZoneName()]))
+        elif z.GetZoneName() in NO_VIA_CENTRE:
+            z.Move(area_shift(z))
     for net, t in plan["traces"].items():
         add_trace(board, net, Trace([(lay, pts) for lay, pts in t["runs"]], t["vias"]))
     for net, at in plan["vias"]:
@@ -176,7 +196,9 @@ def apply(pcb: str, plan_path: str) -> None:
         add_trace(board, net, Trace([(layer, pts)]), width=width, locked=False)
     for net, at in slow["vias"]:
         add_via(board, net, at, 0.38, 0.20, locked=False)
-    for ref in ("J1", "J2", "J3", "J4", "J5"):  # fine-pitch reflow joints: solid ground, no spokes
+    for at in BUCK_GND_VIAS:
+        add_via(board, "GND", at, 0.38, 0.20, locked=False)
+    for ref in ("J1", "J2", "J3", "J4", "J5", *SOLID_GND):  # fine-pitch joints and the buck: solid ground, no spokes
         for pad in board.FindFootprintByReference(ref).Pads():
             if pad.GetNetname() == "GND" and pad.GetNumber() != "MP":
                 pad.SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
@@ -187,7 +209,9 @@ def apply(pcb: str, plan_path: str) -> None:
         add_zone(board, z["net"], z["layer"], z["outer"], z["holes"], 10 + i, solid=True)
     for k in plan["keep"]:
         add_zone(board, None, "In2.Cu", k["outer"], k["holes"], 0, keepout="CSI_REF_IN2")
-    board.FindFootprintByReference("J1").SetField("MPN", "QTH-060-01-L-D-A")
+    for ref, fields in FIELDS.items():
+        for name, value in fields.items():
+            board.FindFootprintByReference(ref).SetField(name, value)
     for d in board.GetDrawings():
         if d.GetClass() == "PCB_TEXT" and d.GetText().endswith("Rev B"):
             d.SetText(d.GetText() + ".1")

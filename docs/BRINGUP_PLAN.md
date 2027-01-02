@@ -1,6 +1,6 @@
-# Rev B Bringup Plan
+# Rev B.1 Bringup Plan
 
-Work through the stages in order. Each has a pass gate; stop if it fails. Expensive parts (Jetson, cameras) connect only after the board has passed without them. Issue numbers refer to [REVB_REVIEW.md](REVB_REVIEW.md).
+Work through the stages in order. Each has a pass gate; stop if it fails. Expensive parts (Jetson, cameras) connect only after the board has passed without them. Issue numbers refer to [REVB_REVIEW.md](REVB_REVIEW.md); fixes are in [ISSUE_LOG.md](ISSUE_LOG.md). Test points keep their numbers, but several moved on Rev B.1, so find them on the new layout.
 
 | Stage | Proves | Connected |
 |---|---|---|
@@ -31,8 +31,8 @@ Work through the stages in order. Each has a pass gate; stop if it fails. Expens
 
 - [ ] Software fixes S1-S3 applied.
 - [ ] P1 pin 103/106/117 mapping requested from Connect Tech.
-- [ ] `INT2` reset state checked in DS-000577. If push-pull, fit 1k at `R54` (M5).
-- [ ] `R3` changed to 34.0k, or a decision recorded to measure first (M1).
+- [ ] `R54` is 1k on the assembled board (M5).
+- [ ] `R3` stays 33.2k; change it only if stage 3 measures low (M1).
 - [ ] Baseline saved from the Rogue **without** the board: `dmesg`, and default-mode output of `verify-rogue-p1-pins.sh`.
 - [ ] Recovery route confirmed: serial console works, and `extlinux.conf` has a second boot entry without the overlays.
 
@@ -64,7 +64,7 @@ Work through the stages in order. Each has a pass gate; stop if it fails. Expens
 3. Six green LEDs on (`D19`-`D24`). Input current should be in the low tens of mA at most.
 4. Scope TP11: startup without overshoot past 3.6 V; ripple under 50 mV p-p. Scope the switch node for ringing (M4).
 5. Apply **1.8 V, 50 mA limit** to TP12. Check TP13 is 1.8 V.
-6. Measure the 1.8 V current with TP18 low, then with TP18 at 1.8 V. A jump of several mA points to the `U14`/`U10` pin 9 conflict (M5).
+6. Measure the 1.8 V current with TP18 low, then with TP18 at 1.8 V. `R54` (1k) limits this to under 2 mA. A jump near that points to the `U14`/`U10` pin 9 conflict (M5).
 7. Sync logic: drive TP18 with a 1.8 V, 30 Hz square wave. TP19 and pin 6 of `J2`-`J5` follow at 3.3 V; `R54` follows at 1.8 V. Repeat with 3.3 V on `J6` pin 3.
 8. I2C: fit temporary 2.2k pull-ups to 1.8 V on TP16/17 (`R19`/`R20` are empty). `0x70` must acknowledge. Select each channel and look for 3.3 V pull-up levels downstream.
 9. IMU: on TP20-23 at 1 MHz and 1.8 V, mode 0, read register `0x72`. Expect `0xE9`.
@@ -144,7 +144,7 @@ Then update `rogue-mipi-4cam-pins.dtsi`, rebuild, and load the dual overlay. Che
 
 ## Stage 7: First camera
 
-Start with **CAM0 (`J2`)**. It has the smallest lane-to-clock skew (37 ps). The overlay enables CAM1 and CAM2 by default, so edit `rogue-mipi-4cam-pins.dtsi` to enable only CAM0.
+Start with **CAM0 (`J2`)**. All four cameras are now within 13.5 ps of their clock, so the choice is only convenience. The overlay enables CAM1 and CAM2 by default, so edit `rogue-mipi-4cam-pins.dtsi` to enable only CAM0.
 
 1. Before any cable: confirm the 4-lane IMX568 mode exists in your `vc_mipi_nvidia` branch, and that the overlay properties match it. Build against the real L4T headers, not the stubs.
 2. Power off. Fit the cable, check it is square and latched. With the camera attached but unpowered, confirm pin 1 is not shorted to GND.
@@ -175,9 +175,9 @@ sudo cat /sys/kernel/debug/tracing/trace | grep -iE 'err|crc|ecc|phy'
 
 ## Stage 8: All cameras and MIPI margin
 
-This stage decides whether Rev B's routing is usable. Frames arriving is not enough; count errors.
+This stage proves the Rev B.1 routing. Frames arriving is not enough; count errors.
 
-1. Test each port alone with the **same camera and cable**, in the order CAM0, CAM1, CAM2, CAM3. CAM3 has the worst skew (86 ps) and CAM1 has the worst pair (`CSI2_D1`).
+1. Test each port alone with the **same camera and cable**, in the order CAM0, CAM1, CAM2, CAM3. On paper the ports are now equal: every pair is matched to 0.1 ps, and data to clock to 13.5 ps.
 2. On each port run 1 hour at full rate (RAW10, 79.4 fps, about 286,000 frames). Log every CRC, ECC and PHY error and every dropped frame.
 3. For a failing port, swap camera and cable. If the fault stays with the port, it is the board.
 4. Sweep `cil_settletime` around the automatic value. A narrow working range means little margin.
@@ -187,7 +187,7 @@ This stage decides whether Rev B's routing is usable. Frames arriving is not eno
 
 | Result | Decision |
 |---|---|
-| Zero errors on all ports, 2 or more boards, across temperature | Usable for prototypes. Still reroute before building more |
+| Zero errors on all ports, 2 or more boards, across temperature | Routing accepted |
 | Errors on some ports | Use clean ports only; reroute |
 | Errors on all ports | Recheck driver settings once, then reroute |
 

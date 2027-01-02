@@ -8,6 +8,8 @@ import subprocess
 
 from shapely.geometry import LineString, Point as P, Polygon, box
 
+from .pair import VIA_DIAMETER
+
 LAYERS = {"F.Cu": 0, "In2.Cu": 1, "B.Cu": 2}
 NAMES = ["F.Cu", "In2.Cu", "B.Cu"]
 GRID, X0, Y0, W, H = 0.05, -3.0, -2.0, 78.0, 42.2
@@ -32,7 +34,39 @@ def is_wide(net: str) -> bool:
 
 
 def width_of(net: str) -> float:
-    return POWER if is_wide(net) else 0.11 if is_power(net) else SIGNAL  # 0.11 leaves room for the Power clearance
+    return POWER if is_wide(net) else 0.108 if is_power(net) else SIGNAL  # 0.108 leaves room for the Power clearance
+
+
+def merge_close_vias(tracks: list, vias: list) -> list:
+    """Same-net vias whose drills would sit too close become one via plus a short bridge.
+
+    The bridge never goes on In2, where it could cut the ground under a CSI pair: the via that has the In2 track stays.
+    """
+    kept: list = []
+    merged = []
+
+    def layers(net, at):
+        return {lay for n, lay, _, pts in tracks if n == net and at in (pts[0], pts[-1])}
+
+    for net, at in vias:
+        near = next((v for v in kept if v[0] == net and math.dist(v[1], at) < DRILL + 0.25), None)
+        if near is None:
+            kept.append([net, at])
+            continue
+        if near[1] == at:
+            continue
+        gone = at
+        if "In2.Cu" in layers(net, at):
+            gone, near[1] = near[1], at
+        for lay in sorted(layers(net, gone)):
+            direct = [t for t in tracks if t[0] == net and t[1] == lay and {t[3][0], t[3][-1]} == {gone, near[1]}]
+            if direct:
+                tracks.remove(direct[0])  # it only joined the two vias
+            else:
+                tracks.append([net, lay, width_of(net), [gone, near[1]]])
+        merged.append(near)
+    # a merged signal via may have lost its second layer; a GND via always reaches the In1 plane
+    return [v for v in kept if v[0] == "GND" or not any(v is m for m in merged) or len(layers(*v)) > 1]
 
 
 def split_tees(tracks: list) -> list:
@@ -55,7 +89,8 @@ def prune(tracks: list, vias: list, plan: dict, pads: list[dict]) -> list:
             if LineString(pts).length > 0.5:
                 continue
             solid = [Polygon(p["pts"]) for p in pads if p["net"] == net and len(p["pts"]) > 2 and (p["layer"] == lay or p["drill"])]
-            solid += [P(v).buffer(VIA / 2) for n, v in [*vias, *plan["vias"]] if n == net]
+            solid += [P(v).buffer(VIA / 2) for n, v in vias if n == net]
+            solid += [P(v).buffer(VIA_DIAMETER / 2) for n, v in plan["vias"] if n == net]
             solid += [LineString(q) for j, (n, la, _, q) in enumerate(tracks) if j != i and n == net and la == lay]
             solid += [LineString([a, b]) for n, la, a, b in plan["stubs"] if n == net and la == lay]
             if any(all(g.distance(P(e)) > 0.005 for g in solid) for e in (pts[0], pts[-1])):
@@ -167,25 +202,8 @@ def read_paths(path: str, names: list[str]) -> tuple[list, list, list[str]]:
             if cur:
                 vias.append([net, cur[1:]])
                 run = [cur]
-    unique: list = []
-    for net, at in vias:
-        near = next((v for n, v in unique if n == net and math.dist(v, at) < DRILL + 0.25), None)
-        if near is None:
-            unique.append([net, at])
-        elif near != at:  # drills too close: keep the first via and bridge to it where the second one was
-            layers = {lay for n, lay, _, pts in tracks if n == net and at in (pts[0], pts[-1])}
-            for lay in sorted(layers):
-                direct = [t for t in tracks if t[0] == net and t[1] == lay and {t[3][0], t[3][-1]} == {at, near}]
-                if direct:
-                    tracks.remove(direct[0])  # it only joined the two vias
-                else:
-                    tracks.append([net, lay, width_of(net), [at, near]])
-    def layers_at(net, at):
-        return {lay for n, lay, _, pts in tracks if n == net and at in pts}
-
-    merged = [v for v in unique if any(n == v[0] and a != v[1] and math.dist(a, v[1]) < DRILL + 0.25 for n, a in vias)]
-    unique = [v for v in unique if v not in merged or len(layers_at(*v)) > 1]
-    return tracks, unique, notes
+    vias = merge_close_vias(tracks, vias)
+    return tracks, vias, notes
 
 
 def _straight(a, b, c):

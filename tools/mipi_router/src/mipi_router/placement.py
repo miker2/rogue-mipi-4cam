@@ -41,5 +41,11 @@ MOVES: dict[str, tuple[float, float, float | None]] = {
     "R5": (17.50, 29.00, None), "R6": (21.00, 29.10, None), "C7": (10.00, 30.70, 0),
 }
 
-# Rule areas that follow the part they protect
-NO_VIA_SHIFT = {"NO_VIA_L1_INDUCTOR": (5.70, 1.00)}
+# Rule areas that follow the part they protect: name -> centre (absolute, so a rebuild can start from any revision)
+NO_VIA_CENTRE = {"NO_VIA_L1_INDUCTOR": (6.00, 30.80)}
+
+# Footprint fields that must match the schematic
+FIELDS = {"J1": {"MPN": "QTH-060-01-L-D-A"}, "R54": {"Value": "1k"}}
+
+# Board labels that a fitted part would hide: text -> (position, angle, size)
+LABELS = {"CAM2": ((59.2, 0.6), 90, 1.0), "IMU1": ((30.6, 13.6), 0, 0.8), "EXT IMU": ((27.1, -0.9), 0, 0.85)}

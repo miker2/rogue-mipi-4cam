@@ -7124,7 +7124,7 @@
 			(at 259.08 210.86 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "0R"
+		(property "Value" "1k"
 			(at 259.08 215.86 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -7140,11 +7140,11 @@
 			(at 259.08 213.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "manf#" "RC0402JR-070RL"
+		(property "manf#" "RC0402FR-071KL"
 			(at 259.08 213.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C17168"
+		(property "LCSC" "C11702"
 			(at 259.08 213.36 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)

@@ -48,3 +48,7 @@ VIA_FIELDS = [
 
 # grid positions that end up joined on one layer only
 SKIP_VIAS = [(54.95, 3.5)]
+
+# The buck's return current: pads joined to the pour without spokes, and extra GND vias beside U3 pin 1
+SOLID_GND = ["U3", "C1", "C2", "C3", "C5", "C6", "C7"]
+BUCK_GND_VIAS = [(1.9, 32.9), (0.4, 32.9), (0.2, 32.25)]
