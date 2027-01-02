@@ -5,8 +5,8 @@ Written so the next board can reuse the checks. Details of each finding are in [
 The general lessons and the scripts live in the `pcb-design-audit` skill (`agent-skills` repository).
 
 **Status (2027-01-01): Rev B.1 layout finished and `fab/` regenerated from it.** ERC 0, DRC 0, unconnected 0, 20 of 20
-CSI pairs pass. Still to do before ordering: the live 3D placement check at the fab, the fab's impedance confirmation,
-and the open items below.
+CSI pairs pass. The live 3D placement check at JLCPCB is done. Still to do before ordering: the fab's
+impedance confirmation, and the open items below.
 
 ## Fixed in the re-route
 
@@ -30,6 +30,7 @@ and the open items below.
 | D1 | +3V3 track on In2 inside the ground area under the CSI pairs | KiCad DRC | The bridge between two merged vias no longer runs on In2 | DRC; `tests/test_slow.py` |
 | D2 | `C15` pin 2 not connected to ground | KiCad DRC, then a search for the isolated piece | The cleanup step treated 0.40 mm vias as 0.38 mm and deleted a good 0.25 mm link | DRC; `tests/test_slow.py` |
 | D3 | `CAM2` and `IMU1` labels hidden under fitted parts | 3D render | Labels moved beside the parts | 3D render |
+| F2 | All 20 ESD parts were turned 90 degrees in the placement file, and the six LEDs 180. The old Rev B files had the same error and were recorded as checked | JLCPCB 3D viewer, then its footprint pads compared with ours by pad number: 26 of 127 parts failed | Offsets in `fab/jlcpcb_export.json`: ESD parts 270, LEDs 0 | Re-uploaded; the viewer and the pad comparison agree for all 127 parts, and for both other variants |
 | F1 | Placement offsets for the fab lived only in a scratch folder | Searched the repo for the export settings | `fab/jlcpcb_export.json` | Reproduced all six Rev B CSVs byte for byte |
 
 ## Open: needs a decision or hardware
@@ -39,7 +40,6 @@ and the open items below.
 | M2c | LED `C125093`: 0 at LCSC, 849 at JLCPCB on 2027-01-01. The suggested substitute `C72043` had 0 at both | Check stock on the day of ordering |
 | M2d | Other passives pair a YAGEO or Murata MPN with the LCSC code of an equivalent Uniroyal or Samsung part | Values agree and JLCPCB orders by code. Only matters when buying by MPN |
 | E1 | `R1`-`R4` pads are 0.37 mm from the west edge | Fine for a routed edge (JLCPCB asks 0.2 to 0.3 mm), too close for V-cut (0.4 mm). Ask for routed or tab rails on that side |
-| F2 | 21 parts were turned and many moved | Repeat the live 3D placement check. Rotation offsets per part are unchanged from the package that passed |
 | P1 | P1 pins 103, 106, 117 mapping | Connect Tech has been asked |
 | S1-S8 | Software findings in REVB_REVIEW.md. S1 to S3 drive the wrong pins | Fix before the first powered test |
 
